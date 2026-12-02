@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:47:59.514Z",
+  "generatedAt": "2026-12-02T01:46:00.807Z",
   "lastEmailSentAt": "2026-11-30T18:47:59.513Z",
   "nextEmailDueAt": "2026-12-07T18:47:59.513Z",
   "settings": {
@@ -16,7 +16,7 @@
     "totale": 66,
     "nostri": 1,
     "rete": 19,
-    "fuoriTema": 148
+    "fuoriTema": 147
   },
   "perFonte": {
     "Fincalabra": {
@@ -2346,10 +2346,10 @@
       "partecipazione": "daVerificare",
       "partnerRichiesti": "Dal titolo non si capisce: va letto l'avviso per sapere se serve un partner.",
       "ancheSu": null,
-      "date": "2026-07-29T15:12:26.000Z",
+      "date": "2026-12-01T15:46:49.000Z",
       "deadline": "2026-07-31T00:00:00.000Z",
       "aSportello": false,
-      "statoLabel": "Chiuso",
+      "statoLabel": "In valutazione",
       "isOpen": false,
       "relevanceScore": 9,
       "relevanceKeywords": [
