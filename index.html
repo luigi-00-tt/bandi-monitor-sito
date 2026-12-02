@@ -18,7 +18,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♻️</text></svg>">
+    <!-- App installabile da Chrome: icona in barra indirizzi → "Installa" -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 
@@ -36,25 +39,28 @@
                 </div>
             </div>
             <div class="header-stats" id="headerStats">
-                <a class="stat-pill" href="#sezione-nuovi">
+                <!-- Contano tutti i bandi attivi, da intermediare compresi: sono il
+                     nostro lavoro principale, e contarli fuori faceva segnare
+                     "In scadenza 0" mentre FEERI scadeva fra un mese. -->
+                <a class="stat-pill" href="#cruscotto-scadenze">
+                    <span class="stat-icon">📋</span>
+                    <span class="stat-label">Attivi</span>
+                    <span class="stat-value" id="statAttivi">–</span>
+                </a>
+                <a class="stat-pill" href="#cruscotto-scadenze">
                     <span class="stat-icon">🆕</span>
                     <span class="stat-label">Nuovi</span>
                     <span class="stat-value" id="statNuovi">–</span>
                 </a>
-                <a class="stat-pill highlight" href="#sezione-solo">
-                    <span class="stat-icon">👤</span>
-                    <span class="stat-label">Da soli</span>
-                    <span class="stat-value" id="statSolo">–</span>
-                </a>
-                <a class="stat-pill" href="#sezione-partner">
-                    <span class="stat-icon">🤝</span>
-                    <span class="stat-label">Con partner</span>
-                    <span class="stat-value" id="statPartner">–</span>
-                </a>
-                <a class="stat-pill" href="#sezione-scadenza">
+                <a class="stat-pill highlight" href="#cruscotto-scadenze">
                     <span class="stat-icon">⏳</span>
                     <span class="stat-label">In scadenza</span>
                     <span class="stat-value" id="statScadenza">–</span>
+                </a>
+                <a class="stat-pill" href="#cruscotto-priorita">
+                    <span class="stat-icon">⭐</span>
+                    <span class="stat-label">Priorità A</span>
+                    <span class="stat-value" id="statPrioritaA">–</span>
                 </a>
             </div>
         </div>
@@ -126,7 +132,10 @@
 
             <!-- Navigazione tra le schermate -->
             <nav class="view-tabs" id="viewTabs" aria-label="Schermate">
-                <button class="view-tab active" data-view="panoramica">
+                <button class="view-tab active" data-view="cruscotto">
+                    <span class="view-tab-icon">🧭</span> Cruscotto
+                </button>
+                <button class="view-tab" data-view="panoramica">
                     <span class="view-tab-icon">🎯</span> Adatti a noi
                     <span class="tab-count" id="tabCountNostri">0</span>
                 </button>
@@ -144,7 +153,53 @@
                 </button>
             </nav>
 
-            <div class="view" id="viewPanoramica">
+            <!-- Cruscotto: la prima schermata. Cosa scade, su cosa puntiamo,
+                 e se le fonti stanno lavorando. Il resto sta nelle schede. -->
+            <div class="view" id="viewCruscotto">
+
+            <section class="section" id="cruscotto-scadenze">
+                <div class="section-head">
+                    <h2 class="section-title">
+                        <span class="section-emoji">⏳</span> Prossime scadenze
+                        <span class="section-count" id="countProssime">0</span>
+                    </h2>
+                    <p class="section-sub">Tutti i bandi attivi con una data, dal più vicino. Clicca per il dettaglio</p>
+                </div>
+                <ol class="scadenzario" id="scadenzario"></ol>
+                <p class="scadenzario-nota" id="scadenzarioNota" hidden></p>
+                <div class="section-empty" id="emptyProssime" hidden>Nessun bando attivo ha una scadenza indicata.</div>
+            </section>
+
+            <section class="section" id="cruscotto-priorita">
+                <div class="section-head">
+                    <h2 class="section-title">
+                        <span class="section-emoji">⭐</span> Priorità A
+                        <span class="section-count" id="countPrioritaA">0</span>
+                    </h2>
+                    <p class="section-sub">Quelli su cui puntiamo forte, con il primo passo da fare</p>
+                </div>
+                <div class="bandi-grid" id="gridPrioritaA"></div>
+                <div class="section-empty" id="emptyPrioritaA" hidden>Nessun bando attivo in priorità A: le priorità si assegnano in valutazioni.json.</div>
+            </section>
+
+            <section class="section" id="cruscotto-fonti">
+                <div class="section-head">
+                    <h2 class="section-title">
+                        <span class="section-emoji">📡</span> Salute delle fonti
+                    </h2>
+                    <p class="section-sub" id="fontiSottotitolo">Cosa ha dato ogni fonte all'ultimo controllo</p>
+                </div>
+                <div class="fonti-tabella-wrap">
+                    <table class="fonti-tabella" id="fontiTabella">
+                        <thead><tr><th scope="col">Fonte</th><th scope="col" class="num">Voci lette</th><th scope="col" class="num">Bandi attivi</th><th scope="col">Stato</th></tr></thead>
+                        <tbody id="fontiCorpo"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            </div><!-- /viewCruscotto -->
+
+            <div class="view" id="viewPanoramica" hidden>
 
             <section class="section" id="sezione-nuovi">
                 <div class="section-head">
@@ -321,6 +376,17 @@
         </div>
     </div>
 
+    <!-- Cosa è cambiato dall'ultima visita: si apre da solo, solo se c'è qualcosa -->
+    <div class="modal-overlay" id="novitaModal" hidden>
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="novitaTitolo">
+            <div class="modal-header">
+                <h2 id="novitaTitolo">Dall'ultima visita</h2>
+                <button class="modal-close" id="novitaClose" aria-label="Chiudi">&times;</button>
+            </div>
+            <div class="modal-body" id="novitaBody"></div>
+        </div>
+    </div>
+
     <!-- Floating Action Button -->
     <button class="fab" id="fabSettings" title="Ogni quanto ricevere le email" aria-label="Impostazioni notifiche email">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -352,5 +418,6 @@
     </footer>
 
     <script src="app.js"></script>
+    <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
 </body>
 </html>

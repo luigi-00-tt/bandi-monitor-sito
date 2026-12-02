@@ -150,7 +150,7 @@ const state = {
     activeProgramma: 'all',
     activeAmbito: 'all',
     activePartecipazione: 'all',
-    activeView: 'panoramica',
+    activeView: 'cruscotto',
     searchQuery: '',
     modalitaRipiego: false,
     // Il pannello dei filtri: chiuso finche' non lo si apre, e la scelta
@@ -223,6 +223,7 @@ const SEZIONI = [
 
 // Le schermate fra cui si naviga
 const VISTE = {
+    cruscotto: 'viewCruscotto',
     panoramica: 'viewPanoramica',
     rete: 'viewRete',
     tutti: 'viewTutti',
@@ -336,11 +337,11 @@ function initEventListeners() {
         if (btn) mostraVista(btn.dataset.view);
     });
 
-    // I contatori in alto riportano alla panoramica, sulla sezione giusta
-    document.querySelectorAll('.stat-pill[href^="#sezione-"]').forEach(link => {
+    // I contatori in alto riportano al cruscotto, sulla sezione giusta
+    document.querySelectorAll('.stat-pill[href^="#cruscotto-"]').forEach(link => {
         link.addEventListener('click', e => {
             e.preventDefault();
-            mostraVista('panoramica');
+            mostraVista('cruscotto');
             el(link.getAttribute('href').substring(1))?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
     });
@@ -354,16 +355,23 @@ function initEventListeners() {
     document.addEventListener('keydown', e => {
         if (e.key !== 'Escape') return;
         if (!elements.bandoModal.hidden) chiudiDettaglio();
+        else if (!el('novitaModal').hidden) chiudiNovita();
         else if (!elements.settingsModal.hidden) chiudiImpostazioni();
     });
 
     // Dettaglio bando: click su una card (ma non sui link, che restano link)
     elements.sections.addEventListener('click', e => {
         if (e.target.closest('a')) return;
-        const card = e.target.closest('.bando-card[data-id]');
+        const card = e.target.closest('.bando-card[data-id], .scad-riga[data-id]');
         if (card) apriDettaglio(card.dataset.id);
     });
     elements.bandoModalClose.addEventListener('click', chiudiDettaglio);
+    el('novitaClose').addEventListener('click', chiudiNovita);
+    el('novitaModal').addEventListener('click', e => {
+        if (e.target.id === 'novitaModal') return chiudiNovita();
+        const voce = e.target.closest('[data-id]');
+        if (voce && !e.target.closest('a')) { chiudiNovita(); apriDettaglio(voce.dataset.id); }
+    });
     elements.bandoModal.addEventListener('click', e => {
         if (e.target === elements.bandoModal) chiudiDettaglio();
     });
@@ -676,6 +684,8 @@ function mostraContenuti() {
         avvisoInTesta(`⚠️ Nessun cambiamento nei bandi da ${giorni} giorni. Le scadenze qui sotto restano aggiornate, ` +
             `ma se ti sembra troppo tempo controlla che il controllo automatico giri ancora.`);
     }
+
+    if (!state.modalitaRipiego) mostraNovita();
 }
 
 function mostraErrore(errorePrincipale, erroreRipiego) {
@@ -980,10 +990,7 @@ function render() {
         solo: conModalita('singola'),
         partner: conModalita('partenariato'),
         daVerificare: conModalita('daVerificare'),
-        scadenza: nostri.filter(b =>
-            b.deadlineStatus?.days !== null &&
-            b.deadlineStatus?.days !== undefined &&
-            b.deadlineStatus.days <= sogliaScadenza),
+        scadenza: nostri.filter(b => inScadenzaEntro(b, sogliaScadenza)),
         rete: perLaRete,
         tutti: attivi,
         archivio: scaduti
@@ -1011,15 +1018,19 @@ function render() {
         gridEl.hidden = visibili.length === 0;
         emptyEl.hidden = visibili.length > 0;
 
-        if (visibili.length === 0 && (state.searchQuery || state.activeSource !== 'all' || scelta !== 'all')) {
-            emptyEl.textContent = 'Nessun bando corrisponde ai filtri.';
-        }
+        // Il testo originale si conserva al primo giro: dopo "Azzera" deve tornare
+        emptyEl.dataset.testo ??= emptyEl.textContent;
+        emptyEl.textContent = visibili.length === 0 && filtriAttivi() > 0
+            ? 'Nessun bando corrisponde ai filtri.'
+            : emptyEl.dataset.testo;
     });
 
-    el('statNuovi').textContent = gruppi.nuovi.length;
-    el('statSolo').textContent = gruppi.solo.length;
-    el('statPartner').textContent = gruppi.partner.length;
-    el('statScadenza').textContent = gruppi.scadenza.length;
+    // Le pillole in alto contano tutti i bandi attivi, da intermediare compresi
+    el('statAttivi').textContent = attivi.length;
+    el('statNuovi').textContent = attivi.filter(b => b.isNew).length;
+    el('statScadenza').textContent = attivi.filter(b => inScadenzaEntro(b, sogliaScadenza)).length;
+    el('statPrioritaA').textContent = attivi.filter(b => prioritaDi(b) === 'A').length;
+    renderCruscotto(attivi);
     el('tabCountNostri').textContent = nostri.length;
     el('tabCountRete').textContent = gruppi.rete.length;
     el('tabCountTutti').textContent = gruppi.tutti.length;
@@ -1051,7 +1062,7 @@ function statoDiscordante(bando) {
 
 /** Mostra una sola schermata alla volta. */
 function mostraVista(vista) {
-    state.activeView = VISTE[vista] ? vista : 'panoramica';
+    state.activeView = VISTE[vista] ? vista : 'cruscotto';
 
     Object.entries(VISTE).forEach(([nome, id]) => {
         const elemento = el(id);
@@ -1061,6 +1072,140 @@ function mostraVista(vista) {
     elements.viewTabs.querySelectorAll('.view-tab').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.view === state.activeView);
     });
+}
+
+/** Vero se il bando ha una data e scade entro `giorni` (oggi compreso). */
+function inScadenzaEntro(bando, giorni) {
+    const d = bando.deadlineStatus?.days;
+    return d !== null && d !== undefined && d >= 0 && d <= giorni;
+}
+
+const MESI_BREVI = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
+
+/** Le tre parti del cruscotto, sui bandi attivi che passano i filtri. */
+function renderCruscotto(attivi) {
+    // 1. Prossime scadenze: tutti quelli con una data, dal più vicino
+    const conData = attivi
+        .filter(b => b.deadlineStatus?.days !== null && b.deadlineStatus?.days !== undefined)
+        .sort((a, b) => a.deadlineStatus.days - b.deadlineStatus.days);
+    const senzaData = attivi.length - conData.length;
+    const annoCorrente = new Date().getFullYear();
+
+    el('countProssime').textContent = conData.length;
+    el('scadenzario').innerHTML = conData.map(b => {
+        const data = new Date(b.deadline);
+        const { days, level } = b.deadlineStatus;
+        const quando = days === 0 ? 'oggi' : days === 1 ? 'domani' : `tra ${days} giorni`;
+        const prio = prioritaDi(b);
+        const meta = [
+            escapeHTML(b.source || ''),
+            b.classe === 'rete' ? 'da intermediare' : 'adatto a noi',
+            prio ? `priorità ${prio}` : ''
+        ].filter(Boolean).join(' · ');
+        return `<li><button type="button" class="scad-riga" data-id="${escapeAttr(b.id)}">
+            <span class="scad-data"><strong>${data.getDate()}</strong> ${MESI_BREVI[data.getMonth()]}${data.getFullYear() !== annoCorrente ? ` ${data.getFullYear()}` : ''}</span>
+            <span class="scad-corpo">
+                <span class="scad-titolo">${escapeHTML(b.title)}</span>
+                <span class="scad-meta">${meta}</span>
+            </span>
+            <span class="scad-giorni livello-${level}">${quando}</span>
+        </button></li>`;
+    }).join('');
+    el('scadenzario').hidden = conData.length === 0;
+    el('emptyProssime').hidden = conData.length > 0;
+    el('scadenzarioNota').hidden = senzaData === 0;
+    el('scadenzarioNota').textContent = `Altri ${senzaData} bandi attivi sono a sportello o senza una data indicata: li trovi in "Tutti i bandi".`;
+
+    // 2. Priorità A, dal più urgente (l'ordine di bandi.json è già per urgenza)
+    const prioA = attivi.filter(b => prioritaDi(b) === 'A');
+    el('countPrioritaA').textContent = prioA.length;
+    el('gridPrioritaA').innerHTML = prioA.map(b => cardBando(b)).join('');
+    el('gridPrioritaA').hidden = prioA.length === 0;
+    el('emptyPrioritaA').hidden = prioA.length > 0;
+
+    // 3. Salute delle fonti. `fonti` lo scrive il monitor da dicembre 2026;
+    //    sui dati più vecchi si ripiega su perFonte, senza le voci lette.
+    const attiviPerFonte = {};
+    state.bandi.filter(b => b.attivo !== false).forEach(b => {
+        attiviPerFonte[b.source] = (attiviPerFonte[b.source] || 0) + 1;
+    });
+    const fonti = Array.isArray(state.meta.fonti) && state.meta.fonti.length
+        ? state.meta.fonti
+        : Object.keys(state.meta.perFonte || {}).map(nome => ({ nome, voci: null, errore: null }));
+    const statoDi = f => f.errore ? 'errore' : f.voci === 0 ? 'vuota' : 'ok';
+    const ordine = { errore: 0, vuota: 1, ok: 2 };
+    const righe = [...fonti].sort((a, b) =>
+        ordine[statoDi(a)] - ordine[statoDi(b)] || (attiviPerFonte[b.nome] || 0) - (attiviPerFonte[a.nome] || 0));
+
+    el('fontiCorpo').innerHTML = righe.map(f => {
+        const stato = statoDi(f);
+        const etichetta = stato === 'errore' ? `Errore: ${escapeHTML(f.errore)}`
+            : stato === 'vuota' ? 'Nessuna voce all\'ultimo giro' : 'Funziona';
+        const nome = f.url
+            ? `<a href="${linkSicuro(f.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(f.nome)}</a>`
+            : escapeHTML(f.nome);
+        return `<tr>
+            <th scope="row">${nome}</th>
+            <td class="num">${f.voci ?? '–'}</td>
+            <td class="num">${attiviPerFonte[f.nome] || 0}</td>
+            <td><span class="fonte-stato is-${stato}">${etichetta}</span></td>
+        </tr>`;
+    }).join('');
+
+    const problemi = righe.filter(f => statoDi(f) !== 'ok').length;
+    const scartati = state.meta?.counts?.fuoriTema || 0;
+    el('fontiSottotitolo').textContent =
+        `${fonti.length} fonti, ${problemi ? `${problemi} senza risultati all'ultimo controllo` : 'tutte con risultati'}` +
+        (scartati ? ` · ${scartati} voci scartate perché fuori tema` : '');
+}
+
+// === Cosa è cambiato dall'ultima visita ===
+const CHIAVE_VISITA = 'bandi-monitor:ultima-visita';
+
+/**
+ * Al primo caricamento della giornata mostra cosa è successo dall'ultima
+ * volta: bandi comparsi, scaduti, o che scadono entro una settimana. Se non
+ * è cambiato niente non si apre. La data dell'ultima visita sta nel browser.
+ */
+function mostraNovita() {
+    let precedente = null;
+    try {
+        precedente = localStorage.getItem(CHIAVE_VISITA);
+        localStorage.setItem(CHIAVE_VISITA, new Date().toISOString());
+    } catch (e) {
+        return; // navigazione privata: niente memoria, niente popup
+    }
+    const da = precedente ? new Date(precedente) : null;
+    if (!da || isNaN(da)) return;
+
+    const adesso = new Date();
+    const attivi = state.bandi.filter(b => b.attivo !== false);
+    const comparsi = attivi.filter(b => b.segnalatoIl && new Date(b.segnalatoIl) > da);
+    const scaduti = state.bandi.filter(b => b.attivo === false && b.deadline &&
+        new Date(b.deadline) > da && new Date(b.deadline) <= adesso);
+    const urgenti = attivi.filter(b => inScadenzaEntro(b, 7));
+
+    if (!comparsi.length && !scaduti.length && !urgenti.length) return;
+
+    const voce = (b, nota) => `<li><button type="button" class="novita-voce" data-id="${escapeAttr(b.id)}">
+        <span class="novita-titolo">${escapeHTML(b.title)}</span>
+        <span class="novita-nota">${nota}</span></button></li>`;
+    const blocco = (titolo, lista, nota) => lista.length
+        ? `<section class="novita-blocco"><h3>${titolo} <span class="section-count">${lista.length}</span></h3>
+           <ul>${lista.map(b => voce(b, nota(b))).join('')}</ul></section>`
+        : '';
+
+    el('novitaTitolo').textContent = `Dall'ultima visita (${formatDateTime(da)})`;
+    el('novitaBody').innerHTML =
+        blocco('⏳ Scadono entro 7 giorni', urgenti, b => `${escapeHTML(b.deadlineStatus.label.toLowerCase())} · ${formatDate(b.deadline)}`) +
+        blocco('🆕 Bandi nuovi', comparsi, b => `${escapeHTML(b.source || '')} · ${b.classe === 'rete' ? 'da intermediare' : 'adatto a noi'}`) +
+        blocco('🗄️ Scaduti nel frattempo', scaduti, b => `scaduto il ${formatDate(b.deadline)}`);
+    el('novitaModal').hidden = false;
+    el('novitaClose').focus();
+}
+
+function chiudiNovita() {
+    el('novitaModal').hidden = true;
 }
 
 function cardBando(bando, archiviato = false) {
@@ -1114,7 +1259,7 @@ function cardBando(bando, archiviato = false) {
                 </div>
 
                 <h3 class="card-title">
-                    <a href="${escapeAttr(bando.link)}" target="_blank" rel="noopener noreferrer">${escapeHTML(bando.title)}</a>
+                    <a href="${linkSicuro(bando.link)}" target="_blank" rel="noopener noreferrer">${escapeHTML(bando.title)}</a>
                 </h3>
 
                 ${(bando.motivi || []).length ? `
@@ -1147,13 +1292,13 @@ function cardBando(bando, archiviato = false) {
 
             <div class="card-footer">
                 <span class="card-detail-hint">🧭 Perché e come partecipare</span>
-                <a href="${escapeAttr(bando.link)}" target="_blank" rel="noopener noreferrer" class="card-link">
+                <a href="${linkSicuro(bando.link)}" target="_blank" rel="noopener noreferrer" class="card-link">
                     Vai al bando
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M5 12h14M12 5l7 7-7 7"/>
                     </svg>
                 </a>
-                ${bando.sourceUrl ? `<a href="${escapeAttr(bando.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="card-source-link">Vedi sul sito originale →</a>` : ''}
+                ${bando.sourceUrl ? `<a href="${linkSicuro(bando.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="card-source-link">Vedi sul sito originale →</a>` : ''}
             </div>
         </article>
     `;
@@ -1217,7 +1362,7 @@ function ancheSuHTML(bando) {
     return `
         <div class="dettaglio-anche-su">
             <span class="meta-icon">🔗</span> Segnalato anche da:
-            ${copie.map(c => `<a href="${escapeAttr(c.link)}" target="_blank" rel="noopener noreferrer">${iconaFonte(c.fonte)} ${escapeHTML(c.fonte)}</a>`).join(' · ')}
+            ${copie.map(c => `<a href="${linkSicuro(c.link)}" target="_blank" rel="noopener noreferrer">${iconaFonte(c.fonte)} ${escapeHTML(c.fonte)}</a>`).join(' · ')}
         </div>`;
 }
 
@@ -1236,7 +1381,7 @@ function documentiHTML(bando) {
         <section class="dettaglio-sezione">
             <h3>📎 Documenti e allegati</h3>
             <ul class="dettaglio-lista dettaglio-documenti">
-                ${documenti.map(d => `<li><a href="${escapeAttr(d.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(d.label)}</a></li>`).join('')}
+                ${documenti.map(d => `<li><a href="${linkSicuro(d.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(d.label)}</a></li>`).join('')}
             </ul>
         </section>`;
 }
@@ -1319,9 +1464,9 @@ function dettaglioBando(bando) {
         ${documentiHTML(bando)}
         ${ancheSuHTML(bando)}
         <div class="dettaglio-azioni">
-            <a href="${escapeAttr(bando.link)}" target="_blank" rel="noopener noreferrer" class="btn-primary dettaglio-vai">Vai al bando ufficiale →</a>
-            ${bando.linkNotizia ? `<a href="${escapeAttr(bando.linkNotizia)}" target="_blank" rel="noopener noreferrer" class="card-source-link">La notizia dell'ente</a>` : ''}
-            ${bando.sourceUrl ? `<a href="${escapeAttr(bando.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="card-source-link">Vedi sul sito della fonte</a>` : ''}
+            <a href="${linkSicuro(bando.link)}" target="_blank" rel="noopener noreferrer" class="btn-primary dettaglio-vai">Vai al bando ufficiale →</a>
+            ${bando.linkNotizia ? `<a href="${linkSicuro(bando.linkNotizia)}" target="_blank" rel="noopener noreferrer" class="card-source-link">La notizia dell'ente</a>` : ''}
+            ${bando.sourceUrl ? `<a href="${linkSicuro(bando.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="card-source-link">Vedi sul sito della fonte</a>` : ''}
         </div>
     `;
 }
@@ -1383,6 +1528,11 @@ function escapeHTML(value) {
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;');
+}
+
+/** Per gli href: i link arrivano da siti esterni, e un `javascript:` partirebbe al clic. */
+function linkSicuro(url) {
+    return /^https?:\/\//i.test(String(url ?? '').trim()) ? escapeAttr(url) : '#';
 }
 
 function escapeAttr(value) {
