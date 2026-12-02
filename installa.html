@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Installa Bandi Monitor</title>
+    <meta name="theme-color" content="#0a0e17">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .guida { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+        .guida-testa { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+        .guida-testa img { width: 56px; height: 56px; border-radius: 14px; }
+        .guida h1 { font-size: 26px; line-height: 1.2; color: var(--text-primary); }
+        .guida-intro { color: var(--text-secondary); font-size: 15px; line-height: 1.6; margin-bottom: 28px; }
+        .installa-ora { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; padding: 18px 20px;
+            background: rgba(16, 185, 129, 0.1); border-radius: var(--radius-lg); margin-bottom: 28px; }
+        .installa-ora p { flex: 1 1 220px; color: var(--text-primary); font-size: 14px; line-height: 1.5; }
+        .piattaforma { background: var(--bg-glass); border-radius: var(--radius-lg); padding: 20px 22px; margin-bottom: 14px; }
+        .piattaforma.e-tua { background: rgba(255, 255, 255, 0.07); }
+        .piattaforma h2 { display: flex; align-items: center; gap: 10px; font-size: 17px; color: var(--text-primary); margin-bottom: 12px; }
+        .piattaforma .tua { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: var(--radius-pill);
+            background: rgba(16, 185, 129, 0.18); color: var(--accent-emerald); }
+        .piattaforma ol { margin: 0; padding-left: 22px; color: var(--text-secondary); font-size: 14px; line-height: 1.7; }
+        .piattaforma li::marker { color: var(--accent-emerald); font-weight: 700; }
+        .piattaforma strong { color: var(--text-primary); font-weight: 600; }
+        .tasto { display: inline-block; min-width: 22px; padding: 0 6px; border-radius: 6px; text-align: center;
+            background: rgba(255, 255, 255, 0.1); color: var(--text-primary); font-weight: 700; }
+        .nota { color: var(--text-secondary); font-size: 13px; line-height: 1.6; margin-top: 8px; }
+        .torna { display: inline-block; margin-top: 24px; color: var(--accent-emerald); font-weight: 600; text-decoration: none; }
+        .torna:hover { text-decoration: underline; text-underline-offset: 3px; }
+    </style>
+</head>
+<body>
+    <main class="guida">
+        <div class="guida-testa">
+            <img src="icon-192.png" alt="">
+            <h1>Bandi Monitor come app</h1>
+        </div>
+        <p class="guida-intro">
+            Un'icona sulla schermata Home (o sul desktop) che apre subito i bandi, a tutto schermo,
+            senza cercare il link. Si fa una volta sola e non serve scaricare niente dagli store.
+        </p>
+
+        <!-- Compare solo dove il browser sa installare da solo (Chrome su Android e computer) -->
+        <div class="installa-ora" id="installaOra" hidden>
+            <p>Il tuo browser può installarla adesso, con un tocco.</p>
+            <button type="button" class="btn-primary" id="installaBtn">📲 Installa Bandi Monitor</button>
+        </div>
+        <div class="installa-ora" id="giaInstallata" hidden>
+            <p>✅ Stai già usando Bandi Monitor come app.</p>
+        </div>
+
+        <section class="piattaforma" data-piattaforma="android">
+            <h2>🤖 Android</h2>
+            <ol>
+                <li>Apri <strong>luigi-00-tt.github.io/bandi-monitor-sito</strong> in <strong>Chrome</strong>.</li>
+                <li>Tocca <span class="tasto">⋮</span> in alto a destra.</li>
+                <li>Scegli <strong>Aggiungi a schermata Home</strong>, poi <strong>Installa</strong>.</li>
+            </ol>
+            <p class="nota">Se apri il link da Telegram e si apre dentro Telegram, tocca <span class="tasto">⋮</span> e scegli "Apri in Chrome".</p>
+        </section>
+
+        <section class="piattaforma" data-piattaforma="ios">
+            <h2>🍎 iPhone e iPad</h2>
+            <ol>
+                <li>Apri il sito in <strong>Safari</strong> (non da dentro Telegram).</li>
+                <li>Tocca <strong>Condividi</strong>: il quadrato con la freccia verso l'alto <span class="tasto">⬆</span>.</li>
+                <li>Scorri e scegli <strong>Aggiungi alla schermata Home</strong>, poi <strong>Aggiungi</strong>.</li>
+            </ol>
+            <p class="nota">Da Telegram: tieni premuto il link e scegli "Apri in Safari".</p>
+        </section>
+
+        <section class="piattaforma" data-piattaforma="computer">
+            <h2>💻 Computer</h2>
+            <ol>
+                <li>Apri il sito in <strong>Chrome</strong> o <strong>Edge</strong>.</li>
+                <li>Clicca l'icona <strong>Installa</strong> a destra nella barra degli indirizzi.</li>
+                <li>Non la vedi? Menu <span class="tasto">⋮</span> → <strong>Trasmetti, salva e condividi</strong> → <strong>Installa pagina come app</strong>.</li>
+            </ol>
+        </section>
+
+        <a class="torna" href="./">← Torna ai bandi</a>
+    </main>
+
+    <script>
+        // La sezione del proprio telefono va in evidenza, e per prima
+        const ua = navigator.userAgent;
+        const tua = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+            : /Android/.test(ua) ? 'android' : 'computer';
+        const sezione = document.querySelector(`[data-piattaforma="${tua}"]`);
+        sezione.classList.add('e-tua');
+        sezione.querySelector('h2').insertAdjacentHTML('beforeend', '<span class="tua">il tuo</span>');
+        sezione.parentNode.insertBefore(sezione, document.querySelector('.piattaforma'));
+
+        if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
+            document.getElementById('giaInstallata').hidden = false;
+        }
+
+        let richiesta = null;
+        window.addEventListener('beforeinstallprompt', e => {
+            e.preventDefault();
+            richiesta = e;
+            document.getElementById('installaOra').hidden = false;
+        });
+        document.getElementById('installaBtn').addEventListener('click', async () => {
+            if (!richiesta) return;
+            richiesta.prompt();
+            await richiesta.userChoice;
+            richiesta = null;
+            document.getElementById('installaOra').hidden = true;
+        });
+        window.addEventListener('appinstalled', () => {
+            document.getElementById('installaOra').hidden = true;
+            document.getElementById('giaInstallata').hidden = false;
+        });
+
+        if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+    </script>
+</body>
+</html>

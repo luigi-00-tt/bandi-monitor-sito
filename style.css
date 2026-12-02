@@ -1993,3 +1993,14 @@ a.btn-primary {
     .scad-giorni { grid-column: 2; justify-self: start; }
     .fonti-tabella th, .fonti-tabella td { padding: 8px 10px; }
 }
+
+/* Link alla guida d'installazione nel piede */
+.footer-sub a {
+    color: var(--accent-emerald);
+    text-decoration: none;
+}
+
+.footer-sub a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

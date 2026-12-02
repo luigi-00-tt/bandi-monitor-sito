@@ -389,6 +389,7 @@ function initEventListeners() {
     // Le barre fisse cambiano altezza col riquadro (sotto i 768px
     // l'intestazione va a colonna): il CSS la deve sapere, non indovinare.
     window.addEventListener('resize', debounce(misuraBarre, 150));
+    window.addEventListener('hashchange', apriDaIndirizzo);
     if (window.ResizeObserver) {
         const osservatore = new ResizeObserver(misuraBarre);
         if (elements.header) osservatore.observe(elements.header);
@@ -685,7 +686,19 @@ function mostraContenuti() {
             `ma se ti sembra troppo tempo controlla che il controllo automatico giri ancora.`);
     }
 
-    if (!state.modalitaRipiego) mostraNovita();
+    // Chi arriva dal link "Dettagli sul sito" di Telegram vede subito la
+    // scheda di quel bando, al posto del popup delle novità
+    if (!apriDaIndirizzo() && !state.modalitaRipiego) mostraNovita();
+}
+
+/** Apre la scheda indicata in `#bando=<id>`, se c'è. Ritorna true se l'ha aperta. */
+function apriDaIndirizzo() {
+    const trovato = location.hash.match(/^#bando=(.+)$/);
+    if (!trovato) return false;
+    const id = decodeURIComponent(trovato[1]);
+    if (!state.bandi.some(b => b.id === id)) return false;
+    apriDettaglio(id);
+    return true;
 }
 
 function mostraErrore(errorePrincipale, erroreRipiego) {
@@ -1341,6 +1354,8 @@ function apriDettaglio(id) {
 
 function chiudiDettaglio() {
     elements.bandoModal.hidden = true;
+    // Senza, ricaricando la pagina si riaprirebbe la stessa scheda
+    if (location.hash.startsWith('#bando=')) history.replaceState(null, '', location.pathname + location.search);
 }
 
 function elenco(voci) {
