@@ -583,7 +583,7 @@ function calcolaScadenza(bando) {
     // chiuso non si presentano più domande, scadenza o meno
     if (bando.isOpen === false) {
         return {
-            level: 'closed', days: null, emoji: '⛔', color: '#64748b',
+            level: 'closed', days: null, emoji: '⛔', color: '#8391a7',
             label: (bando.statoLabel || 'CHIUSO').toUpperCase()
         };
     }
@@ -595,7 +595,7 @@ function calcolaScadenza(bando) {
     }
 
     if (giorni < 0) {
-        return { level: 'expired', days: giorni, emoji: '⛔', color: '#64748b', label: 'SCADUTO' };
+        return { level: 'expired', days: giorni, emoji: '⛔', color: '#8391a7', label: 'SCADUTO' };
     }
 
     const etichetta = giorni === 0 ? 'SCADE OGGI' : giorni === 1 ? 'SCADE DOMANI' : `SCADE TRA ${giorni} GIORNI`;

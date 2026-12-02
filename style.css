@@ -16,17 +16,19 @@
     --accent-emerald: #34d399;
     --accent-teal: #14b8a6;
     --accent-blue: #3b82f6;
-    --accent-purple: #8b5cf6;
+    --accent-purple: #a78bfa; /* era #8b5cf6: 3.6:1 sul fondo scuro, sotto il minimo per il testo */
     --accent-amber: #f59e0b;
     --accent-rose: #f43f5e;
     
     --text-primary: #f1f5f9;
     --text-secondary: #94a3b8;
-    --text-muted: #64748b;
+    --text-muted: #8391a7; /* era #64748b: 3.2-4.1:1, sotto il 4.5:1 del testo normale */
     
     --border-subtle: rgba(255, 255, 255, 0.06);
     --border-glass: rgba(255, 255, 255, 0.1);
     
+    /* Superfici piene con testo bianco sopra: il verde chiaro dava 2.5:1 */
+    --fill-accent: linear-gradient(135deg, #047857, #0f766e);
     --gradient-hero: linear-gradient(135deg, #064e3b 0%, #0a0e17 50%, #1e1b4b 100%);
     --gradient-card-relevant: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(20, 184, 166, 0.05) 100%);
     --gradient-card-new: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(139, 92, 246, 0.05) 100%);
@@ -1036,7 +1038,7 @@ body {
     height: 56px;
     border-radius: 50%;
     border: none;
-    background: linear-gradient(135deg, var(--accent-green), var(--accent-teal));
+    background: var(--fill-accent);
     color: white;
     cursor: pointer;
     z-index: 50;
@@ -1328,7 +1330,7 @@ body {
 }
 
 .view-tab.active {
-    background: linear-gradient(135deg, var(--accent-green), var(--accent-teal));
+    background: var(--fill-accent);
     color: #fff;
     box-shadow: var(--shadow-glow-green);
 }
@@ -1435,7 +1437,7 @@ body {
     margin-bottom: 16px;
 }
 
-.error-state h3 {
+.error-state h2 {
     font-size: 20px;
     color: var(--text-primary);
     margin-bottom: 8px;
@@ -1456,7 +1458,7 @@ body {
 
 .btn-primary {
     padding: 12px 28px;
-    background: linear-gradient(135deg, var(--accent-green), var(--accent-teal));
+    background: var(--fill-accent);
     color: #fff;
     border: none;
     border-radius: var(--radius-sm);
