@@ -1233,20 +1233,17 @@ function cardBando(bando, archiviato = false) {
 
     const perLaRete = bando.classe === 'rete';
 
-    // Il ruolo che giochiamo in questo bando, al posto del vecchio badge
-    // "rilevante" che era identico su tutte le card
-    const ruoloBadge = bando.ruolo
-        ? `<span class="badge badge-ruolo ${perLaRete ? 'is-rete' : ''}">${perLaRete ? '🤝' : '🎯'} ${escapeHTML(bando.ruolo)}</span>`
-        : '';
-
     const prioritaBadge = badgePriorita(bando);
 
-    // Da soli o con partner: la prima cosa da sapere guardando una card,
-    // perché dice se il lavoro è di due settimane o di mesi
+    // Chi siamo in questo bando, come si partecipa e chi lo pubblica: prima
+    // erano tre etichette colorate in più, ora una riga che si legge di seguito.
+    // Da soli o con partner resta in evidenza: dice se il lavoro è di settimane o di mesi.
     const modo = CONFIG.partecipazione.find(p => p.key === partecipazioneDi(bando));
-    const partecipazioneBadge = modo
-        ? `<span class="badge badge-partecipazione is-${modo.key}">${modo.icona} ${escapeHTML(modo.label)}</span>`
-        : '';
+    const chi = [
+        !archiviato && bando.ruolo ? `${perLaRete ? '🤝' : '🎯'} ${escapeHTML(bando.ruolo)}` : '',
+        !archiviato && modo ? `<strong>${modo.icona} ${escapeHTML(modo.label)}</strong>` : '',
+        `${iconaFonte(bando.source)} ${escapeHTML(bando.source || '')}`
+    ].filter(Boolean).map(x => `<span>${x}</span>`).join('');
 
     // Le due scadenze dei bandi a fasi: senza, la prima passata fa credere
     // che il bando sia chiuso
@@ -1263,19 +1260,18 @@ function cardBando(bando, archiviato = false) {
                 <div class="card-badges">
                     ${bando.isNew && !archiviato ? '<span class="badge badge-new">✨ Nuovo</span>' : ''}
                     ${archiviato ? '' : prioritaBadge}
-                    ${archiviato ? '' : partecipazioneBadge}
-                    ${archiviato ? '' : ruoloBadge}
                     <span class="badge badge-deadline" style="background: ${hexToRgba(colore, 0.15)}; color: ${colore};">
                         ${status.emoji || '⚪'} ${escapeHTML(status.label || 'SCADENZA NON RILEVATA')}
                     </span>
-                    <span class="badge badge-source">${iconaFonte(bando.source)} ${escapeHTML(bando.source || '')}</span>
                 </div>
 
                 <h3 class="card-title">
                     <a href="${linkSicuro(bando.link)}" target="_blank" rel="noopener noreferrer">${escapeHTML(bando.title)}</a>
                 </h3>
 
-                ${(bando.motivi || []).length ? `
+                <p class="card-chi">${chi}</p>
+
+                ${(bando.motivi || []).length && !bando.valutazione?.nota ? `
                     <div class="card-keywords">
                         <span class="meta-item card-motivi">
                             🧭 Perché ci riguarda: ${escapeHTML(bando.motivi.join(' · '))}
@@ -1283,7 +1279,7 @@ function cardBando(bando, archiviato = false) {
                     </div>` : ''}
 
                 ${bando.valutazione ? `
-                    <div class="card-valutazione ${perLaRete ? 'is-rete' : ''} ${bando.classe === 'fuori' ? 'is-scartato' : ''}">
+                    <div class="card-valutazione">
                         <strong>${bando.valutazione.automatica ? '🤖 Analisi automatica' : '✍️ Valutato da te'}${bando.valutazione.aggiornato ? ` il ${formatDate(bando.valutazione.aggiornato)}` : ''}</strong>
                         ${bando.valutazione.nota ? `<p>${escapeHTML(bando.valutazione.nota)}</p>` : ''}
                     </div>` : ''}
@@ -1358,10 +1354,6 @@ function chiudiDettaglio() {
     if (location.hash.startsWith('#bando=')) history.replaceState(null, '', location.pathname + location.search);
 }
 
-function elenco(voci) {
-    return `<ul class="dettaglio-lista">${voci.map(v => `<li>${escapeHTML(v)}</li>`).join('')}</ul>`;
-}
-
 /**
  * Le altre fonti che pubblicano lo stesso bando.
  *
@@ -1393,9 +1385,9 @@ function documentiHTML(bando) {
     if (!documenti.length) return '';
 
     return `
-        <section class="dettaglio-sezione">
+        <section class="dett-sezione">
             <h3>📎 Documenti e allegati</h3>
-            <ul class="dettaglio-lista dettaglio-documenti">
+            <ul class="dett-punti dett-documenti">
                 ${documenti.map(d => `<li><a href="${linkSicuro(d.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(d.label)}</a></li>`).join('')}
             </ul>
         </section>`;
@@ -1410,7 +1402,11 @@ function dettaglioBando(bando) {
 
     const scadenzaTesto = bando.deadline
         ? formatDate(bando.deadline)
-        : bando.aSportello ? 'fino a esaurimento risorse' : 'non indicata';
+        : bando.aSportello ? 'A sportello' : 'Non indicata';
+    // "SCADE TRA 28 GIORNI" → "Scade tra 28 giorni": le maiuscole servono sulle card, qui si legge
+    const statoScadenza = status.label
+        ? status.label.charAt(0) + status.label.slice(1).toLowerCase()
+        : '';
 
     const modo = CONFIG.partecipazione.find(p => p.key === partecipazioneDi(bando));
     const partner = partnerRichiestiDi(bando);
@@ -1418,40 +1414,44 @@ function dettaglioBando(bando) {
     const badges = [
         verdetto ? `<span class="badge badge-verdetto ${verdetto.classe}">${verdetto.label}</span>` : '',
         prio ? `<span class="badge badge-priorita ${prio.classe}">${escapeHTML(prio.label)}</span>` : '',
-        `<span class="badge badge-deadline" style="background: ${hexToRgba(colore, 0.15)}; color: ${colore};">${status.emoji || '⚪'} ${escapeHTML(status.label || 'SCADENZA NON RILEVATA')}</span>`,
         `<span class="badge badge-source">${iconaFonte(bando.source)} ${escapeHTML(bando.source || '')}</span>`
     ].filter(Boolean).join('');
 
-    // Con la valutazione a mano si mostrano perché e come; senza, i motivi
+    // Le tre cose da sapere prima di leggere il resto: quando, come, che parte giochiamo
+    const fatti = [
+        `<div><dt>Scadenza</dt><dd><strong style="color: ${colore};">${escapeHTML(scadenzaTesto)}</strong>` +
+            `${statoScadenza ? `<span>${escapeHTML(statoScadenza)}</span>` : ''}</dd></div>`,
+        modo ? `<div><dt>Si partecipa</dt><dd><strong>${modo.icona} ${escapeHTML(modo.label)}</strong>` +
+            `<span>${escapeHTML(partner || modo.spiega)}</span></dd></div>` : '',
+        bando.ruolo ? `<div><dt>Il nostro ruolo</dt><dd><strong>${bando.classe === 'rete' ? '🤝' : '🎯'} ${escapeHTML(bando.ruolo)}</strong></dd></div>` : ''
+    ].filter(Boolean).join('');
+
+    // Con la valutazione si mostrano sintesi, perché e come; senza, i motivi
     // della classificazione automatica e l'avviso che manca il giudizio umano.
     let corpo;
     if (v && ((v.perche || []).length || (v.come || []).length || v.nota)) {
         corpo = `
+            ${v.nota ? `<p class="dett-sintesi">${escapeHTML(v.nota)}</p>` : ''}
             ${(v.perche || []).length ? `
-                <section class="dettaglio-sezione">
+                <section class="dett-sezione">
                     <h3>🧭 Perché possiamo usufruirne</h3>
-                    ${elenco(v.perche)}
+                    <ul class="dett-punti">${v.perche.map(p => `<li>${escapeHTML(p)}</li>`).join('')}</ul>
                 </section>` : ''}
             ${(v.come || []).length ? `
-                <section class="dettaglio-sezione">
+                <section class="dett-sezione">
                     <h3>🚀 Come partecipare</h3>
-                    ${elenco(v.come)}
-                </section>` : ''}
-            ${v.nota ? `
-                <section class="dettaglio-sezione dettaglio-nota">
-                    <h3>✍️ In sintesi</h3>
-                    <p>${escapeHTML(v.nota)}</p>
+                    <ol class="dett-passi">${v.come.map(p => `<li>${escapeHTML(p)}</li>`).join('')}</ol>
                 </section>` : ''}
             ${v.automatica ? `<p class="dettaglio-aggiornato">🤖 Analisi fatta automaticamente da Claude${v.aggiornato ? ` il ${formatDate(v.aggiornato)}` : ''} sul profilo della società: verificala prima di muoverti. Il tuo verdetto in <code>valutazioni.json</code> la sostituisce.</p>`
                 : v.aggiornato ? `<p class="dettaglio-aggiornato">✍️ Valutato da te il ${formatDate(v.aggiornato)}</p>` : ''}
         `;
     } else {
         corpo = `
-            <section class="dettaglio-sezione">
+            <section class="dett-sezione">
                 <h3>🧭 Perché il monitor l'ha selezionato</h3>
                 ${(bando.motivi || []).length
-                    ? elenco(bando.motivi)
-                    : '<p>Selezionato dalla classificazione automatica sul profilo della società.</p>'}
+                    ? `<ul class="dett-punti">${bando.motivi.map(m => `<li>${escapeHTML(m)}</li>`).join('')}</ul>`
+                    : '<p class="dett-testo">Selezionato dalla classificazione automatica sul profilo della società.</p>'}
                 <p class="dettaglio-avviso">Questo bando non ha ancora un'analisi: al prossimo controllo giornaliero
                 verrà analizzato automaticamente e qui compariranno il perché e il come. Un tuo verdetto in
                 <code>valutazioni.json</code> vince comunque sull'analisi automatica.</p>
@@ -1459,24 +1459,20 @@ function dettaglioBando(bando) {
         `;
     }
 
-    const fasiRiga = (bando.fasi || []).length > 1
-        ? `<span class="meta-item"><span class="meta-icon">🪜</span> Fasi: ${bando.fasi.map(f => formatDate(f)).join(' → ')}</span>`
-        : '';
+    const altro = [
+        (bando.fasi || []).length > 1 ? ['Fasi', bando.fasi.map(f => formatDate(f)).join(' → ')] : null,
+        ['Pubblicato', formatDate(bando.date)],
+        bando.statoLabel ? ['Stato alla fonte', bando.statoLabel] : null,
+        bando.programma ? ['Programma', bando.programma] : null
+    ].filter(Boolean);
 
     return `
         <h3 class="dettaglio-titolo">${escapeHTML(bando.title)}</h3>
         <div class="card-badges">${badges}</div>
+        <dl class="dett-fatti">${fatti}</dl>
         ${corpo}
-        <div class="card-meta dettaglio-meta">
-            ${fasiRiga}
-            <span class="meta-item"><span class="meta-icon">📅</span> Pubblicato: ${formatDate(bando.date)}</span>
-            <span class="meta-item"><span class="meta-icon">⏳</span> Scadenza: <strong style="color: ${colore};">${escapeHTML(scadenzaTesto)}</strong></span>
-            ${bando.statoLabel ? `<span class="meta-item"><span class="meta-icon">📋</span> Stato: <strong>${escapeHTML(bando.statoLabel)}</strong></span>` : ''}
-            ${modo ? `<span class="meta-item"><span class="meta-icon">${modo.icona}</span> Si partecipa: <strong style="color: ${modo.colore};">${escapeHTML(modo.label.toLowerCase())}</strong> – ${escapeHTML(partner || modo.spiega)}</span>` : ''}
-            ${bando.ruolo ? `<span class="meta-item"><span class="meta-icon">${bando.classe === 'rete' ? '🤝' : '🎯'}</span> Ruolo: <strong>${escapeHTML(bando.ruolo)}</strong></span>` : ''}
-            ${bando.programma ? `<span class="meta-item"><span class="meta-icon">🗂️</span> Programma: <strong>${escapeHTML(bando.programma)}</strong></span>` : ''}
-        </div>
         ${documentiHTML(bando)}
+        <dl class="dett-altro">${altro.map(([k, val]) => `<div><dt>${k}</dt><dd>${escapeHTML(val)}</dd></div>`).join('')}</dl>
         ${ancheSuHTML(bando)}
         <div class="dettaglio-azioni">
             <a href="${linkSicuro(bando.link)}" target="_blank" rel="noopener noreferrer" class="btn-primary dettaglio-vai">Vai al bando ufficiale →</a>
