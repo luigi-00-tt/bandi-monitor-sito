@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:46:00.807Z",
+  "generatedAt": "2026-12-04T06:48:00.913Z",
   "lastEmailSentAt": "2026-11-30T18:47:59.513Z",
   "nextEmailDueAt": "2026-12-07T18:47:59.513Z",
   "settings": {
@@ -16,7 +16,7 @@
     "totale": 66,
     "nostri": 1,
     "rete": 19,
-    "fuoriTema": 147
+    "fuoriTema": 151
   },
   "perFonte": {
     "Fincalabra": {
@@ -77,6 +77,134 @@
     "singola": 9,
     "partenariato": 11
   },
+  "fonti": [
+    {
+      "nome": "Calabria Europa",
+      "url": "https://calabriaeuropa.regione.calabria.it/bandi/",
+      "voci": 50,
+      "errore": null
+    },
+    {
+      "nome": "EU Funding & Tenders",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search",
+      "voci": 11,
+      "errore": null
+    },
+    {
+      "nome": "MIMIT",
+      "url": "https://www.mimit.gov.it/it/incentivi",
+      "voci": 10,
+      "errore": null
+    },
+    {
+      "nome": "MIMIT – misure e decreti",
+      "url": "https://www.mimit.gov.it/it/",
+      "voci": 0,
+      "errore": null
+    },
+    {
+      "nome": "EEN Italia",
+      "url": "https://www.een-italia.eu/",
+      "voci": 0,
+      "errore": null
+    },
+    {
+      "nome": "Regione Calabria",
+      "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
+      "voci": 24,
+      "errore": null
+    },
+    {
+      "nome": "Fincalabra",
+      "url": "https://www.fincalabra.it/web/index.php/bandi",
+      "voci": 21,
+      "errore": null
+    },
+    {
+      "nome": "Comune di Cosenza",
+      "url": "https://www.comune.cosenza.it/it/novita/avvisi",
+      "voci": 2,
+      "errore": null
+    },
+    {
+      "nome": "Comune di Catanzaro",
+      "url": "https://www.comune.catanzaro.it/novita/",
+      "voci": 0,
+      "errore": null
+    },
+    {
+      "nome": "Comune di Crotone",
+      "url": "https://www.comune.crotone.it/novita/",
+      "voci": 0,
+      "errore": null
+    },
+    {
+      "nome": "Agenda Urbana Reggio Calabria",
+      "url": "https://agendaurbanarc.reggiocal.it/",
+      "voci": 3,
+      "errore": null
+    },
+    {
+      "nome": "CCIAA Cosenza",
+      "url": "https://www.cs.camcom.it/it/content/service/versoleimprese-bandi-2026",
+      "voci": 13,
+      "errore": null
+    },
+    {
+      "nome": "Federterziario Calabria",
+      "url": "https://www.federterziariocalabria.it/category/bandi/",
+      "voci": 15,
+      "errore": null
+    },
+    {
+      "nome": "Confcommercio Cosenza",
+      "url": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
+      "voci": 15,
+      "errore": null
+    },
+    {
+      "nome": "Confartigianato Cosenza",
+      "url": "https://www.confartigianatocosenza.it/categoria/bandi-e-finanziamenti/",
+      "voci": 15,
+      "errore": null
+    },
+    {
+      "nome": "CNA Calabria",
+      "url": "https://calabria.cna.it/categorie/bandi-finanziamenti-agevolati-leggi-di-incentivo/",
+      "voci": 6,
+      "errore": null
+    },
+    {
+      "nome": "Unindustria Calabria",
+      "url": "https://unindustriacalabria.it/",
+      "voci": 12,
+      "errore": null
+    },
+    {
+      "nome": "Unical – Bandi europei",
+      "url": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/",
+      "voci": 10,
+      "errore": null
+    },
+    {
+      "nome": "Unical – Bandi nazionali",
+      "url": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/",
+      "voci": 10,
+      "errore": null
+    },
+    {
+      "nome": "Unical – Bandi regionali",
+      "url": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/",
+      "voci": 0,
+      "errore": null
+    },
+    {
+      "nome": "Interreg Grecia-Italia",
+      "url": "https://www.greece-italy.eu/calls/",
+      "voci": 0,
+      "errore": null
+    }
+  ],
   "bandi": [
     {
       "attivo": true,
