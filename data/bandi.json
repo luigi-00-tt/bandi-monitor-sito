@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T15:59:26.515Z",
-  "lastEmailSentAt": "2026-11-30T18:47:59.513Z",
-  "nextEmailDueAt": "2026-12-07T18:47:59.513Z",
+  "generatedAt": "2026-12-07T20:48:18.244Z",
+  "lastEmailSentAt": "2026-12-07T20:48:18.243Z",
+  "nextEmailDueAt": "2026-12-14T20:48:18.243Z",
   "settings": {
     "emailIntervalDays": 7,
     "expiringAlertDays": 30,
@@ -16,7 +16,7 @@
     "totale": 66,
     "nostri": 1,
     "rete": 19,
-    "fuoriTema": 151
+    "fuoriTema": 152
   },
   "perFonte": {
     "Fincalabra": {
@@ -129,7 +129,7 @@
     {
       "nome": "Comune di Catanzaro",
       "url": "https://www.comune.catanzaro.it/novita/",
-      "voci": 0,
+      "voci": 1,
       "errore": null
     },
     {
