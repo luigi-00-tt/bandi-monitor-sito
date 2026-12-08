@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:48:18.244Z",
+  "generatedAt": "2026-12-08T19:33:51.648Z",
   "lastEmailSentAt": "2026-12-07T20:48:18.243Z",
   "nextEmailDueAt": "2026-12-14T20:48:18.243Z",
   "settings": {
@@ -10,13 +10,13 @@
   },
   "counts": {
     "nuovi": 9,
-    "attivi": 20,
+    "attivi": 19,
     "inScadenza": 1,
-    "scaduti": 46,
+    "scaduti": 47,
     "totale": 66,
     "nostri": 1,
-    "rete": 19,
-    "fuoriTema": 152
+    "rete": 18,
+    "fuoriTema": 145
   },
   "perFonte": {
     "Fincalabra": {
@@ -39,10 +39,6 @@
       "totale": 7,
       "attivi": 2
     },
-    "MIMIT": {
-      "totale": 4,
-      "attivi": 1
-    },
     "Calabria Europa": {
       "totale": 12,
       "attivi": 1
@@ -59,6 +55,10 @@
       "totale": 1,
       "attivi": 0
     },
+    "MIMIT": {
+      "totale": 4,
+      "attivi": 0
+    },
     "Confartigianato Cosenza": {
       "totale": 2,
       "attivi": 0
@@ -70,11 +70,11 @@
   },
   "perAmbito": {
     "regionale": 6,
-    "nazionale": 3,
+    "nazionale": 2,
     "europeo": 11
   },
   "perPartecipazione": {
-    "singola": 9,
+    "singola": 8,
     "partenariato": 11
   },
   "fonti": [
@@ -123,7 +123,7 @@
     {
       "nome": "Comune di Cosenza",
       "url": "https://www.comune.cosenza.it/it/novita/avvisi",
-      "voci": 1,
+      "voci": 0,
       "errore": null
     },
     {
@@ -159,8 +159,8 @@
     {
       "nome": "Confcommercio Cosenza",
       "url": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
-      "voci": 15,
-      "errore": null
+      "voci": 0,
+      "errore": "connect ECONNREFUSED 37.179.199.110:443"
     },
     {
       "nome": "Confartigianato Cosenza",
@@ -1140,54 +1140,6 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore di macchinari e tecnologie",
-        "aggiornato": "2026-09-25T00:00:00.000Z"
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-09-10T11:00:17.760Z"
-    },
-    {
-      "attivo": true,
-      "id": "mimit-pmi-operanti-nella-filiera-della-moda",
-      "title": "PMI operanti nella filiera della moda",
-      "link": "https://www.mimit.gov.it/it/incentivi/pmi-operanti-nella-filiera-della-moda",
-      "source": "MIMIT",
-      "sourceUrl": "https://www.mimit.gov.it/it/incentivi",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "nazionale",
-      "programma": "Nazionali",
-      "partecipazione": "singola",
-      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
-      "ancheSu": null,
-      "date": "2026-09-08T15:19:20.000Z",
-      "deadline": null,
-      "aSportello": false,
-      "statoLabel": null,
-      "isOpen": null,
-      "relevanceScore": 2,
-      "relevanceKeywords": [
-        "pmi"
-      ],
-      "classe": "rete",
-      "ruolo": "segnalazione alla rete",
-      "motivi": [
-        "aiuti a PMI e nuove imprese"
-      ],
-      "decisoDaTe": true,
-      "valutazione": {
-        "verdetto": "rete",
-        "priorita": "C",
-        "ruolo": "segnalazione alla rete",
-        "nota": "Stesso discorso dell'altra misura moda: non siamo ammessi e oggi non abbiamo un fornitore tessile da proporre. Diventa interessante solo con un partner del riciclo tessile.",
-        "perche": [
-          "Riservato alle PMI della filiera moda.",
-          "Manca, nel catalogo, un fornitore del settore su cui costruire l'intermediazione."
-        ],
-        "come": [
-          "Riprenderlo se si firma con un'azienda di riciclo tessile (la mappatura CNA della filiera, via HERITAGETEX, era il canale per trovarla)."
-        ],
-        "partecipazione": "singola",
-        "partner": "nessuno per l'impresa beneficiaria",
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -2309,6 +2261,54 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-07-26T10:59:50.419Z"
+    },
+    {
+      "attivo": false,
+      "id": "mimit-pmi-operanti-nella-filiera-della-moda",
+      "title": "PMI operanti nella filiera della moda",
+      "link": "https://www.mimit.gov.it/it/incentivi/pmi-operanti-nella-filiera-della-moda",
+      "source": "MIMIT",
+      "sourceUrl": "https://www.mimit.gov.it/it/incentivi",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "nazionale",
+      "programma": "Nazionali",
+      "partecipazione": "singola",
+      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
+      "ancheSu": null,
+      "date": "2026-09-08T15:19:20.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 2,
+      "relevanceKeywords": [
+        "pmi"
+      ],
+      "classe": "rete",
+      "ruolo": "segnalazione alla rete",
+      "motivi": [
+        "aiuti a PMI e nuove imprese"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "C",
+        "ruolo": "segnalazione alla rete",
+        "nota": "Stesso discorso dell'altra misura moda: non siamo ammessi e oggi non abbiamo un fornitore tessile da proporre. Diventa interessante solo con un partner del riciclo tessile.",
+        "perche": [
+          "Riservato alle PMI della filiera moda.",
+          "Manca, nel catalogo, un fornitore del settore su cui costruire l'intermediazione."
+        ],
+        "come": [
+          "Riprenderlo se si firma con un'azienda di riciclo tessile (la mappatura CNA della filiera, via HERITAGETEX, era il canale per trovarla)."
+        ],
+        "partecipazione": "singola",
+        "partner": "nessuno per l'impresa beneficiaria",
+        "aggiornato": "2026-09-25T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-09-10T11:00:17.760Z"
     },
     {
       "attivo": false,
