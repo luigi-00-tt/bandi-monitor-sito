@@ -1038,5 +1038,41 @@
       "Da ricordare solo quando la società chiederà un prestito in banca: la garanzia del Fondo si chiede tramite la banca stessa."
     ],
     "aggiornato": "2026-10-24"
+  },
+  "fincalabra-fusese-fund-for-self-employment-and-self-entrepreneurship": {
+    "verdetto": "si",
+    "priorita": "A",
+    "ruolo": "beneficiario diretto",
+    "aSportello": true,
+    "nota": "Fondo per chi avvia un'attività da disoccupato o svantaggiato: copre anche costituzione e consulenze, cioè commercialista e avvocato. Almeno uno dei soci è disoccupato (confermato il 09/12/2026). Da verificare la forma societaria: il bando cita ditte individuali, società di persone e imprese non costituite, non le SRLS.",
+    "perche": [
+      "Finanzia fino al 100% dell'avvio: metà fondo perduto e metà prestito agevolato, fino a 78.000 € (ditta individuale) o 148.000 € (società di persone), più 2.000 € di tutoraggio.",
+      "Tra le spese ammesse ci sono i costi di costituzione, le consulenze, l'affitto e le utenze: è uno dei pochi bandi che copre commercialista e avvocato (circa 6.600 € l'anno).",
+      "È a sportello, aperto dal 16/04/2025 e senza data di chiusura: si presenta in ordine di arrivo finché ci sono fondi."
+    ],
+    "come": [
+      "Chiedere al commercialista se una SRLS in costituzione rientra, o se conviene presentare la domanda come società di persone (SNC/SAS) o come ditta individuale del socio disoccupato.",
+      "Verificare quale socio ha lo stato di disoccupazione (iscrizione al Centro per l'impiego, DID) e la sede operativa in Calabria.",
+      "Domanda sulla piattaforma Fincalabra, prima della prima fattura: preparare il piano d'impresa con il modello a provvigione."
+    ],
+    "aggiornato": "2026-12-09"
+  },
+  "calabria-56851": {
+    "verdetto": "si",
+    "priorita": "A",
+    "ruolo": "beneficiario diretto",
+    "aSportello": true,
+    "nota": "Fondo per chi avvia un'attività da disoccupato o svantaggiato: copre anche costituzione e consulenze, cioè commercialista e avvocato. Almeno uno dei soci è disoccupato (confermato il 09/12/2026). Da verificare la forma societaria: il bando cita ditte individuali, società di persone e imprese non costituite, non le SRLS.",
+    "perche": [
+      "Finanzia fino al 100% dell'avvio: metà fondo perduto e metà prestito agevolato, fino a 78.000 € (ditta individuale) o 148.000 € (società di persone), più 2.000 € di tutoraggio.",
+      "Tra le spese ammesse ci sono i costi di costituzione, le consulenze, l'affitto e le utenze: è uno dei pochi bandi che copre commercialista e avvocato (circa 6.600 € l'anno).",
+      "È a sportello, aperto dal 16/04/2025 e senza data di chiusura: si presenta in ordine di arrivo finché ci sono fondi."
+    ],
+    "come": [
+      "Chiedere al commercialista se una SRLS in costituzione rientra, o se conviene presentare la domanda come società di persone (SNC/SAS) o come ditta individuale del socio disoccupato.",
+      "Verificare quale socio ha lo stato di disoccupazione (iscrizione al Centro per l'impiego, DID) e la sede operativa in Calabria.",
+      "Domanda sulla piattaforma Fincalabra, prima della prima fattura: preparare il piano d'impresa con il modello a provvigione."
+    ],
+    "aggiornato": "2026-12-09"
   }
 }
