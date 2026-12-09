@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T19:33:51.648Z",
-  "lastEmailSentAt": "2026-12-07T20:48:18.243Z",
-  "nextEmailDueAt": "2026-12-14T20:48:18.243Z",
+  "generatedAt": "2026-12-09T22:29:25.198Z",
+  "lastEmailSentAt": "2026-12-09T22:29:25.195Z",
+  "nextEmailDueAt": "2026-12-16T22:29:25.195Z",
   "settings": {
     "emailIntervalDays": 7,
     "expiringAlertDays": 30,
@@ -9,19 +9,19 @@
     "monthlyReport": true
   },
   "counts": {
-    "nuovi": 9,
+    "nuovi": 10,
     "attivi": 19,
     "inScadenza": 1,
-    "scaduti": 47,
-    "totale": 66,
-    "nostri": 1,
-    "rete": 18,
-    "fuoriTema": 145
+    "scaduti": 48,
+    "totale": 67,
+    "nostri": 2,
+    "rete": 17,
+    "fuoriTema": 150
   },
   "perFonte": {
     "Fincalabra": {
-      "totale": 5,
-      "attivi": 1
+      "totale": 6,
+      "attivi": 2
     },
     "Unical – Bandi nazionali": {
       "totale": 2,
@@ -37,7 +37,7 @@
     },
     "Federterziario Calabria": {
       "totale": 7,
-      "attivi": 2
+      "attivi": 1
     },
     "Calabria Europa": {
       "totale": 12,
@@ -111,7 +111,7 @@
     {
       "nome": "Regione Calabria",
       "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
-      "voci": 25,
+      "voci": 24,
       "errore": null
     },
     {
@@ -159,8 +159,8 @@
     {
       "nome": "Confcommercio Cosenza",
       "url": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
-      "voci": 0,
-      "errore": "connect ECONNREFUSED 37.179.199.110:443"
+      "voci": 15,
+      "errore": null
     },
     {
       "nome": "Confartigianato Cosenza",
@@ -265,6 +265,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore tecnico e prendiamo la provvigione",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -368,6 +369,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon di aziende e centri di ricerca tessili",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -419,6 +421,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon con Human Maple come partner tecnologico, università e industria",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -468,6 +471,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon (almeno 3 enti di 3 Paesi UE) legato alla CCRI",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": [
@@ -524,6 +528,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon (almeno 3 enti di 3 Paesi UE) con 2 città dimostratrici e 3 replicatrici",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": [
@@ -578,6 +583,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon con Human Maple come partner tecnologico",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -628,6 +634,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon con produttori di materiali da costruzione",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -677,6 +684,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon di ricerca su cultura e artigianato",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -726,6 +734,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon con imprese edili, università e Comuni",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -775,6 +784,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon con produttori di componenti prefabbricati",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -821,6 +831,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon con Comuni e ricercatori sociali",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -874,6 +885,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio Horizon (Innovation Action) con capofila esperto, almeno due imprese di cui una start-up, autorità pubbliche locali",
+        "aSportello": false,
         "aggiornato": "2026-10-24T00:00:00.000Z"
       },
       "fasi": null,
@@ -930,6 +942,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
         "aggiornato": "2026-10-24T00:00:00.000Z"
       },
       "fasi": null,
@@ -980,6 +993,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -1035,6 +1049,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -1084,66 +1099,11 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
       "segnalatoIl": "2026-09-12T10:26:20.675Z"
-    },
-    {
-      "attivo": true,
-      "id": "federterziario-6830",
-      "title": "PMI del Sud: fino al 75% sugli investimenti innovativi e sostenibili",
-      "link": "https://www.federterziariocalabria.it/investimenti-innovativi-sostenibili-pmi-mimit-2026/",
-      "source": "Federterziario Calabria",
-      "sourceUrl": "https://www.federterziariocalabria.it/category/bandi/",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "regionale",
-      "programma": "Associazioni di categoria",
-      "partecipazione": "singola",
-      "partnerRichiesti": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore di macchinari e tecnologie",
-      "ancheSu": null,
-      "date": "2026-09-10T08:46:14.000Z",
-      "deadline": null,
-      "aSportello": false,
-      "statoLabel": null,
-      "isOpen": null,
-      "relevanceScore": 6,
-      "relevanceKeywords": [
-        "pmi",
-        "mezzogiorno",
-        "bando",
-        "investiment"
-      ],
-      "classe": "rete",
-      "ruolo": "intermediazione con provvigione",
-      "motivi": [
-        "aiuti a PMI e nuove imprese",
-        "contributo a fondo perduto"
-      ],
-      "decisoDaTe": true,
-      "valutazione": {
-        "verdetto": "rete",
-        "priorita": "A",
-        "ruolo": "intermediazione con provvigione",
-        "nota": "Noi non possiamo chiederlo (servono 2 bilanci approvati e almeno 750.000 € di investimento), ma è un'ottima leva per le PMI del Sud che devono comprare macchinari e tecnologie: 35% a fondo perduto + 40% a tasso zero. Sportello dal 6 ottobre 2026.",
-        "perche": [
-          "Verificato il 25/09/2026 sulla scheda Federterziario: misura MIMIT per le PMI del Mezzogiorno, investimenti da 750.000 € a 5 M€, 35% a fondo perduto + 40% di finanziamento a tasso zero.",
-          "Per noi come beneficiari è escluso: chiede impresa attiva con almeno 2 bilanci approvati e contabilità ordinaria. Esclusi anche i veicoli.",
-          "Finanzia macchinari, impianti, software 4.0 e certificazioni ambientali comprati da fornitori: ogni domanda è un contratto su cui possiamo prendere la provvigione.",
-          "È a sportello: vince chi arriva prima, quindi le imprese vanno contattate adesso."
-        ],
-        "come": [
-          "Compilazione già aperta dal 10/09/2026, invio dal 6/10/2026 (lun-ven 10-17): i tempi sono strettissimi.",
-          "Individuare fra i fornitori mappati quelli che vendono macchinari/impianti di valore alto (riciclo, trattamento rifiuti, linee di produzione con materiale riciclato) e firmare prima accordo provvigionale e NCNDA.",
-          "Proporre a PMI calabresi con i due bilanci e un investimento già in testa di usare la misura, mettendo in contatto impresa, fornitore e un consulente di finanza agevolata."
-        ],
-        "partecipazione": "singola",
-        "partner": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore di macchinari e tecnologie",
-        "aggiornato": "2026-09-25T00:00:00.000Z"
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-09-10T11:00:17.760Z"
     },
     {
       "attivo": true,
@@ -1196,10 +1156,71 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
       "segnalatoIl": "2026-08-27T17:30:52.516Z"
+    },
+    {
+      "attivo": true,
+      "id": "fincalabra-fusese-fund-for-self-employment-and-self-entrepreneurship",
+      "title": "FUSESE – Fund for Self Employment and Self Entrepreneurship",
+      "link": "https://calabriaeuropa.regione.calabria.it/bando/fusese-fund-for-self-employment-and-self-entrepreneurship/",
+      "source": "Fincalabra",
+      "sourceUrl": "https://www.fincalabra.it/web/index.php/bandi",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "regionale",
+      "programma": "Calabria",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Aiuto alle imprese: di norma si presenta da soli. Da confermare sul testo dell'avviso.",
+      "ancheSu": [
+        {
+          "fonte": "Calabria Europa",
+          "link": "https://calabriaeuropa.regione.calabria.it/bando/fusese-fund-for-self-employment-and-self-entrepreneurship/"
+        }
+      ],
+      "date": "2026-06-16T17:40:53.000Z",
+      "deadline": null,
+      "aSportello": true,
+      "statoLabel": "Aperto",
+      "isOpen": true,
+      "relevanceScore": 5,
+      "relevanceKeywords": [
+        "imprese",
+        "competenze",
+        "lavoro",
+        "employment"
+      ],
+      "classe": "nostro",
+      "ruolo": "beneficiario diretto",
+      "motivi": [
+        "contributo a fondo perduto"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "si",
+        "priorita": "A",
+        "ruolo": "beneficiario diretto",
+        "nota": "Fondo per chi avvia un'attività da disoccupato o svantaggiato: copre anche costituzione e consulenze, cioè commercialista e avvocato. Almeno uno dei soci è disoccupato (confermato il 09/12/2026). Da verificare la forma societaria: il bando cita ditte individuali, società di persone e imprese non costituite, non le SRLS.",
+        "perche": [
+          "Finanzia fino al 100% dell'avvio: metà fondo perduto e metà prestito agevolato, fino a 78.000 € (ditta individuale) o 148.000 € (società di persone), più 2.000 € di tutoraggio.",
+          "Tra le spese ammesse ci sono i costi di costituzione, le consulenze, l'affitto e le utenze: è uno dei pochi bandi che copre commercialista e avvocato (circa 6.600 € l'anno).",
+          "È a sportello, aperto dal 16/04/2025 e senza data di chiusura: si presenta in ordine di arrivo finché ci sono fondi."
+        ],
+        "come": [
+          "Chiedere al commercialista se una SRLS in costituzione rientra, o se conviene presentare la domanda come società di persone (SNC/SAS) o come ditta individuale del socio disoccupato.",
+          "Verificare quale socio ha lo stato di disoccupazione (iscrizione al Centro per l'impiego, DID) e la sede operativa in Calabria.",
+          "Domanda sulla piattaforma Fincalabra, prima della prima fattura: preparare il piano d'impresa con il modello a provvigione."
+        ],
+        "partecipazione": null,
+        "partner": null,
+        "aSportello": true,
+        "aggiornato": "2026-12-09T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-11-17T15:44:44.046Z"
     },
     {
       "attivo": false,
@@ -1247,6 +1268,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "impresa calabrese + organismo di ricerca (Unical) + partner esteri",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -1295,6 +1317,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio di soggetti della filiera alimentare",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -1358,6 +1381,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "un Comune calabrese capofila e un ente pubblico greco; noi non possiamo essere beneficiari",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -1408,6 +1432,7 @@
         ],
         "partecipazione": "partenariato",
         "partner": "consorzio internazionale con almeno tre città di tre Stati UE",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -1464,6 +1489,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1521,6 +1547,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1571,6 +1598,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1623,6 +1651,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1674,6 +1703,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1726,6 +1756,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1780,6 +1811,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1831,6 +1863,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -1880,6 +1913,7 @@
         ],
         "partecipazione": null,
         "partner": null,
+        "aSportello": false,
         "aggiornato": "2026-08-21T00:00:00.000Z"
       },
       "fasi": null,
@@ -2085,6 +2119,7 @@
         ],
         "partecipazione": "singola",
         "partner": "Nessuno: si presenta la sola società come impresa beneficiaria. L’unico nodo è il requisito soggettivo (MPMI già costituita), non i partner.",
+        "aSportello": false,
         "aggiornato": "2026-09-02T00:00:00.000Z"
       },
       "fasi": null,
@@ -2202,10 +2237,68 @@
         ],
         "partecipazione": "singola",
         "partner": "Nessuno: si aderisce da soli come impresa della filiera. Il partenariato è già formato (Comune di Martina Franca capofila, Camera di Commercio di Lefkada, ITS Academy MI.TI. Moda, CNA Calabria): noi e",
+        "aSportello": false,
         "aggiornato": "2026-09-07T00:00:00.000Z"
       },
       "fasi": null,
       "segnalatoIl": "2026-09-07T10:02:36.429Z"
+    },
+    {
+      "attivo": false,
+      "id": "federterziario-6830",
+      "title": "PMI del Sud: fino al 75% sugli investimenti innovativi e sostenibili",
+      "link": "https://www.federterziariocalabria.it/investimenti-innovativi-sostenibili-pmi-mimit-2026/",
+      "source": "Federterziario Calabria",
+      "sourceUrl": "https://www.federterziariocalabria.it/category/bandi/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "regionale",
+      "programma": "Associazioni di categoria",
+      "partecipazione": "singola",
+      "partnerRichiesti": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore di macchinari e tecnologie",
+      "ancheSu": null,
+      "date": "2026-09-10T08:46:14.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 6,
+      "relevanceKeywords": [
+        "pmi",
+        "mezzogiorno",
+        "bando",
+        "investiment"
+      ],
+      "classe": "rete",
+      "ruolo": "intermediazione con provvigione",
+      "motivi": [
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "A",
+        "ruolo": "intermediazione con provvigione",
+        "nota": "Noi non possiamo chiederlo (servono 2 bilanci approvati e almeno 750.000 € di investimento), ma è un'ottima leva per le PMI del Sud che devono comprare macchinari e tecnologie: 35% a fondo perduto + 40% a tasso zero. Sportello dal 6 ottobre 2026.",
+        "perche": [
+          "Verificato il 25/09/2026 sulla scheda Federterziario: misura MIMIT per le PMI del Mezzogiorno, investimenti da 750.000 € a 5 M€, 35% a fondo perduto + 40% di finanziamento a tasso zero.",
+          "Per noi come beneficiari è escluso: chiede impresa attiva con almeno 2 bilanci approvati e contabilità ordinaria. Esclusi anche i veicoli.",
+          "Finanzia macchinari, impianti, software 4.0 e certificazioni ambientali comprati da fornitori: ogni domanda è un contratto su cui possiamo prendere la provvigione.",
+          "È a sportello: vince chi arriva prima, quindi le imprese vanno contattate adesso."
+        ],
+        "come": [
+          "Compilazione già aperta dal 10/09/2026, invio dal 6/10/2026 (lun-ven 10-17): i tempi sono strettissimi.",
+          "Individuare fra i fornitori mappati quelli che vendono macchinari/impianti di valore alto (riciclo, trattamento rifiuti, linee di produzione con materiale riciclato) e firmare prima accordo provvigionale e NCNDA.",
+          "Proporre a PMI calabresi con i due bilanci e un investimento già in testa di usare la misura, mettendo in contatto impresa, fornitore e un consulente di finanza agevolata."
+        ],
+        "partecipazione": "singola",
+        "partner": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore di macchinari e tecnologie",
+        "aSportello": false,
+        "aggiornato": "2026-09-25T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-09-10T11:00:17.760Z"
     },
     {
       "attivo": false,
@@ -2305,6 +2398,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -2424,6 +2518,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -2545,6 +2640,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
@@ -2599,6 +2695,7 @@
         ],
         "partecipazione": "singola",
         "partner": "nessuno",
+        "aSportello": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
       "fasi": null,
