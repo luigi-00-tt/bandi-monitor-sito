@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T22:29:25.198Z",
-  "lastEmailSentAt": "2026-12-09T22:29:25.195Z",
-  "nextEmailDueAt": "2026-12-16T22:29:25.195Z",
+  "generatedAt": "2026-12-11T00:14:41.592Z",
+  "lastEmailSentAt": "2026-12-11T00:14:41.591Z",
+  "nextEmailDueAt": "2026-12-18T00:14:41.591Z",
   "settings": {
     "emailIntervalDays": 7,
     "expiringAlertDays": 30,
@@ -10,13 +10,13 @@
   },
   "counts": {
     "nuovi": 10,
-    "attivi": 19,
+    "attivi": 20,
     "inScadenza": 1,
     "scaduti": 48,
-    "totale": 67,
+    "totale": 68,
     "nostri": 2,
-    "rete": 17,
-    "fuoriTema": 150
+    "rete": 18,
+    "fuoriTema": 148
   },
   "perFonte": {
     "Fincalabra": {
@@ -32,8 +32,8 @@
       "attivi": 11
     },
     "Confcommercio Cosenza": {
-      "totale": 6,
-      "attivi": 2
+      "totale": 7,
+      "attivi": 3
     },
     "Federterziario Calabria": {
       "totale": 7,
@@ -69,12 +69,12 @@
     }
   },
   "perAmbito": {
-    "regionale": 6,
+    "regionale": 7,
     "nazionale": 2,
     "europeo": 11
   },
   "perPartecipazione": {
-    "singola": 8,
+    "singola": 9,
     "partenariato": 11
   },
   "fonti": [
@@ -890,6 +890,66 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-10-06T13:06:47.107Z"
+    },
+    {
+      "attivo": true,
+      "id": "confcommcs-230008",
+      "title": "Innovation Fund 2026: 200 milioni di euro per le PMI che investono in tecnologie pulite",
+      "link": "https://confcommerciocosenza.it/innovation-fund-2026-200-milioni-di-euro-per-le-pmi-che-investono-in-tecnologie-pulite/",
+      "source": "Confcommercio Cosenza",
+      "sourceUrl": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "regionale",
+      "programma": "Associazioni di categoria",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Nessun partner obbligatorio: si presenta la singola PMI beneficiaria dell'investimento (da verificare nel testo se sono ammessi anche consorzi); noi non siamo beneficiari ma segnalatori.",
+      "ancheSu": null,
+      "date": "2026-12-10T11:50:01.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 17,
+      "relevanceKeywords": [
+        "innovation",
+        "pmi",
+        "sme",
+        "piccole e medie imprese",
+        "imprese",
+        "emissioni"
+      ],
+      "classe": "rete",
+      "ruolo": "segnalazione a Human Maple e PMI",
+      "motivi": [
+        "aiuti a PMI e nuove imprese"
+      ],
+      "decisoDaTe": false,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "B",
+        "ruolo": "segnalazione a Human Maple e PMI",
+        "partecipazione": "singola",
+        "partner": "Nessun partner obbligatorio: si presenta la singola PMI beneficiaria dell'investimento (da verificare nel testo se sono ammessi anche consorzi); noi non siamo beneficiari ma segnalatori.",
+        "nota": "Bando europeo per PMI che investono in tecnologie a basse emissioni: non siamo ammissibili come beneficiari, ma è la leva giusta per Human Maple e per le PMI calabresi che vogliono impiantare soluzioni di riciclo ed efficienza energetica.",
+        "descrizione": "L'Innovation Fund 2026 – SME Call è il bando della Commissione europea rivolto a micro, piccole e medie imprese che sviluppano progetti innovativi nel campo delle tecnologie a basse emissioni di carbonio. La dotazione è di 200 milioni di euro, con contributo fino al 60% dei costi ammissibili. Le domande si presentano entro il 23 (mese non indicato nei dati disponibili).",
+        "perche": [
+          "Il beneficiario è una PMI che realizza un investimento in tecnologia pulita: la società, ancora in costituzione, senza bilanci, dipendenti e capacità operativa, non è ammissibile come proponente.",
+          "Human Maple è il candidato naturale come beneficiario: il riciclo dei mozziconi con produzione di pannelli isolanti conformi ai CAM è esattamente una tecnologia a basse emissioni con impianto industriale finanziabile.",
+          "Lo stesso vale per il progetto di riciclo pannolini da portare in Calabria e per i fornitori di efficienza energetica alle PMI: se ottengono il contributo, aumentano la capacità di contrattualizzare sul territorio.",
+          "Per noi il ritorno è indiretto ma reale: un fornitore finanziato ha più margine e più urgenza di trovare clienti e volumi in Calabria, cioè il nostro lavoro di intermediazione."
+        ],
+        "come": [
+          "Verificare la scadenza esatta e le regole della SME Call sul portale Funding & Tenders (soglia minima di CAPEX, grado di maturità tecnologica richiesto, ammissibilità del singolo proponente).",
+          "Girare la scheda a Human Maple e agli altri fornitori potenzialmente ammissibili, offrendo il nostro ruolo di scouting del territorio calabrese (siti, Comuni, utenze, lettere di interesse).",
+          "Formalizzare prima di qualsiasi presentazione accordo provvigionale e patto di non elusione, con clausola che copra anche i contratti generati sul territorio a valle del progetto finanziato.",
+          "Raccogliere lettere di endorsement o manifestazioni di interesse dai Comuni della rete da allegare al dossier del fornitore: rafforzano la domanda e ci posizionano come canale commerciale locale."
+        ],
+        "aggiornato": "2026-12-11T00:14:39.767Z",
+        "automatica": true
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-12-11T00:14:41.023Z"
     },
     {
       "attivo": true,
