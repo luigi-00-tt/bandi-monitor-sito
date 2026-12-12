@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:14:41.592Z",
+  "generatedAt": "2026-12-12T00:32:37.403Z",
   "lastEmailSentAt": "2026-12-11T00:14:41.591Z",
   "nextEmailDueAt": "2026-12-18T00:14:41.591Z",
   "settings": {
@@ -10,13 +10,13 @@
   },
   "counts": {
     "nuovi": 10,
-    "attivi": 20,
+    "attivi": 19,
     "inScadenza": 1,
-    "scaduti": 48,
+    "scaduti": 49,
     "totale": 68,
     "nostri": 2,
-    "rete": 18,
-    "fuoriTema": 148
+    "rete": 17,
+    "fuoriTema": 147
   },
   "perFonte": {
     "Fincalabra": {
@@ -25,7 +25,7 @@
     },
     "Unical – Bandi nazionali": {
       "totale": 2,
-      "attivi": 2
+      "attivi": 1
     },
     "EU Funding & Tenders": {
       "totale": 24,
@@ -70,11 +70,11 @@
   },
   "perAmbito": {
     "regionale": 7,
-    "nazionale": 2,
+    "nazionale": 1,
     "europeo": 11
   },
   "perPartecipazione": {
-    "singola": 9,
+    "singola": 8,
     "partenariato": 11
   },
   "fonti": [
@@ -129,7 +129,7 @@
     {
       "nome": "Comune di Catanzaro",
       "url": "https://www.comune.catanzaro.it/novita/",
-      "voci": 1,
+      "voci": 0,
       "errore": null
     },
     {
@@ -1114,56 +1114,6 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-09-16T11:14:00.059Z"
-    },
-    {
-      "attivo": true,
-      "id": "unicalnaz-24917-mimit-fondo-per-programmi-di-sviluppo-e-progetti-di-innovazione-per-imprese-del-settore-moda-tessile-e-accessori",
-      "title": "Mimit. Fondo per programmi di sviluppo e progetti di innovazione per imprese del settore moda, tessile e accessori",
-      "link": "http://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/contents/news/view/24917-mimit-fondo-per-programmi-di-sviluppo-e-progetti-di-innovazione-per-imprese-del-settore-moda-tessile-e-accessori/",
-      "source": "Unical – Bandi nazionali",
-      "sourceUrl": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "nazionale",
-      "programma": "Università e ricerca",
-      "partecipazione": "singola",
-      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
-      "ancheSu": null,
-      "date": "2026-09-11T13:06:00.000Z",
-      "deadline": null,
-      "aSportello": false,
-      "statoLabel": null,
-      "isOpen": null,
-      "relevanceScore": 4,
-      "relevanceKeywords": [
-        "innovazione",
-        "imprese"
-      ],
-      "classe": "rete",
-      "ruolo": "segnalazione alla rete",
-      "motivi": [
-        "tessile post-consumo"
-      ],
-      "decisoDaTe": true,
-      "valutazione": {
-        "verdetto": "rete",
-        "priorita": "C",
-        "ruolo": "segnalazione alla rete",
-        "nota": "Fondo MIMIT per la moda-tessile: non siamo ammessi e oggi non abbiamo un fornitore tessile da proporre. Stessa valutazione delle altre due misure moda.",
-        "perche": [
-          "Riservato alle imprese moda, tessile e accessori.",
-          "Manca un fornitore del settore nel catalogo."
-        ],
-        "come": [
-          "Riprenderlo quando la rete avrà un'azienda di riciclo tessile."
-        ],
-        "partecipazione": "singola",
-        "partner": "nessuno per l'impresa beneficiaria",
-        "aSportello": false,
-        "aggiornato": "2026-09-25T00:00:00.000Z"
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-09-12T10:26:20.675Z"
     },
     {
       "attivo": true,
@@ -2302,6 +2252,56 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-09-07T10:02:36.429Z"
+    },
+    {
+      "attivo": false,
+      "id": "unicalnaz-24917-mimit-fondo-per-programmi-di-sviluppo-e-progetti-di-innovazione-per-imprese-del-settore-moda-tessile-e-accessori",
+      "title": "Mimit. Fondo per programmi di sviluppo e progetti di innovazione per imprese del settore moda, tessile e accessori",
+      "link": "http://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/contents/news/view/24917-mimit-fondo-per-programmi-di-sviluppo-e-progetti-di-innovazione-per-imprese-del-settore-moda-tessile-e-accessori/",
+      "source": "Unical – Bandi nazionali",
+      "sourceUrl": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "nazionale",
+      "programma": "Università e ricerca",
+      "partecipazione": "singola",
+      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
+      "ancheSu": null,
+      "date": "2026-09-11T13:06:00.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 4,
+      "relevanceKeywords": [
+        "innovazione",
+        "imprese"
+      ],
+      "classe": "rete",
+      "ruolo": "segnalazione alla rete",
+      "motivi": [
+        "tessile post-consumo"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "C",
+        "ruolo": "segnalazione alla rete",
+        "nota": "Fondo MIMIT per la moda-tessile: non siamo ammessi e oggi non abbiamo un fornitore tessile da proporre. Stessa valutazione delle altre due misure moda.",
+        "perche": [
+          "Riservato alle imprese moda, tessile e accessori.",
+          "Manca un fornitore del settore nel catalogo."
+        ],
+        "come": [
+          "Riprenderlo quando la rete avrà un'azienda di riciclo tessile."
+        ],
+        "partecipazione": "singola",
+        "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
+        "aggiornato": "2026-09-25T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-09-12T10:26:20.675Z"
     },
     {
       "attivo": false,
