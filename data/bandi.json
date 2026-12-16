@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:41:31.747Z",
+  "generatedAt": "2026-12-16T02:58:19.032Z",
   "lastEmailSentAt": "2026-12-15T03:41:31.745Z",
   "nextEmailDueAt": "2026-12-22T03:41:31.745Z",
   "settings": {
@@ -10,13 +10,13 @@
   },
   "counts": {
     "nuovi": 11,
-    "attivi": 20,
+    "attivi": 19,
     "inScadenza": 1,
-    "scaduti": 49,
+    "scaduti": 50,
     "totale": 69,
     "nostri": 3,
-    "rete": 17,
-    "fuoriTema": 146
+    "rete": 16,
+    "fuoriTema": 147
   },
   "perFonte": {
     "Fincalabra": {
@@ -39,16 +39,16 @@
       "totale": 7,
       "attivi": 3
     },
-    "Federterziario Calabria": {
-      "totale": 7,
-      "attivi": 1
-    },
     "Calabria Europa": {
       "totale": 12,
       "attivi": 1
     },
     "Interreg Grecia-Italia": {
       "totale": 1,
+      "attivi": 0
+    },
+    "Federterziario Calabria": {
+      "totale": 7,
       "attivi": 0
     },
     "Comune di Cosenza": {
@@ -73,12 +73,12 @@
     }
   },
   "perAmbito": {
-    "regionale": 7,
+    "regionale": 6,
     "nazionale": 2,
     "europeo": 11
   },
   "perPartecipazione": {
-    "singola": 9,
+    "singola": 8,
     "partenariato": 11
   },
   "fonti": [
@@ -115,7 +115,7 @@
     {
       "nome": "Regione Calabria",
       "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
-      "voci": 24,
+      "voci": 23,
       "errore": null
     },
     {
@@ -127,7 +127,7 @@
     {
       "nome": "Comune di Cosenza",
       "url": "https://www.comune.cosenza.it/it/novita/avvisi",
-      "voci": 0,
+      "voci": 1,
       "errore": null
     },
     {
@@ -1124,62 +1124,6 @@
     },
     {
       "attivo": true,
-      "id": "federterziario-6835",
-      "title": "Brevetti+ 2026: fino all'80% a fondo perduto per le MPMI",
-      "link": "https://www.federterziariocalabria.it/brevetti-2026-fino-all80-a-fondo-perduto-per-le-mpmi/",
-      "source": "Federterziario Calabria",
-      "sourceUrl": "https://www.federterziariocalabria.it/category/bandi/",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "regionale",
-      "programma": "Associazioni di categoria",
-      "partecipazione": "singola",
-      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
-      "ancheSu": null,
-      "date": "2026-09-16T11:12:46.000Z",
-      "deadline": null,
-      "aSportello": false,
-      "statoLabel": null,
-      "isOpen": null,
-      "relevanceScore": 8,
-      "relevanceKeywords": [
-        "pmi",
-        "piccole e medie imprese",
-        "imprese",
-        "contributo",
-        "incentivo"
-      ],
-      "classe": "rete",
-      "ruolo": "intermediazione con provvigione",
-      "motivi": [
-        "aiuti a PMI e nuove imprese",
-        "contributo a fondo perduto"
-      ],
-      "decisoDaTe": true,
-      "valutazione": {
-        "verdetto": "rete",
-        "priorita": "B",
-        "ruolo": "intermediazione con provvigione",
-        "nota": "Brevetti+ finanzia fino all'80% i servizi per valorizzare un brevetto: non è per noi, ma Human Maple e alcune aziende del catalogo hanno brevetti. Possiamo segnalarlo e prendere la provvigione, se l'accordo la prevede anche sui contributi ottenuti. Aggiornamento 24/10/2026: lo sportello Brevetti+ 2026 apre il 25/11/2026 alle 12 (Invitalia), a esaurimento fondi.",
-        "perche": [
-          "La società non ha brevetti, quindi non può chiederlo.",
-          "Le aziende partner con brevetti possono usarlo per pagare servizi (industrializzazione, marketing, licensing): un fornitore di questi servizi che portiamo noi genera provvigione.",
-          "Rafforza il rapporto con Human Maple, che è il partner principale."
-        ],
-        "come": [
-          "Chiedere a Human Maple se ha brevetti concessi o depositati e se sta pensando a Brevetti+.",
-          "Definire prima per iscritto se la provvigione vale anche sui contributi ottenuti grazie alla nostra segnalazione (success fee)."
-        ],
-        "partecipazione": "singola",
-        "partner": "nessuno per l'impresa beneficiaria",
-        "aSportello": false,
-        "aggiornato": "2026-09-25T00:00:00.000Z"
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-09-16T11:14:00.059Z"
-    },
-    {
-      "attivo": true,
       "id": "calabria-58265",
       "title": "FRI Calabria",
       "link": "https://calabriaeuropa.regione.calabria.it/bando/fri-calabria/",
@@ -2043,6 +1987,62 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-08-01T11:07:11.591Z"
+    },
+    {
+      "attivo": false,
+      "id": "federterziario-6835",
+      "title": "Brevetti+ 2026: fino all'80% a fondo perduto per le MPMI",
+      "link": "https://www.federterziariocalabria.it/brevetti-2026-fino-all80-a-fondo-perduto-per-le-mpmi/",
+      "source": "Federterziario Calabria",
+      "sourceUrl": "https://www.federterziariocalabria.it/category/bandi/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "regionale",
+      "programma": "Associazioni di categoria",
+      "partecipazione": "singola",
+      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
+      "ancheSu": null,
+      "date": "2026-09-16T11:12:46.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 8,
+      "relevanceKeywords": [
+        "pmi",
+        "piccole e medie imprese",
+        "imprese",
+        "contributo",
+        "incentivo"
+      ],
+      "classe": "rete",
+      "ruolo": "intermediazione con provvigione",
+      "motivi": [
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "B",
+        "ruolo": "intermediazione con provvigione",
+        "nota": "Brevetti+ finanzia fino all'80% i servizi per valorizzare un brevetto: non è per noi, ma Human Maple e alcune aziende del catalogo hanno brevetti. Possiamo segnalarlo e prendere la provvigione, se l'accordo la prevede anche sui contributi ottenuti. Aggiornamento 24/10/2026: lo sportello Brevetti+ 2026 apre il 25/11/2026 alle 12 (Invitalia), a esaurimento fondi.",
+        "perche": [
+          "La società non ha brevetti, quindi non può chiederlo.",
+          "Le aziende partner con brevetti possono usarlo per pagare servizi (industrializzazione, marketing, licensing): un fornitore di questi servizi che portiamo noi genera provvigione.",
+          "Rafforza il rapporto con Human Maple, che è il partner principale."
+        ],
+        "come": [
+          "Chiedere a Human Maple se ha brevetti concessi o depositati e se sta pensando a Brevetti+.",
+          "Definire prima per iscritto se la provvigione vale anche sui contributi ottenuti grazie alla nostra segnalazione (success fee)."
+        ],
+        "partecipazione": "singola",
+        "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
+        "aggiornato": "2026-09-25T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-09-16T11:14:00.059Z"
     },
     {
       "attivo": false,
