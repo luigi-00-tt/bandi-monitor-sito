@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:58:19.032Z",
+  "generatedAt": "2026-12-16T18:00:20.947Z",
   "lastEmailSentAt": "2026-12-15T03:41:31.745Z",
   "nextEmailDueAt": "2026-12-22T03:41:31.745Z",
   "settings": {
@@ -16,7 +16,7 @@
     "totale": 69,
     "nostri": 3,
     "rete": 16,
-    "fuoriTema": 147
+    "fuoriTema": 149
   },
   "perFonte": {
     "Fincalabra": {
@@ -115,7 +115,7 @@
     {
       "nome": "Regione Calabria",
       "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
-      "voci": 23,
+      "voci": 24,
       "errore": null
     },
     {
