@@ -945,5 +945,26 @@
       "Monitorare il decreto attuativo e la decorrenza del 17 giugno 2026 per non muoversi prima che la norma sia operativa."
     ],
     "aggiornato": "2026-12-15T03:41:29.705Z"
+  },
+  "mimit-startup-e-pmi-innovative-incentivo-fiscale-ordinario-al-30": {
+    "verdetto": "forse",
+    "priorita": "C",
+    "ruolo": "leva per investitori privati",
+    "partecipazione": "singola",
+    "partner": "Nessun partner obbligatorio: l'agevolazione riguarda la società (iscritta alla sezione speciale startup/PMI innovative) e i singoli investitori che ne sottoscrivono il capitale",
+    "nota": "Non è un contributo a fondo perduto ma una detrazione/deduzione del 30% per chi investe nel capitale di startup e PMI innovative: utile solo se la società riuscisse a qualificarsi come startup innovativa e volesse far entrare soci finanziatori.",
+    "descrizione": "Misura MIMIT che riconosce un'agevolazione fiscale ordinaria pari al 30% delle somme investite nel capitale sociale di startup innovative e PMI innovative iscritte alla sezione speciale del Registro Imprese. Il beneficio è in capo all'investitore (detrazione IRPEF per le persone fisiche, deduzione IRES per le società), non all'impresa che riceve l'investimento. Non ha una scadenza a sportello: è un regime fiscale permanente legato all'operazione di aumento di capitale.",
+    "perche": [
+      "Non finanzia spese dell'impresa: il vantaggio fiscale va a chi sottoscrive il capitale, quindi non copre i costi di avvio (sede, computer, software, consulenze) di cui la società ha bisogno.",
+      "Presuppone l'iscrizione alla sezione speciale startup innovative, che richiede oggetto sociale innovativo e almeno uno tra spese R&S pari al 15%, personale altamente qualificato o privativa industriale: un'attività di pura intermediazione commerciale difficilmente li soddisfa.",
+      "Potrebbe diventare utile solo come argomento per attrarre un investitore esterno (o per far entrare capitale dai soci stessi) una volta costituita la società e verificati i requisiti.",
+      "Non genera alcun contratto fra Comuni/imprese e i fornitori del catalogo: non produce provvigioni."
+    ],
+    "come": [
+      "Dopo la costituzione, far valutare al commercialista se l'oggetto sociale e l'attività possono reggere l'iscrizione alla sezione speciale startup innovative (in particolare la soglia del 15% di spese in R&S, eventualmente appoggiandosi al contratto quadro Unical di Human Maple se la società vi partecipasse con costi propri).",
+      "Se l'iscrizione non è realisticamente ottenibile, archiviare la misura e concentrarsi sui bandi per imprese costituende del territorio Cosenza-Rende che coprono spese di avvio.",
+      "Tenere la misura come leva negoziale in una eventuale trattativa con un socio finanziatore, spiegandogli il 30% di detrazione come riduzione del suo rischio."
+    ],
+    "aggiornato": "2026-12-17T14:24:51.366Z"
   }
 }
