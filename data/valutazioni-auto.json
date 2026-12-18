@@ -966,5 +966,27 @@
       "Tenere la misura come leva negoziale in una eventuale trattativa con un socio finanziatore, spiegandogli il 30% di detrazione come riduzione del suo rischio."
     ],
     "aggiornato": "2026-12-17T14:24:51.366Z"
+  },
+  "mimit-incentivi-30": {
+    "verdetto": "forse",
+    "priorita": "C",
+    "ruolo": "leva fiscale per i soci investitori",
+    "partecipazione": "singola",
+    "partner": "Nessun partner: il beneficio fiscale spetta alle persone fisiche o giuridiche che investono nel capitale della società; va richiesta solo l'iscrizione alla sezione speciale del Registro Imprese",
+    "nota": "Non è un contributo alla società ma una detrazione/deduzione per chi ne sottoscrive il capitale: utile solo se in fase di costituzione ci si iscrive come startup innovativa e si vuole far entrare un socio finanziatore.",
+    "descrizione": "Misura MIMIT che riconosce a chi investe nel capitale sociale di startup e PMI innovative un'agevolazione fiscale ordinaria del 30% (detrazione IRPEF per le persone fisiche, deduzione IRES per le società), nei limiti e con i periodi di mantenimento previsti dalla normativa. Beneficiario diretto del vantaggio è l'investitore, non l'impresa, che deve però essere iscritta alla sezione speciale del Registro delle Imprese. Dai dati disponibili non risultano scadenze: è una misura strutturale a sportello fiscale.",
+    "perche": [
+      "Non porta cassa alla società: il vantaggio fiscale va a chi sottoscrive il capitale, quindi non copre né le spese di avvio né le spese fisse (commercialista, avvocato, circa 6.600 €/anno).",
+      "Può diventare un argomento utile in fase di costituzione per convincere un quarto socio o un investitore locale a mettere capitale, se la società si iscrive come startup innovativa.",
+      "L'iscrizione alla sezione speciale richiede requisiti che un'attività di pura intermediazione commerciale difficilmente soddisfa (spese in R&S pari ad almeno il 15% del maggiore tra costi e valore della produzione, personale qualificato o privativa industriale): da verificare se il contratto quadro con Unical e lo sviluppo di strumenti propri possono essere valorizzati.",
+      "Nessun fornitore del catalogo entra in gioco: non genera contratti su cui maturare provvigione."
+    ],
+    "come": [
+      "Verificare con il commercialista, prima del rogito costitutivo, se l'oggetto sociale e il piano spese permettono l'iscrizione alla sezione speciale startup innovative (requisito R&S o personale qualificato) e a quali costi di mantenimento annuale.",
+      "Se l'iscrizione è praticabile, inserire la clausola nello statuto e preparare la documentazione di autocertificazione annuale camerale.",
+      "Usare l'agevolazione come leva nella trattativa con eventuali soci finanziatori o business angel del territorio cosentino, quantificando il risparmio fiscale del 30% sull'importo sottoscritto.",
+      "Non considerarla un'alternativa ai bandi a fondo perduto per imprese costituende: tenerla come misura accessoria e concentrare il lavoro sui bandi che finanziano acquisti di Comuni e PMI."
+    ],
+    "aggiornato": "2026-12-18T13:56:27.981Z"
   }
 }

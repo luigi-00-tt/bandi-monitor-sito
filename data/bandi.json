@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T14:24:53.819Z",
-  "lastEmailSentAt": "2026-12-17T14:24:53.817Z",
-  "nextEmailDueAt": "2026-12-24T14:24:53.817Z",
+  "generatedAt": "2026-12-18T13:56:30.755Z",
+  "lastEmailSentAt": "2026-12-18T13:56:30.753Z",
+  "nextEmailDueAt": "2026-12-25T13:56:30.753Z",
   "settings": {
     "emailIntervalDays": 7,
     "expiringAlertDays": 30,
@@ -9,7 +9,7 @@
     "monthlyReport": true
   },
   "counts": {
-    "nuovi": 11,
+    "nuovi": 10,
     "attivi": 18,
     "inScadenza": 1,
     "scaduti": 51,
@@ -111,7 +111,7 @@
     {
       "nome": "Regione Calabria",
       "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
-      "voci": 24,
+      "voci": 26,
       "errore": null
     },
     {
@@ -893,9 +893,9 @@
     },
     {
       "attivo": true,
-      "id": "mimit-startup-e-pmi-innovative-incentivo-fiscale-ordinario-al-30",
+      "id": "mimit-incentivi-30",
       "title": "Startup e PMI innovative - Incentivo fiscale ordinario al 30%",
-      "link": "https://www.mimit.gov.it/it/incentivi/startup-e-pmi-innovative-incentivo-fiscale-ordinario-al-30",
+      "link": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/start-up-innovative/incentivi-30",
       "source": "MIMIT",
       "sourceUrl": "https://www.mimit.gov.it/it/incentivi",
       "documenti": null,
@@ -903,11 +903,15 @@
       "ambito": "nazionale",
       "programma": "Nazionali",
       "partecipazione": "singola",
-      "partnerRichiesti": "Nessun partner obbligatorio: l'agevolazione riguarda la società (iscritta alla sezione speciale startup/PMI innovative) e i singoli investitori che ne sottoscrivono il capitale",
+      "partnerRichiesti": "Nessun partner: il beneficio fiscale spetta alle persone fisiche o giuridiche che investono nel capitale della società; va richiesta solo l'iscrizione alla sezione speciale del Registro Imprese",
       "ancheSu": [
         {
           "fonte": "MIMIT – misure e decreti",
           "link": "https://www.mimit.gov.it/it/notizie-stampa/imprese-via-libera-ue-a-proroga-incentivo-fiscale-al-30-per-startup-e-pmi-innovative-urso-rafforza-attrattivita-nostro-sistema-produttivo"
+        },
+        {
+          "fonte": "MIMIT",
+          "link": "https://www.mimit.gov.it/it/incentivi/startup-e-pmi-innovative-incentivo-fiscale-ordinario-al-30"
         }
       ],
       "date": "2026-12-17T10:55:26.000Z",
@@ -923,7 +927,7 @@
         "investiment"
       ],
       "classe": "nostro",
-      "ruolo": "leva per investitori privati",
+      "ruolo": "leva fiscale per i soci investitori",
       "motivi": [
         "aiuti a PMI e nuove imprese"
       ],
@@ -931,27 +935,28 @@
       "valutazione": {
         "verdetto": "forse",
         "priorita": "C",
-        "ruolo": "leva per investitori privati",
+        "ruolo": "leva fiscale per i soci investitori",
         "partecipazione": "singola",
-        "partner": "Nessun partner obbligatorio: l'agevolazione riguarda la società (iscritta alla sezione speciale startup/PMI innovative) e i singoli investitori che ne sottoscrivono il capitale",
-        "nota": "Non è un contributo a fondo perduto ma una detrazione/deduzione del 30% per chi investe nel capitale di startup e PMI innovative: utile solo se la società riuscisse a qualificarsi come startup innovativa e volesse far entrare soci finanziatori.",
-        "descrizione": "Misura MIMIT che riconosce un'agevolazione fiscale ordinaria pari al 30% delle somme investite nel capitale sociale di startup innovative e PMI innovative iscritte alla sezione speciale del Registro Imprese. Il beneficio è in capo all'investitore (detrazione IRPEF per le persone fisiche, deduzione IRES per le società), non all'impresa che riceve l'investimento. Non ha una scadenza a sportello: è un regime fiscale permanente legato all'operazione di aumento di capitale.",
+        "partner": "Nessun partner: il beneficio fiscale spetta alle persone fisiche o giuridiche che investono nel capitale della società; va richiesta solo l'iscrizione alla sezione speciale del Registro Imprese",
+        "nota": "Non è un contributo alla società ma una detrazione/deduzione per chi ne sottoscrive il capitale: utile solo se in fase di costituzione ci si iscrive come startup innovativa e si vuole far entrare un socio finanziatore.",
+        "descrizione": "Misura MIMIT che riconosce a chi investe nel capitale sociale di startup e PMI innovative un'agevolazione fiscale ordinaria del 30% (detrazione IRPEF per le persone fisiche, deduzione IRES per le società), nei limiti e con i periodi di mantenimento previsti dalla normativa. Beneficiario diretto del vantaggio è l'investitore, non l'impresa, che deve però essere iscritta alla sezione speciale del Registro delle Imprese. Dai dati disponibili non risultano scadenze: è una misura strutturale a sportello fiscale.",
         "perche": [
-          "Non finanzia spese dell'impresa: il vantaggio fiscale va a chi sottoscrive il capitale, quindi non copre i costi di avvio (sede, computer, software, consulenze) di cui la società ha bisogno.",
-          "Presuppone l'iscrizione alla sezione speciale startup innovative, che richiede oggetto sociale innovativo e almeno uno tra spese R&S pari al 15%, personale altamente qualificato o privativa industriale: un'attività di pura intermediazione commerciale difficilmente li soddisfa.",
-          "Potrebbe diventare utile solo come argomento per attrarre un investitore esterno (o per far entrare capitale dai soci stessi) una volta costituita la società e verificati i requisiti.",
-          "Non genera alcun contratto fra Comuni/imprese e i fornitori del catalogo: non produce provvigioni."
+          "Non porta cassa alla società: il vantaggio fiscale va a chi sottoscrive il capitale, quindi non copre né le spese di avvio né le spese fisse (commercialista, avvocato, circa 6.600 €/anno).",
+          "Può diventare un argomento utile in fase di costituzione per convincere un quarto socio o un investitore locale a mettere capitale, se la società si iscrive come startup innovativa.",
+          "L'iscrizione alla sezione speciale richiede requisiti che un'attività di pura intermediazione commerciale difficilmente soddisfa (spese in R&S pari ad almeno il 15% del maggiore tra costi e valore della produzione, personale qualificato o privativa industriale): da verificare se il contratto quadro con Unical e lo sviluppo di strumenti propri possono essere valorizzati.",
+          "Nessun fornitore del catalogo entra in gioco: non genera contratti su cui maturare provvigione."
         ],
         "come": [
-          "Dopo la costituzione, far valutare al commercialista se l'oggetto sociale e l'attività possono reggere l'iscrizione alla sezione speciale startup innovative (in particolare la soglia del 15% di spese in R&S, eventualmente appoggiandosi al contratto quadro Unical di Human Maple se la società vi partecipasse con costi propri).",
-          "Se l'iscrizione non è realisticamente ottenibile, archiviare la misura e concentrarsi sui bandi per imprese costituende del territorio Cosenza-Rende che coprono spese di avvio.",
-          "Tenere la misura come leva negoziale in una eventuale trattativa con un socio finanziatore, spiegandogli il 30% di detrazione come riduzione del suo rischio."
+          "Verificare con il commercialista, prima del rogito costitutivo, se l'oggetto sociale e il piano spese permettono l'iscrizione alla sezione speciale startup innovative (requisito R&S o personale qualificato) e a quali costi di mantenimento annuale.",
+          "Se l'iscrizione è praticabile, inserire la clausola nello statuto e preparare la documentazione di autocertificazione annuale camerale.",
+          "Usare l'agevolazione come leva nella trattativa con eventuali soci finanziatori o business angel del territorio cosentino, quantificando il risparmio fiscale del 30% sull'importo sottoscritto.",
+          "Non considerarla un'alternativa ai bandi a fondo perduto per imprese costituende: tenerla come misura accessoria e concentrare il lavoro sui bandi che finanziano acquisti di Comuni e PMI."
         ],
-        "aggiornato": "2026-12-17T14:24:51.366Z",
+        "aggiornato": "2026-12-18T13:56:27.981Z",
         "automatica": true
       },
       "fasi": null,
-      "segnalatoIl": "2026-12-17T14:24:53.215Z"
+      "segnalatoIl": "2026-12-18T13:56:30.215Z"
     },
     {
       "attivo": true,
