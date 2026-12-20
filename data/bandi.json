@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:16:04.648Z",
+  "generatedAt": "2026-12-20T13:22:36.576Z",
   "lastEmailSentAt": "2026-12-18T13:56:30.753Z",
   "nextEmailDueAt": "2026-12-25T13:56:30.753Z",
   "settings": {
@@ -195,7 +195,7 @@
     {
       "nome": "Unical – Bandi regionali",
       "url": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/",
-      "voci": 0,
+      "voci": 1,
       "errore": null
     },
     {
