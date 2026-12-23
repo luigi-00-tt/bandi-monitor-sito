@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:33:43.531Z",
+  "generatedAt": "2026-12-23T16:15:47.236Z",
   "lastEmailSentAt": "2026-12-18T13:56:30.753Z",
   "nextEmailDueAt": "2026-12-25T13:56:30.753Z",
   "settings": {
@@ -9,23 +9,23 @@
     "monthlyReport": true
   },
   "counts": {
-    "nuovi": 13,
-    "attivi": 19,
+    "nuovi": 17,
+    "attivi": 22,
     "inScadenza": 2,
-    "scaduti": 50,
-    "totale": 69,
+    "scaduti": 54,
+    "totale": 76,
     "nostri": 4,
-    "rete": 15,
-    "fuoriTema": 146
+    "rete": 18,
+    "fuoriTema": 212
   },
   "perFonte": {
     "Fincalabra": {
       "totale": 6,
       "attivi": 2
     },
-    "Unical – Bandi nazionali": {
-      "totale": 2,
-      "attivi": 1
+    "Invitalia": {
+      "totale": 5,
+      "attivi": 5
     },
     "EU Funding & Tenders": {
       "totale": 25,
@@ -39,12 +39,12 @@
       "totale": 12,
       "attivi": 1
     },
-    "Invitalia": {
-      "totale": 1,
-      "attivi": 1
+    "CCIAA Reggio Calabria": {
+      "totale": 2,
+      "attivi": 0
     },
     "Confcommercio Cosenza": {
-      "totale": 5,
+      "totale": 4,
       "attivi": 0
     },
     "Interreg Grecia-Italia": {
@@ -63,6 +63,14 @@
       "totale": 1,
       "attivi": 0
     },
+    "Unical – Bandi nazionali": {
+      "totale": 1,
+      "attivi": 0
+    },
+    "CCIAA Catanzaro-Crotone-Vibo": {
+      "totale": 3,
+      "attivi": 0
+    },
     "Confartigianato Cosenza": {
       "totale": 2,
       "attivi": 0
@@ -74,11 +82,11 @@
   },
   "perAmbito": {
     "regionale": 3,
-    "nazionale": 4,
+    "nazionale": 7,
     "europeo": 12
   },
   "perPartecipazione": {
-    "singola": 8,
+    "singola": 11,
     "partenariato": 11
   },
   "fonti": [
@@ -104,6 +112,18 @@
       "nome": "MIMIT – misure e decreti",
       "url": "https://www.mimit.gov.it/it/",
       "voci": 0,
+      "errore": null
+    },
+    {
+      "nome": "Invitalia",
+      "url": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
+      "voci": 39,
+      "errore": null
+    },
+    {
+      "nome": "ANCI",
+      "url": "https://www.anci.it/?s=bando",
+      "voci": 8,
       "errore": null
     },
     {
@@ -152,6 +172,18 @@
       "nome": "CCIAA Cosenza",
       "url": "https://www.cs.camcom.it/it/content/service/versoleimprese-bandi-2026",
       "voci": 13,
+      "errore": null
+    },
+    {
+      "nome": "CCIAA Catanzaro-Crotone-Vibo",
+      "url": "https://czkrvv.camcom.it/category/bandi/",
+      "voci": 20,
+      "errore": null
+    },
+    {
+      "nome": "CCIAA Reggio Calabria",
+      "url": "https://www.rc.camcom.gov.it/opportunita",
+      "voci": 12,
       "errore": null
     },
     {
@@ -278,26 +310,46 @@
     },
     {
       "attivo": true,
-      "id": "unicalnaz-26132-mimit-voucher-cybersecurity-e-cloud-per-pmi-e-autonomi",
-      "title": "Mimit. Voucher Cybersecurity e cloud per PMI e autonomi",
-      "link": "http://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/contents/news/view/26132-mimit-voucher-cybersecurity-e-cloud-per-pmi-e-autonomi/",
-      "source": "Unical – Bandi nazionali",
-      "sourceUrl": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/",
+      "id": "invitalia-voucher-cloud-e-cybersecurity",
+      "title": "Voucher cloud e cybersecurity",
+      "link": "https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity",
+      "source": "Invitalia",
+      "sourceUrl": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
       "documenti": null,
       "linkNotizia": null,
       "ambito": "nazionale",
-      "programma": "Università e ricerca",
+      "programma": "Nazionali",
       "partecipazione": "singola",
       "partnerRichiesti": "nessuno: domanda presentata dalla sola impresa, da verificare se l'acquisto va fatto presso fornitori accreditati dal Mimit",
-      "ancheSu": null,
-      "date": "2026-11-14T15:08:00.000Z",
-      "deadline": "2027-01-19T23:00:00.000Z",
+      "ancheSu": [
+        {
+          "fonte": "Unical – Bandi nazionali",
+          "link": "http://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/contents/news/view/26132-mimit-voucher-cybersecurity-e-cloud-per-pmi-e-autonomi/"
+        },
+        {
+          "fonte": "Confartigianato Cosenza",
+          "link": "https://www.confartigianatocosenza.it/2026/10/15/agevolazioni-apertura-bando-voucher-cloud-cybersecurity/"
+        },
+        {
+          "fonte": "Confcommercio Cosenza",
+          "link": "https://confcommerciocosenza.it/voucher-cloud-e-cybersecurity-contributi-fino-a-20-000-euro-per-le-imprese/"
+        },
+        {
+          "fonte": "Federterziario Calabria",
+          "link": "https://www.federterziariocalabria.it/voucher-cloud-e-cybersecurity-2026-requisiti-e-contributi/"
+        }
+      ],
+      "date": "2026-10-20T12:00:00.000Z",
+      "deadline": "2027-01-20T12:00:00.000Z",
       "aSportello": false,
-      "statoLabel": null,
-      "isOpen": null,
-      "relevanceScore": 2,
+      "statoLabel": "Aperto",
+      "isOpen": true,
+      "relevanceScore": 6,
       "relevanceKeywords": [
-        "pmi"
+        "pmi",
+        "digital",
+        "incentivo",
+        "formazione"
       ],
       "classe": "nostro",
       "ruolo": "beneficiaria diretta eventuale",
@@ -305,15 +357,12 @@
         "aiuti a PMI e nuove imprese",
         "contributo a fondo perduto"
       ],
-      "decisoDaTe": false,
+      "decisoDaTe": true,
       "valutazione": {
         "verdetto": "forse",
         "priorita": "C",
         "ruolo": "beneficiaria diretta eventuale",
-        "partecipazione": "singola",
-        "partner": "nessuno: domanda presentata dalla sola impresa, da verificare se l'acquisto va fatto presso fornitori accreditati dal Mimit",
         "nota": "Voucher per servizi cloud e cybersecurity: utilizzabile solo da noi come beneficiari dopo l'iscrizione al Registro Imprese, e su una spesa marginale rispetto alle nostre priorità di avvio. Nessun fornitore del catalogo da proporre.",
-        "descrizione": "Misura del Ministero delle Imprese e del Made in Italy che riconosce un voucher a fondo perduto a PMI e lavoratori autonomi per l'acquisto di servizi di sicurezza informatica e di soluzioni cloud. La scheda indica come termine il 20 gennaio 2027; importi, percentuali di copertura e modalità di accesso vanno letti nel decreto attuativo e nello sportello di riferimento.",
         "perche": [
           "Il bando finanzia servizi digitali (cloud e cybersecurity) che non rientrano nell'offerta di Human Maple, delle 19 aziende RFID/TARIP, di Junker o degli altri fornitori mappati: non genera alcun contratto su cui incassare provvigione.",
           "Come beneficiari diretti la società è oggi in costituzione e non iscritta al Registro Imprese, requisito quasi certo per un voucher Mimit rivolto a PMI e autonomi.",
@@ -325,11 +374,14 @@
           "Rimandare ogni valutazione al dopo-costituzione e alla titolarità di partita IVA e PEC, poi confrontare la spesa ammissibile (abbonamenti cloud e sicurezza) con il piano di avvio reale.",
           "Non impegnare tempo commerciale su questo bando: tenerlo in agenda come promemoria 2026 e concentrarsi sui bandi che finanziano acquisti dei Comuni e delle imprese presso i fornitori rappresentati."
         ],
-        "aggiornato": "2026-11-15T13:50:16.854Z",
-        "automatica": true
+        "partecipazione": "singola",
+        "partner": "nessuno: domanda presentata dalla sola impresa, da verificare se l'acquisto va fatto presso fornitori accreditati dal Mimit",
+        "aSportello": false,
+        "chiuso": false,
+        "aggiornato": "2026-12-23T00:00:00.000Z"
       },
       "fasi": null,
-      "segnalatoIl": "2026-11-15T13:50:20.251Z"
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": true,
@@ -490,7 +542,7 @@
         "2027-03-23T16:00:00.000Z",
         "2027-09-23T15:00:00.000Z"
       ],
-      "segnalatoIl": "2026-12-23T15:33:43.519Z"
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": true,
@@ -502,7 +554,7 @@
       "documenti": null,
       "linkNotizia": null,
       "ambito": "nazionale",
-      "programma": "Incentivi MIMIT",
+      "programma": "Nazionali",
       "partecipazione": "singola",
       "partnerRichiesti": "Una PMI sola, oppure da tre a sei imprese insieme.",
       "ancheSu": [
@@ -547,7 +599,7 @@
         "aggiornato": "2026-12-23T00:00:00.000Z"
       },
       "fasi": null,
-      "segnalatoIl": "2026-12-23T15:33:43.519Z"
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": true,
@@ -1024,6 +1076,60 @@
     },
     {
       "attivo": true,
+      "id": "invitalia-beni-strumentali-nuova-sabatini",
+      "title": "Beni strumentali - Nuova Sabatini",
+      "link": "https://www.invitalia.it/incentivi-e-strumenti/beni-strumentali-nuova-sabatini",
+      "source": "Invitalia",
+      "sourceUrl": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "nazionale",
+      "programma": "Nazionali",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Nessuno: la chiede l'impresa che compra, insieme alla sua banca o alla società di leasing.",
+      "ancheSu": [
+        {
+          "fonte": "MIMIT",
+          "link": "https://www.mimit.gov.it/it/incentivi/agevolazioni-per-gli-investimenti-delle-pmi-in-beni-strumentali-nuova-sabatini"
+        }
+      ],
+      "date": "2026-12-23T16:15:26.467Z",
+      "deadline": null,
+      "aSportello": true,
+      "statoLabel": "Aperto",
+      "isOpen": true,
+      "relevanceScore": 0,
+      "relevanceKeywords": [],
+      "classe": "rete",
+      "ruolo": "intermediazione con provvigione",
+      "motivi": [],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "B",
+        "ruolo": "intermediazione con provvigione",
+        "nota": "Aiuta le PMI a comprare macchinari, impianti e attrezzature nuovi, a credito o in leasing: lo Stato copre una parte degli interessi. Noi non la chiediamo, ma la proponiamo a chi compra dai nostri fornitori. È aperta finché ci sono fondi.",
+        "perche": [
+          "Vale per PMI di quasi tutti i settori e per qualunque macchinario nuovo: si adatta ai nostri fornitori (raccolta, riciclo, RFID).",
+          "Il contributo si calcola su un tasso del 2,75% per i beni ordinari e del 3,575% per i beni 4.0 e green, su un finanziamento di cinque anni.",
+          "Non è un grande sconto, ma è sempre aperta: aiuta a chiudere un contratto senza aspettare un bando."
+        ],
+        "come": [
+          "Firmare prima con il fornitore l'accordo provvigionale e il patto di non elusione.",
+          "Proporla alle imprese calabresi che stanno già pensando a un macchinario.",
+          "La domanda la prepara l'impresa con la banca o la società di leasing."
+        ],
+        "partecipazione": "singola",
+        "partner": "Nessuno: la chiede l'impresa che compra, insieme alla sua banca o alla società di leasing.",
+        "aSportello": true,
+        "chiuso": false,
+        "aggiornato": "2026-12-23T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
+    },
+    {
+      "attivo": true,
       "id": "mimit-incentivi-30",
       "title": "Startup e PMI innovative - Incentivo fiscale ordinario al 30%",
       "link": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/start-up-innovative/incentivi-30",
@@ -1181,6 +1287,7 @@
       "classe": "nostro",
       "ruolo": "beneficiario diretto",
       "motivi": [
+        "aiuti a PMI e nuove imprese",
         "contributo a fondo perduto"
       ],
       "decisoDaTe": true,
@@ -1195,6 +1302,7 @@
           "È a sportello, aperto dal 16/04/2025 e senza data di chiusura: si presenta in ordine di arrivo finché ci sono fondi."
         ],
         "come": [
+          "Contare i soci disoccupati svantaggiati: in una società devono essere almeno metà dei soci e avere almeno metà delle quote. Uno su tre non basta: servirebbe un secondo socio con i requisiti, una società a due, o la ditta individuale.",
           "Chiedere al commercialista se una SRLS in costituzione rientra, o se conviene presentare la domanda come società di persone (SNC/SAS) o come ditta individuale del socio disoccupato.",
           "Verificare quale socio ha lo stato di disoccupazione (iscrizione al Centro per l'impiego, DID) e la sede operativa in Calabria.",
           "Domanda sulla piattaforma Fincalabra, prima della prima fattura: preparare il piano d'impresa con il modello a provvigione."
@@ -1203,56 +1311,46 @@
         "partner": null,
         "aSportello": true,
         "chiuso": false,
-        "aggiornato": "2026-12-09T00:00:00.000Z"
+        "aggiornato": "2026-12-23T00:00:00.000Z"
       },
       "fasi": null,
       "segnalatoIl": "2026-11-17T15:44:44.046Z"
     },
     {
       "attivo": true,
-      "id": "manuale-resto-al-sud-2-0",
-      "title": "Resto al Sud 2.0 – incentivo per gli under 35 che avviano un'attività nel Mezzogiorno",
+      "id": "invitalia-resto-al-sud-20",
+      "title": "Resto al Sud 2.0",
       "link": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20",
       "source": "Invitalia",
-      "sourceUrl": null,
-      "documenti": [
-        {
-          "label": "FAQ ufficiali di Invitalia",
-          "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20/faq"
-        },
-        {
-          "label": "Spese ammissibili ed escluse",
-          "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20/spese-ammissibili"
-        },
-        {
-          "label": "Come si presenta la domanda",
-          "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20/presenta-la-domanda/come-si-presenta-la-domanda"
-        }
-      ],
+      "sourceUrl": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
+      "documenti": null,
       "linkNotizia": null,
       "ambito": "nazionale",
-      "programma": "Avvio d'impresa",
+      "programma": "Nazionali",
       "partecipazione": "singola",
-      "partnerRichiesti": "Nessuno: ma chi ha meno di 35 anni ed è senza lavoro deve avere più della metà delle quote e la maggioranza nell'amministrazione.",
+      "partnerRichiesti": "Nessuno: ma i soci fra 18 e 34 anni e senza lavoro devono avere più della metà delle quote e la maggioranza nell'amministrazione.",
       "ancheSu": null,
-      "date": "2025-10-15T00:00:00.000Z",
+      "date": "2025-10-15T12:00:00.000Z",
       "deadline": null,
       "aSportello": true,
       "statoLabel": "Aperto",
       "isOpen": true,
-      "relevanceScore": 0,
-      "relevanceKeywords": [],
+      "relevanceScore": 3,
+      "relevanceKeywords": [
+        "mezzogiorno",
+        "incentivo"
+      ],
       "classe": "nostro",
       "ruolo": "beneficiario diretto",
       "motivi": [
-        "inserito a mano"
+        "aiuti a PMI e nuove imprese"
       ],
       "decisoDaTe": true,
       "valutazione": {
         "verdetto": "si",
         "priorita": "A",
         "ruolo": "beneficiario diretto",
-        "nota": "Fondo perduto per chi apre un'attività al Sud: voucher fino a 40.000 € (50.000 con la maggiorazione), senza prestito da restituire. Ammette anche le SRLS. Vale solo se i soci under 35 e senza lavoro hanno la maggioranza. Non paga commercialista, avvocato, affitto e utenze.",
+        "nota": "Fondo perduto per chi apre un'attività al Sud: voucher fino a 40.000 € (50.000 con la maggiorazione), senza prestito. Ammette le SRLS. Fra noi uno solo ha meno di 35 anni ed è disoccupato: si può chiedere solo se ha più del 50% delle quote e la maggioranza nell'amministrazione. Non paga commercialista, avvocato, affitto e utenze.",
         "perche": [
           "È tutto a fondo perduto: voucher fino a 40.000 €, 50.000 € con la maggiorazione; oppure 75% per programmi fino a 120.000 € e 70% fra 120.000 e 200.000 €.",
           "Le FAQ di Invitalia ammettono espressamente le società a responsabilità limitata, comprese le SRLS: è la forma che abbiamo scelto.",
@@ -1260,20 +1358,124 @@
           "È a sportello e senza graduatoria: risposta entro 90 giorni, in ordine di arrivo, finché ci sono fondi (dotazione 356,4 milioni)."
         ],
         "come": [
-          "Contare fra i soci chi ha 18-34 anni ed è disoccupato, inattivo, inoccupato o working poor: insieme devono avere più del 50% delle quote e la maggioranza dell'amministrazione, per tutta la durata e i tre anni successivi.",
+          "Decidere se il socio under 35 disoccupato può avere più del 50% delle quote e guidare la società, fino a tre anni dopo la fine del progetto. Con tre quote uguali la domanda non è ammissibile. In alternativa la presenta da solo, come ditta individuale.",
           "Non costituire ancora la società: la domanda va fatta nello stesso mese dell'iscrizione al Registro delle Imprese o in quello dopo, con la società ancora inattiva.",
           "Preparare prima il piano e l'elenco delle spese; servono PEC, SPID e firma digitale del legale rappresentante.",
           "Chiedere al commercialista se conviene questo o FUSESE, e se si possono cumulare.",
           "Le spese valgono solo se fatte dopo la domanda. Poi costituire la SRLS e inviare la domanda sull'area personale di Invitalia."
         ],
         "partecipazione": "singola",
-        "partner": "Nessuno: ma chi ha meno di 35 anni ed è senza lavoro deve avere più della metà delle quote e la maggioranza nell'amministrazione.",
+        "partner": "Nessuno: ma i soci fra 18 e 34 anni e senza lavoro devono avere più della metà delle quote e la maggioranza nell'amministrazione.",
         "aSportello": true,
         "chiuso": false,
         "aggiornato": "2026-12-23T00:00:00.000Z"
       },
       "fasi": null,
-      "segnalatoIl": "2026-12-23T15:33:43.519Z"
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
+    },
+    {
+      "attivo": true,
+      "id": "invitalia-economia-circolare",
+      "title": "Economia circolare",
+      "link": "https://www.invitalia.it/incentivi-e-strumenti/economia-circolare",
+      "source": "Invitalia",
+      "sourceUrl": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "nazionale",
+      "programma": "Nazionali",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Nessuno obbligatorio: imprese e centri di ricerca, anche insieme.",
+      "ancheSu": null,
+      "date": "2020-11-30T12:00:00.000Z",
+      "deadline": null,
+      "aSportello": true,
+      "statoLabel": "Aperto",
+      "isOpen": true,
+      "relevanceScore": 6,
+      "relevanceKeywords": [
+        "economia circolare",
+        "circolare"
+      ],
+      "classe": "rete",
+      "ruolo": "segnalazione alla rete",
+      "motivi": [
+        "economia circolare e riciclo"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "C",
+        "ruolo": "segnalazione alla rete",
+        "nota": "Ricerca e riconversione produttiva per l'economia circolare, aperto dal 2020. Invitalia lo segna attivo, ma la pagina parla delle domande al passato: prima di proporlo va chiesto a Invitalia (800 77 53 97) se accetta ancora domande.",
+        "perche": [
+          "Il tema è il nostro: uso più efficiente delle risorse e riciclo.",
+          "È per imprese industriali con progetti di ricerca: può interessare un fornitore, non noi."
+        ],
+        "come": [
+          "Chiamare Invitalia per sapere se ci sono ancora fondi.",
+          "Se sì, segnalarlo a Human Maple e ai fornitori che fanno ricerca."
+        ],
+        "partecipazione": "singola",
+        "partner": "Nessuno obbligatorio: imprese e centri di ricerca, anche insieme.",
+        "aSportello": true,
+        "chiuso": false,
+        "aggiornato": "2026-12-23T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
+    },
+    {
+      "attivo": true,
+      "id": "invitalia-fondo-nazionale-efficienza-energetica",
+      "title": "Fondo nazionale efficienza energetica",
+      "link": "https://www.invitalia.it/incentivi-e-strumenti/fondo-nazionale-efficienza-energetica",
+      "source": "Invitalia",
+      "sourceUrl": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "nazionale",
+      "programma": "Nazionali",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Nessuno obbligatorio: imprese, ESCO ed enti pubblici, anche in gruppo.",
+      "ancheSu": null,
+      "date": "2019-05-20T12:00:00.000Z",
+      "deadline": null,
+      "aSportello": true,
+      "statoLabel": "Aperto",
+      "isOpen": true,
+      "relevanceScore": 4,
+      "relevanceKeywords": [
+        "efficienza energetica",
+        "incentivo",
+        "investiment"
+      ],
+      "classe": "rete",
+      "ruolo": "segnalazione alla rete",
+      "motivi": [
+        "investimenti e innovazione d'impresa"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "C",
+        "ruolo": "segnalazione alla rete",
+        "nota": "Finanziamenti e garanzie per l'efficienza energetica di imprese, ESCO ed enti pubblici. Marginale per noi finché non abbiamo un fornitore del settore, come per FEERI.",
+        "perche": [
+          "Gli enti pubblici possono chiedere finanziamenti per lavori di efficienza, che poi comprano da un fornitore.",
+          "È soprattutto un prestito, non un fondo perduto."
+        ],
+        "come": [
+          "Riprenderlo se firmiamo con un fornitore di efficienza energetica o fotovoltaico."
+        ],
+        "partecipazione": "singola",
+        "partner": "Nessuno obbligatorio: imprese, ESCO ed enti pubblici, anche in gruppo.",
+        "aSportello": true,
+        "chiuso": false,
+        "aggiornato": "2026-12-23T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": false,
@@ -1327,6 +1529,39 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-09-07T10:02:36.429Z"
+    },
+    {
+      "attivo": false,
+      "id": "cciaarc-bando-internazionalizzazione-2026",
+      "title": "Bando Internazionalizzazione 2026",
+      "link": "https://www.rc.camcom.gov.it/bandi-e-avvisi/bando-internazionalizzazione-2026",
+      "source": "CCIAA Reggio Calabria",
+      "sourceUrl": "https://www.rc.camcom.gov.it/opportunita",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "locale",
+      "programma": "Comuni e Agenda Urbana",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Aiuto alle imprese: di norma si presenta da soli. Da confermare sul testo dell'avviso.",
+      "ancheSu": null,
+      "date": "2026-12-23T16:15:26.467Z",
+      "deadline": "2026-10-30T12:00:00.000Z",
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 1,
+      "relevanceKeywords": [
+        "bando"
+      ],
+      "classe": "nostro",
+      "ruolo": "beneficiario diretto",
+      "motivi": [
+        "investimenti e innovazione d'impresa"
+      ],
+      "decisoDaTe": false,
+      "valutazione": null,
+      "fasi": null,
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": false,
@@ -2592,68 +2827,39 @@
     },
     {
       "attivo": false,
-      "id": "confcommcs-229647",
-      "title": "Voucher Cloud e Cybersecurity: contributi fino a 20.000 euro per le imprese",
-      "link": "https://confcommerciocosenza.it/voucher-cloud-e-cybersecurity-contributi-fino-a-20-000-euro-per-le-imprese/",
-      "source": "Confcommercio Cosenza",
-      "sourceUrl": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
+      "id": "cciaarc-voucher-linnovazione-digitale-con-il-bando-doppia-transizione-anno-2026",
+      "title": "Voucher per l'innovazione digitale con il Bando Doppia Transizione anno 2026",
+      "link": "https://www.rc.camcom.gov.it/bandi-e-avvisi/voucher-linnovazione-digitale-con-il-bando-doppia-transizione-anno-2026",
+      "source": "CCIAA Reggio Calabria",
+      "sourceUrl": "https://www.rc.camcom.gov.it/opportunita",
       "documenti": null,
       "linkNotizia": null,
-      "ambito": "regionale",
-      "programma": "Associazioni di categoria",
+      "ambito": "locale",
+      "programma": "Comuni e Agenda Urbana",
       "partecipazione": "singola",
-      "partnerRichiesti": "Nessuno: si presenta la sola società come impresa beneficiaria; eventuali fornitori ICT vanno solo individuati come soggetti attuatori delle spese",
-      "ancheSu": [
-        {
-          "fonte": "Federterziario Calabria",
-          "link": "https://www.federterziariocalabria.it/voucher-cloud-e-cybersecurity-2026-requisiti-e-contributi/"
-        }
-      ],
-      "date": "2026-08-27T09:48:33.000Z",
-      "deadline": null,
+      "partnerRichiesti": "Aiuto alle imprese: di norma si presenta da soli. Da confermare sul testo dell'avviso.",
+      "ancheSu": null,
+      "date": "2026-12-23T16:15:26.467Z",
+      "deadline": "2026-09-03T12:00:00.000Z",
       "aSportello": false,
       "statoLabel": null,
       "isOpen": null,
-      "relevanceScore": 10,
+      "relevanceScore": 5,
       "relevanceKeywords": [
-        "piccole e medie imprese",
-        "imprese",
-        "digitalizzazione",
+        "innovazione",
         "digital",
-        "tecnolog"
+        "bando"
       ],
       "classe": "nostro",
-      "ruolo": "beneficiaria diretta",
+      "ruolo": "beneficiario diretto",
       "motivi": [
         "contributo a fondo perduto",
-        "aiuti a PMI e nuove imprese",
         "digitalizzazione e competenze"
       ],
       "decisoDaTe": false,
-      "valutazione": {
-        "verdetto": "si",
-        "priorita": "A",
-        "ruolo": "beneficiaria diretta",
-        "partecipazione": "singola",
-        "partner": "Nessuno: si presenta la sola società come impresa beneficiaria; eventuali fornitori ICT vanno solo individuati come soggetti attuatori delle spese",
-        "nota": "Voucher digitale fino a 20.000 euro sul territorio di Cosenza: occasione da prima fila per finanziare la nostra infrastruttura cloud, CRM e sicurezza dati. Nodo unico: l'ammissibilità di una società ancora in costituzione.",
-        "perche": [
-          "Bando su territorio Cosenza, dove apriamo la sede operativa a Rende: siamo esattamente nel perimetro dei beneficiari",
-          "Si presenta da soli, senza consorzi: istruttoria e domanda gestibili in poche settimane, a differenza dei bandi europei",
-          "Il nostro modello di intermediazione vive su strumenti cloud: CRM per Comuni e fornitori, gestione dati TARIP/RFID, dashboard di monitoraggio, integrazioni con Junker e Iotilize; la cybersecurity è un requisito reale trattando dati di enti pubblici",
-          "Un fondo perduto sulle spese digitali abbatte i costi fissi di avvio della SRLS senza intaccare la liquidità necessaria all'attività commerciale"
-        ],
-        "come": [
-          "Verificare come primo passo se una società appena costituita o in costituzione è ammissibile: data limite di iscrizione al Registro Imprese, eventuale anzianità minima, codice ATECO ammesso, iscrizione/regolarità con la Camera di commercio di Cosenza e con il diritto annuale; se serve, accelerare la costituzione presso il notaio prima della scadenza",
-          "Recuperare il testo integrale e l'ente gestore effettivo (Confcommercio è il canale informativo, il bando è probabilmente camerale o regionale): sportello a graduatoria o a sportello, percentuale di contributo, spesa minima ammissibile",
-          "Preparare il pacchetto tecnico: preventivi da fornitori ICT qualificati per CRM/gestionale in cloud, backup, MFA e protezione dati, con descrizione degli output attesi (piattaforma di gestione contratti e provvigioni, portale per i Comuni)",
-          "Predisporre in anticipo documenti societari, DURC, SPID/firma digitale del legale rappresentante e conto dedicato, per non perdere la finestra di presentazione"
-        ],
-        "aggiornato": "2026-09-03T11:00:49.729Z",
-        "automatica": true
-      },
+      "valutazione": null,
       "fasi": null,
-      "segnalatoIl": "2026-09-03T11:01:30.164Z"
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": false,
@@ -2710,6 +2916,46 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-09-03T11:01:30.164Z"
+    },
+    {
+      "attivo": false,
+      "id": "cciaacz-20540",
+      "title": "Avviso IA IMPRESA 2026 – Contributi per le imprese nell'ambito del programma di assessment, formazione, orientamento e voucher per l'adozione di soluzioni di intelligenza artificiale nelle MPMI",
+      "link": "https://czkrvv.camcom.it/avviso-ia-impresa-2026-contributi-per-le-imprese-nellambito-del-programma-di-assessment-formazione-orientamento-e-voucher-per-ladozione-di-soluzioni-di-intelligenza-artificiale/",
+      "source": "CCIAA Catanzaro-Crotone-Vibo",
+      "sourceUrl": "https://czkrvv.camcom.it/category/bandi/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "locale",
+      "programma": "Comuni e Agenda Urbana",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Aiuto alle imprese: di norma si presenta da soli. Da confermare sul testo dell'avviso.",
+      "ancheSu": null,
+      "date": "2026-08-10T07:35:59.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 13,
+      "relevanceKeywords": [
+        "pmi",
+        "sme",
+        "impresa",
+        "imprese",
+        "digitalizzazione",
+        "digital"
+      ],
+      "classe": "nostro",
+      "ruolo": "beneficiario diretto",
+      "motivi": [
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto",
+        "digitalizzazione e competenze"
+      ],
+      "decisoDaTe": false,
+      "valutazione": null,
+      "fasi": null,
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": false,
@@ -2889,6 +3135,46 @@
       },
       "fasi": null,
       "segnalatoIl": "2026-09-03T11:01:30.164Z"
+    },
+    {
+      "attivo": false,
+      "id": "cciaacz-20272",
+      "title": "Bando Voucher Doppia Transizione 2026: contributi fino a 10.000 euro per la digitalizzazione e la sostenibilità delle PMI",
+      "link": "https://czkrvv.camcom.it/bando-voucher-doppia-transizione-2026/",
+      "source": "CCIAA Catanzaro-Crotone-Vibo",
+      "sourceUrl": "https://czkrvv.camcom.it/category/bandi/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "locale",
+      "programma": "Comuni e Agenda Urbana",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Aiuto alle imprese: di norma si presenta da soli. Da confermare sul testo dell'avviso.",
+      "ancheSu": null,
+      "date": "2026-07-02T11:03:20.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 20,
+      "relevanceKeywords": [
+        "sostenibilit",
+        "ecolog",
+        "pmi",
+        "piccole e medie imprese",
+        "imprese",
+        "transizione ecologica"
+      ],
+      "classe": "nostro",
+      "ruolo": "beneficiario diretto",
+      "motivi": [
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto",
+        "digitalizzazione e competenze"
+      ],
+      "decisoDaTe": false,
+      "valutazione": null,
+      "fasi": null,
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": false,
@@ -3436,6 +3722,43 @@
       "valutazione": null,
       "fasi": null,
       "segnalatoIl": "2026-09-03T11:01:30.164Z"
+    },
+    {
+      "attivo": false,
+      "id": "cciaacz-18506",
+      "title": "Internazionalizzazione: aperta la manifestazione di interesse per l'adesione ai servizi consortili Promos Italia 2026",
+      "link": "https://czkrvv.camcom.it/internazionalizzazione-aperta-la-manifestazione-di-interesse-per-ladesione-ai-servizi-consortili-promos-italia-2026/",
+      "source": "CCIAA Catanzaro-Crotone-Vibo",
+      "sourceUrl": "https://czkrvv.camcom.it/category/bandi/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "locale",
+      "programma": "Comuni e Agenda Urbana",
+      "partecipazione": "singola",
+      "partnerRichiesti": "Aiuto alle imprese: di norma si presenta da soli. Da confermare sul testo dell'avviso.",
+      "ancheSu": null,
+      "date": "2026-01-15T14:47:22.000Z",
+      "deadline": null,
+      "aSportello": false,
+      "statoLabel": null,
+      "isOpen": null,
+      "relevanceScore": 7,
+      "relevanceKeywords": [
+        "piccole e medie imprese",
+        "imprese",
+        "calabria",
+        "territorio"
+      ],
+      "classe": "nostro",
+      "ruolo": "beneficiario diretto",
+      "motivi": [
+        "investimenti e innovazione d'impresa",
+        "aiuti a PMI e nuove imprese"
+      ],
+      "decisoDaTe": false,
+      "valutazione": null,
+      "fasi": null,
+      "segnalatoIl": "2026-12-23T16:15:47.213Z"
     },
     {
       "attivo": false,
