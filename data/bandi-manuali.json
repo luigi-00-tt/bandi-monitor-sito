@@ -126,5 +126,58 @@
     "isOpen": true,
     "detailedDescription": "Avviso regionale di co-finanziamento della M-ERA.NET Call 2026, iniziativa europea per progetti di ricerca e innovazione sui materiali avanzati, nel quadro del PR Calabria FESR 2021-2027, azione 1.1.1. Dotazione complessiva 300.000 euro, massimo 100.000 euro per progetto finanziato. Beneficiari: micro, piccole e medie imprese, grandi imprese in partenariato con MPMI e organismi di ricerca (università e centri di ricerca pubblici e privati), con il vincolo di una sede operativa in Calabria dove realizzare le attività progettuali. ATTENZIONE alle due scadenze: le pre-proposte si sono chiuse il 12 maggio 2026 e nelle call M-ERA.NET la pre-proposta è il primo stadio obbligatorio, quindi il termine del 18 novembre 2026 per le proposte complete vale solo per chi ha già superato quello stadio. Per l'edizione 2027 la pre-proposta si prepara in primavera.",
     "linkNotizia": "https://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/contents/news/view/23204-m-eranet-call-2026-pre-informazione-avviso-per-progetti-di-ricerca-sui-materiali-innovativi-co-finanziamento-regionale-per-beneficiari-con-sede-in-calabria/"
+  },
+  {
+    "id": "manuale-resto-al-sud-2-0",
+    "title": "Resto al Sud 2.0 – incentivo per gli under 35 che avviano un'attività nel Mezzogiorno",
+    "link": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20",
+    "date": "2025-10-15T00:00:00.000Z",
+    "source": "Invitalia",
+    "ambito": "nazionale",
+    "programma": "Avvio d'impresa",
+    "aSportello": true,
+    "isOpen": true,
+    "statoLabel": "Aperto",
+    "detailedDescription": "Incentivo a sportello gestito da Invitalia per nuove attività nelle regioni del Mezzogiorno avviate da persone fra 18 e 35 anni non compiuti, inattive, inoccupate o disoccupate. Voucher a fondo perduto fino a 40.000 euro (50.000 con la maggiorazione), oppure contributo del 75% fino a 120.000 euro e del 70% fra 120.000 e 200.000 euro. Dotazione 356,4 milioni. Escluse consulenze legali e fiscali, affitti, utenze e personale.",
+    "documenti": [
+      {
+        "label": "FAQ ufficiali di Invitalia",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20/faq"
+      },
+      {
+        "label": "Spese ammissibili ed escluse",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20/spese-ammissibili"
+      },
+      {
+        "label": "Come si presenta la domanda",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20/presenta-la-domanda/come-si-presenta-la-domanda"
+      }
+    ]
+  },
+  {
+    "id": "manuale-mimit-filiera-moda-2027",
+    "title": "PMI operanti nella filiera della moda: 100 milioni per programmi di sviluppo",
+    "link": "https://www.mimit.gov.it/it/incentivi/pmi-operanti-nella-filiera-della-moda",
+    "date": "2026-12-15T00:00:00.000Z",
+    "deadline": "2027-04-01T10:00:00.000Z",
+    "source": "MIMIT",
+    "ambito": "nazionale",
+    "programma": "Incentivi MIMIT",
+    "detailedDescription": "Programmi di sviluppo da 1 a 20 milioni di euro delle PMI della filiera della moda. Domande dalle ore 12 del 28 gennaio alle ore 12 del 1 aprile 2027 (decreto direttoriale 15 dicembre 2026), con graduatoria. Riserva del 40% per le regioni del Mezzogiorno."
+  },
+  {
+    "id": "manuale-innovation-fund-2026-pmi",
+    "title": "Innovation Fund 2026: 200 milioni di euro per le PMI che investono in tecnologie pulite",
+    "link": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/innovation-fund-2026-sme-call_en",
+    "date": "2026-12-04T00:00:00.000Z",
+    "deadline": "2027-03-23T16:00:00.000Z",
+    "fasi": [
+      "2027-03-23T16:00:00.000Z",
+      "2027-09-23T15:00:00.000Z"
+    ],
+    "source": "EU Funding & Tenders",
+    "ambito": "europeo",
+    "programma": "Innovation Fund",
+    "detailedDescription": "SME Call dell'Innovation Fund: 200 milioni di euro per PMI con tecnologie innovative a basse emissioni, contributo fino al 60%, investimenti fra 2,5 e 20 milioni. Due scadenze: 23 marzo e 23 settembre 2027, ore 17 di Bruxelles."
   }
 ]

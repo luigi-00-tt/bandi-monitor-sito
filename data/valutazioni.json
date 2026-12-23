@@ -661,7 +661,7 @@
     "ruolo": "intermediazione con provvigione",
     "partecipazione": "singola",
     "partner": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore di macchinari e tecnologie",
-    "nota": "Noi non possiamo chiederlo (servono 2 bilanci approvati e almeno 750.000 € di investimento), ma è un'ottima leva per le PMI del Sud che devono comprare macchinari e tecnologie: 35% a fondo perduto + 40% a tasso zero. Sportello dal 6 ottobre 2026.",
+    "nota": "CHIUSO: il MIMIT ha chiuso lo sportello dal 7 ottobre 2026, il giorno dopo l'apertura, per fondi esauriti (decreto direttoriale del 6/10/2026). CHIUSO: il MIMIT ha chiuso lo sportello dal 7 ottobre 2026, il giorno dopo l'apertura, per fondi esauriti (decreto direttoriale del 6/10/2026). Noi non possiamo chiederlo (servono 2 bilanci approvati e almeno 750.000 € di investimento), ma è un'ottima leva per le PMI del Sud che devono comprare macchinari e tecnologie: 35% a fondo perduto + 40% a tasso zero. Sportello dal 6 ottobre 2026.",
     "perche": [
       "Verificato il 25/09/2026 sulla scheda Federterziario: misura MIMIT per le PMI del Mezzogiorno, investimenti da 750.000 € a 5 M€, 35% a fondo perduto + 40% di finanziamento a tasso zero.",
       "Per noi come beneficiari è escluso: chiede impresa attiva con almeno 2 bilanci approvati e contabilità ordinaria. Esclusi anche i veicoli.",
@@ -673,7 +673,8 @@
       "Individuare fra i fornitori mappati quelli che vendono macchinari/impianti di valore alto (riciclo, trattamento rifiuti, linee di produzione con materiale riciclato) e firmare prima accordo provvigionale e NCNDA.",
       "Proporre a PMI calabresi con i due bilanci e un investimento già in testa di usare la misura, mettendo in contatto impresa, fornitore e un consulente di finanza agevolata."
     ],
-    "aggiornato": "2026-09-25"
+    "aggiornato": "2026-12-23",
+    "chiuso": true
   },
   "calabria-58265": {
     "verdetto": "rete",
@@ -858,7 +859,7 @@
     "ruolo": "intermediazione con provvigione",
     "partecipazione": "singola",
     "partner": "nessuno per l'impresa beneficiaria",
-    "nota": "Brevetti+ finanzia fino all'80% i servizi per valorizzare un brevetto: non è per noi, ma Human Maple e alcune aziende del catalogo hanno brevetti. Possiamo segnalarlo e prendere la provvigione, se l'accordo la prevede anche sui contributi ottenuti. Aggiornamento 24/10/2026: lo sportello Brevetti+ 2026 apre il 25/11/2026 alle 12 (Invitalia), a esaurimento fondi.",
+    "nota": "CHIUSO dal 26/11/2026 per fondi esauriti il primo giorno (pagina MIMIT).",
     "perche": [
       "La società non ha brevetti, quindi non può chiederlo.",
       "Le aziende partner con brevetti possono usarlo per pagare servizi (industrializzazione, marketing, licensing): un fornitore di questi servizi che portiamo noi genera provvigione.",
@@ -868,7 +869,8 @@
       "Chiedere a Human Maple se ha brevetti concessi o depositati e se sta pensando a Brevetti+.",
       "Definire prima per iscritto se la provvigione vale anche sui contributi ottenuti grazie alla nostra segnalazione (success fee)."
     ],
-    "aggiornato": "2026-09-25"
+    "aggiornato": "2026-12-23",
+    "chiuso": true
   },
   "confcommcs-229768": {
     "verdetto": "rete",
@@ -1010,7 +1012,7 @@
     "ruolo": "intermediazione con provvigione",
     "partecipazione": "singola",
     "partner": "nessuno per l'impresa beneficiaria",
-    "nota": "I 32 milioni sono tre sportelli MIMIT sulla proprietà industriale: Brevetti+ (20 M€, apre il 25/11/2026), Marchi+ (2 M€, 3/12/2026) e Disegni+ (10 M€, 17/12/2026). Sportelli a esaurimento fondi aperti alle 12: chi arriva tardi resta fuori. Non sono per noi (niente brevetti, società da costituire): si girano a Human Maple e alle aziende del catalogo.",
+    "nota": "CHIUSO: Brevetti+ ha esaurito i fondi il primo giorno e lo sportello è chiuso dal 26/11/2026; Marchi+ è chiuso dal 4/12 e Disegni+ dal 18/12, sempre per fondi esauriti (pagine MIMIT).",
     "perche": [
       "Verificato il 24/10/2026 sulla pagina Confcommercio Cosenza (decreti direttoriali del 28/09/2026).",
       "Brevetti+: 80% fino a 140.000 € per industrializzare e valorizzare un brevetto. Human Maple, se ha il brevetto sul processo dell'acetato, è il candidato naturale.",
@@ -1022,7 +1024,8 @@
       "Girare Disegni+ alle aziende del catalogo RFID che producono contenitori o posacenere con design registrato.",
       "Concordare per iscritto la provvigione anche sui contributi ottenuti grazie alla segnalazione."
     ],
-    "aggiornato": "2026-10-24"
+    "aggiornato": "2026-12-23",
+    "chiuso": true
   },
   "mimitnews-fondo-di-garanzia-per-le-pmi-presentato-al-mimit-il-primo-logo-ufficiale": {
     "verdetto": "no",
@@ -1074,5 +1077,62 @@
       "Domanda sulla piattaforma Fincalabra, prima della prima fattura: preparare il piano d'impresa con il modello a provvigione."
     ],
     "aggiornato": "2026-12-09"
+  },
+  "manuale-resto-al-sud-2-0": {
+    "verdetto": "si",
+    "priorita": "A",
+    "ruolo": "beneficiario diretto",
+    "aSportello": true,
+    "partecipazione": "singola",
+    "partner": "Nessuno: ma chi ha meno di 35 anni ed è senza lavoro deve avere più della metà delle quote e la maggioranza nell'amministrazione.",
+    "nota": "Fondo perduto per chi apre un'attività al Sud: voucher fino a 40.000 € (50.000 con la maggiorazione), senza prestito da restituire. Ammette anche le SRLS. Vale solo se i soci under 35 e senza lavoro hanno la maggioranza. Non paga commercialista, avvocato, affitto e utenze.",
+    "perche": [
+      "È tutto a fondo perduto: voucher fino a 40.000 €, 50.000 € con la maggiorazione; oppure 75% per programmi fino a 120.000 € e 70% fra 120.000 e 200.000 €.",
+      "Le FAQ di Invitalia ammettono espressamente le società a responsabilità limitata, comprese le SRLS: è la forma che abbiamo scelto.",
+      "Sono ammessi i servizi alle imprese. Paga attrezzature nuove, software, app, sito, marchio: quello che ci serve per partire.",
+      "È a sportello e senza graduatoria: risposta entro 90 giorni, in ordine di arrivo, finché ci sono fondi (dotazione 356,4 milioni)."
+    ],
+    "come": [
+      "Contare fra i soci chi ha 18-34 anni ed è disoccupato, inattivo, inoccupato o working poor: insieme devono avere più del 50% delle quote e la maggioranza dell'amministrazione, per tutta la durata e i tre anni successivi.",
+      "Non costituire ancora la società: la domanda va fatta nello stesso mese dell'iscrizione al Registro delle Imprese o in quello dopo, con la società ancora inattiva.",
+      "Preparare prima il piano e l'elenco delle spese; servono PEC, SPID e firma digitale del legale rappresentante.",
+      "Chiedere al commercialista se conviene questo o FUSESE, e se si possono cumulare.",
+      "Le spese valgono solo se fatte dopo la domanda. Poi costituire la SRLS e inviare la domanda sull'area personale di Invitalia."
+    ],
+    "aggiornato": "2026-12-23"
+  },
+  "manuale-mimit-filiera-moda-2027": {
+    "verdetto": "rete",
+    "priorita": "C",
+    "ruolo": "segnalazione alla rete",
+    "partecipazione": "singola",
+    "partner": "Una PMI sola, oppure da tre a sei imprese insieme.",
+    "nota": "100 milioni per le PMI della moda. Ora ci sono le date: domande dalle 12 del 28 gennaio alle 12 del 1° aprile 2027, con graduatoria. Resta marginale finché non abbiamo un fornitore del tessile.",
+    "perche": [
+      "Finanzia programmi da 1 a 20 milioni di euro di PMI della filiera moda, con il 40% delle risorse riservato a otto regioni del Centro-Sud, Calabria compresa.",
+      "Per noi conterebbe solo portando un fornitore: riciclo tessile o macchinari. Oggi non lo abbiamo."
+    ],
+    "come": [
+      "Riprenderlo se entra nella rete un'azienda del riciclo tessile o una PMI calabrese della moda che deve investire."
+    ],
+    "aggiornato": "2026-12-23"
+  },
+  "manuale-innovation-fund-2026-pmi": {
+    "verdetto": "rete",
+    "priorita": "B",
+    "ruolo": "segnalazione a Human Maple e PMI",
+    "partecipazione": "singola",
+    "partner": "Nessuno obbligatorio: può presentarsi una sola PMI.",
+    "nota": "200 milioni europei per PMI con tecnologie a basse emissioni, fino al 60% dei costi. Noi non possiamo chiederlo. Attenzione alla taglia: servono investimenti da 2,5 a 20 milioni di euro.",
+    "perche": [
+      "Possono presentarsi anche singole PMI, senza consorzio.",
+      "Può interessare Human Maple o un fornitore di riciclo solo se ha in programma un impianto da oltre 2,5 milioni.",
+      "Non basta comprare impianti efficienti: il progetto deve essere innovativo e ridurre davvero le emissioni."
+    ],
+    "come": [
+      "Chiedere a Human Maple se ha un investimento di quella taglia; se no, lasciarlo andare.",
+      "Prima scadenza 23 marzo 2027, seconda 23 settembre 2027, sempre alle 17."
+    ],
+    "aggiornato": "2026-12-23"
   }
 }
