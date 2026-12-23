@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:01:16.354Z",
+  "generatedAt": "2026-12-23T14:55:40.716Z",
   "lastEmailSentAt": "2026-12-18T13:56:30.753Z",
   "nextEmailDueAt": "2026-12-25T13:56:30.753Z",
   "settings": {
@@ -16,7 +16,7 @@
     "totale": 69,
     "nostri": 3,
     "rete": 15,
-    "fuoriTema": 145
+    "fuoriTema": 146
   },
   "perFonte": {
     "Fincalabra": {
@@ -106,18 +106,18 @@
       "nome": "EEN Italia",
       "url": "https://www.een-italia.eu/",
       "voci": 0,
-      "errore": "tempo scaduto (20s) su www.een-italia.eu"
+      "errore": null
     },
     {
       "nome": "Regione Calabria",
       "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
-      "voci": 23,
+      "voci": 24,
       "errore": null
     },
     {
       "nome": "Fincalabra",
       "url": "https://www.fincalabra.it/web/index.php/bandi",
-      "voci": 21,
+      "voci": 22,
       "errore": null
     },
     {
