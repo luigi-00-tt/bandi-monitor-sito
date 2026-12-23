@@ -2,21 +2,21 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Bandi Monitor – Economia Circolare</title>
     <meta name="description" content="Monitoraggio bandi e opportunità di finanziamento per società operanti nell'economia circolare in Calabria e in Europa.">
-    <meta name="theme-color" content="#0a0e17">
+    <meta name="theme-color" content="#0b110e">
+    <meta name="color-scheme" content="dark">
 
     <!-- Anteprima del link quando lo apri dall'email o lo condividi -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="♻️ Bandi Monitor – Economia Circolare">
+    <meta property="og:title" content="Bandi Monitor – Economia Circolare">
     <meta property="og:description" content="I bandi nuovi, quelli a cui puoi partecipare e quelli che stanno per scadere, aggiornati ogni giorno.">
     <meta property="og:locale" content="it_IT">
     <meta name="twitter:card" content="summary">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Il carattere sta nel sito: niente attesa di Google Fonts e c'è anche senza rete -->
+    <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
     <!-- App installabile da Chrome: icona in barra indirizzi → "Installa" -->
     <link rel="manifest" href="manifest.webmanifest">
@@ -25,398 +25,316 @@
 </head>
 <body>
 
-    <!-- Animated background particles -->
-    <div class="bg-particles" id="bgParticles"></div>
+    <!-- Icone: un solo set, stesso tratto. Si usano con <svg class="ico"><use href="#i-nome"/></svg> -->
+    <svg hidden xmlns="http://www.w3.org/2000/svg">
+        <symbol id="i-cruscotto" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="9" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="15.5" width="7" height="5" rx="1.5"/></symbol>
+        <symbol id="i-nuovi" viewBox="0 0 24 24"><path d="M6 9.5a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17s2.5-1 2.5-7"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></symbol>
+        <symbol id="i-noi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/></symbol>
+        <symbol id="i-rete" viewBox="0 0 24 24"><path d="M4 8.5h15M15.5 5l3.5 3.5-3.5 3.5M20 15.5H5M8.5 12L5 15.5 8.5 19"/></symbol>
+        <symbol id="i-tutti" viewBox="0 0 24 24"><path d="M8.5 6h12M8.5 12h12M8.5 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+        <symbol id="i-archivio" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="4.5" rx="1"/><path d="M5 9v9a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18V9M10 13h4"/></symbol>
+        <symbol id="i-cerca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+        <symbol id="i-filtri" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></symbol>
+        <symbol id="i-email" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></symbol>
+        <symbol id="i-chiudi" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+        <symbol id="i-fuori" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10M19 5l-8 8M17 14v4a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 18V8.5A1.5 1.5 0 0 1 6 7h4"/></symbol>
+        <symbol id="i-giu" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></symbol>
+    </svg>
 
-    <!-- Header -->
-    <header class="header" id="header">
-        <div class="header-inner">
-            <div class="logo">
-                <div class="logo-icon">♻️</div>
-                <div class="logo-text">
+    <header class="testata">
+        <div class="testata-dentro">
+            <a class="marchio" href="#cruscotto">
+                <img src="icon.svg" alt="" width="34" height="34">
+                <div>
                     <h1>Bandi Monitor</h1>
-                    <span class="logo-subtitle">Economia Circolare</span>
+                    <span class="marchio-sotto">Dati del <span id="lastUpdate">–</span></span>
                 </div>
-            </div>
-            <div class="header-stats" id="headerStats">
-                <!-- Contano tutti i bandi attivi, da intermediare compresi: sono il
-                     nostro lavoro principale, e contarli fuori faceva segnare
-                     "In scadenza 0" mentre FEERI scadeva fra un mese. -->
-                <a class="stat-pill" href="#cruscotto-scadenze">
-                    <span class="stat-icon">📋</span>
-                    <span class="stat-label">Attivi</span>
-                    <span class="stat-value" id="statAttivi">–</span>
+            </a>
+
+            <!-- Una navigazione sola: in alto sul computer, in basso sul telefono,
+                 dove arriva il pollice. Sono link veri: il tasto Indietro funziona. -->
+            <nav class="nav" id="viewTabs" aria-label="Schermate">
+                <a class="nav-voce" href="#cruscotto" data-view="cruscotto">
+                    <svg class="ico" aria-hidden="true"><use href="#i-cruscotto"/></svg><span>Cruscotto</span>
                 </a>
-                <a class="stat-pill" href="#cruscotto-scadenze">
-                    <span class="stat-icon">🆕</span>
-                    <span class="stat-label">Nuovi</span>
-                    <span class="stat-value" id="statNuovi">–</span>
+                <a class="nav-voce" href="#nuovi" data-view="nuovi">
+                    <svg class="ico" aria-hidden="true"><use href="#i-nuovi"/></svg><span>Nuovi</span>
+                    <span class="nav-conto nav-conto-nuovi" id="tabCountNuovi" hidden>0</span>
                 </a>
-                <a class="stat-pill highlight" href="#cruscotto-scadenze">
-                    <span class="stat-icon">⏳</span>
-                    <span class="stat-label">In scadenza</span>
-                    <span class="stat-value" id="statScadenza">–</span>
+                <a class="nav-voce" href="#panoramica" data-view="panoramica">
+                    <svg class="ico" aria-hidden="true"><use href="#i-noi"/></svg><span>Adatti a noi</span>
+                    <span class="nav-conto" id="tabCountNostri">0</span>
                 </a>
-                <a class="stat-pill" href="#cruscotto-priorita">
-                    <span class="stat-icon">⭐</span>
-                    <span class="stat-label">Priorità A</span>
-                    <span class="stat-value" id="statPrioritaA">–</span>
+                <a class="nav-voce" href="#rete" data-view="rete" aria-label="Da intermediare">
+                    <svg class="ico" aria-hidden="true"><use href="#i-rete"/></svg><span><span class="solo-largo">Da </span>intermediare</span>
+                    <span class="nav-conto" id="tabCountRete">0</span>
                 </a>
-            </div>
+                <a class="nav-voce" href="#tutti" data-view="tutti">
+                    <svg class="ico" aria-hidden="true"><use href="#i-tutti"/></svg><span>Tutti</span>
+                    <span class="nav-conto" id="tabCountTutti">0</span>
+                </a>
+                <a class="nav-voce solo-largo" href="#archivio" data-view="archivio">
+                    <svg class="ico" aria-hidden="true"><use href="#i-archivio"/></svg><span>Archivio</span>
+                    <span class="nav-conto" id="tabCountArchivio">0</span>
+                </a>
+            </nav>
+
+            <button type="button" class="tasto-icona" id="fabSettings" aria-label="Quando arrivano le email" title="Quando arrivano le email">
+                <svg class="ico" aria-hidden="true"><use href="#i-email"/></svg>
+            </button>
         </div>
     </header>
 
-    <!-- Filters Bar -->
-    <section class="filters-bar">
-        <div class="filters-inner">
-            <!-- Sempre visibile c'è solo questa riga. I bottoni dei filtri
-                 stavano tutti qui aperti: con undici fonti e dodici programmi
-                 andavano a capo su cinque righe e, sommati all'intestazione,
-                 tenevano occupata mezza pagina anche mentre si leggevano i
-                 bandi. Ora si aprono quando servono. -->
-            <div class="filtri-riga">
-                <div class="search-container">
-                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-                    </svg>
-                    <input type="text" id="searchInput" class="search-input" placeholder="Cerca bandi per parola chiave..." autocomplete="off">
-                </div>
-                <button type="button" class="filtri-toggle" id="filtriToggle" aria-expanded="false" aria-controls="filtriPannello">
-                    <span aria-hidden="true">⚙️</span> Filtri
-                    <span class="filtri-badge" id="filtriBadge" hidden>0</span>
-                    <span class="filtri-freccia" aria-hidden="true">▾</span>
-                </button>
-                <button type="button" class="filtri-azzera" id="filtriAzzera" hidden>Azzera</button>
-            </div>
+    <main class="contenuto">
 
-            <div class="filtri-pannello" id="filtriPannello" hidden>
-                <!-- Da soli o con partner: è la prima domanda pratica davanti a un
-                     bando, perché decide se il lavoro è di due settimane o di mesi -->
-                <div class="source-filters partecipazione-filters" id="partecipazioneFilters" hidden></div>
-                <!-- Europei / nazionali / regionali / locali: risponde a colpo
-                     d'occhio alla domanda "stiamo guardando solo l'Europa?" -->
-                <div class="source-filters ambito-filters" id="ambitoFilters" hidden></div>
-                <div class="source-filters" id="sourceFilters">
-                    <button class="source-btn active" data-source="all">Tutte le fonti</button>
-                </div>
-                <div class="source-filters programma-filters" id="programmaFilters" hidden></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Main Content -->
-    <main class="main-content">
-
-        <!-- Loading State -->
-        <div class="loading-state" id="loadingState">
-            <div class="loading-spinner">
-                <div class="spinner-ring"></div>
-                <div class="spinner-ring"></div>
-                <div class="spinner-ring"></div>
-            </div>
-            <p class="loading-text">Caricamento bandi in corso...</p>
-            <p class="loading-subtext" id="loadingSubtext">Un attimo solo…</p>
+        <!-- Mentre arrivano i dati: la forma dell'elenco, senza salti quando si riempie -->
+        <div id="loadingState" role="status">
+            <p class="solo-lettori" id="loadingSubtext">Caricamento dei bandi…</p>
+            <div class="scheletro scheletro-basso"></div>
+            <div class="scheletro"></div>
+            <div class="scheletro"></div>
+            <div class="scheletro"></div>
+            <div class="scheletro"></div>
         </div>
 
-        <!-- Error State: sostituisce lo spinner infinito quando i dati non arrivano -->
-        <div class="error-state" id="errorState" hidden>
-            <div class="error-icon">📡</div>
+        <div class="errore" id="errorState" role="alert" hidden>
             <h2>Non riesco a caricare i bandi</h2>
             <p id="errorMessage">Controlla la connessione e riprova.</p>
-            <button class="btn-primary" id="retryButton">Riprova</button>
-            <p class="error-detail" id="errorDetail"></p>
+            <button type="button" class="btn-primary" id="retryButton">Riprova</button>
+            <p class="errore-dettaglio" id="errorDetail"></p>
         </div>
 
-        <!-- Le tre sezioni -->
         <div id="sections" hidden>
 
-            <!-- Navigazione tra le schermate -->
-            <nav class="view-tabs" id="viewTabs" aria-label="Schermate">
-                <button class="view-tab active" data-view="cruscotto">
-                    <span class="view-tab-icon">🧭</span> Cruscotto
-                </button>
-                <button class="view-tab" data-view="panoramica">
-                    <span class="view-tab-icon">🎯</span> Adatti a noi
-                    <span class="tab-count" id="tabCountNostri">0</span>
-                </button>
-                <button class="view-tab" data-view="rete">
-                    <span class="view-tab-icon">🤝</span> Da intermediare
-                    <span class="tab-count" id="tabCountRete">0</span>
-                </button>
-                <button class="view-tab" data-view="tutti">
-                    <span class="view-tab-icon">📋</span> Tutti i bandi
-                    <span class="tab-count" id="tabCountTutti">0</span>
-                </button>
-                <button class="view-tab" data-view="archivio">
-                    <span class="view-tab-icon">🗄️</span> Archivio
-                    <span class="tab-count" id="tabCountArchivio">0</span>
-                </button>
-            </nav>
-
-            <!-- Cruscotto: la prima schermata. Cosa scade, su cosa puntiamo,
-                 e se le fonti stanno lavorando. Il resto sta nelle schede. -->
-            <div class="view" id="viewCruscotto">
-
-            <section class="section" id="cruscotto-scadenze">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">⏳</span> Prossime scadenze
-                        <span class="section-count" id="countProssime">0</span>
-                    </h2>
-                    <p class="section-sub">Tutti i bandi attivi con una data, dal più vicino. Clicca per il dettaglio</p>
+            <div class="ricerca">
+                <div class="ricerca-riga">
+                    <label class="ricerca-campo">
+                        <svg class="ico" aria-hidden="true"><use href="#i-cerca"/></svg>
+                        <span class="solo-lettori">Cerca fra i bandi</span>
+                        <!-- 16px nel CSS: sotto, iPhone ingrandisce la pagina appena si tocca il campo -->
+                        <input type="search" id="searchInput" placeholder="Cerca bandi" autocomplete="off" enterkeyhint="search">
+                    </label>
+                    <button type="button" class="tasto" id="filtriToggle" aria-expanded="false" aria-controls="filtriPannello">
+                        <svg class="ico" aria-hidden="true"><use href="#i-filtri"/></svg>
+                        Filtri
+                        <span class="filtri-badge" id="filtriBadge" hidden>0</span>
+                    </button>
                 </div>
-                <ol class="scadenzario" id="scadenzario"></ol>
-                <p class="scadenzario-nota" id="scadenzarioNota" hidden></p>
-                <div class="section-empty" id="emptyProssime" hidden>Nessun bando attivo ha una scadenza indicata.</div>
-            </section>
-
-            <section class="section" id="cruscotto-priorita">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">⭐</span> Priorità A
-                        <span class="section-count" id="countPrioritaA">0</span>
-                    </h2>
-                    <p class="section-sub">Quelli su cui puntiamo forte, con il primo passo da fare</p>
+                <!-- Le voci le scrive costruisciFiltri() in app.js -->
+                <div class="filtri-pannello" id="filtriPannello" hidden>
+                    <label>Come si partecipa <select id="filtroModo"></select></label>
+                    <label>Livello <select id="filtroLivello"></select></label>
+                    <label>Fonte <select id="filtroFonte"></select></label>
+                    <label>Programma <select id="filtroProgramma"></select></label>
                 </div>
-                <div class="bandi-grid" id="gridPrioritaA"></div>
-                <div class="section-empty" id="emptyPrioritaA" hidden>Nessun bando attivo in priorità A: le priorità si assegnano in valutazioni.json.</div>
-            </section>
+                <button type="button" class="tasto-testo" id="filtriAzzera" data-azzera hidden>Azzera i filtri</button>
+            </div>
 
-            <section class="section" id="cruscotto-fonti">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">📡</span> Salute delle fonti
-                    </h2>
-                    <p class="section-sub" id="fontiSottotitolo">Cosa ha dato ogni fonte all'ultimo controllo</p>
+            <!-- Cruscotto: la prima schermata. Cosa è arrivato, cosa scade, su cosa
+                 puntiamo, e se le fonti stanno lavorando. -->
+            <div class="vista cruscotto" id="viewCruscotto">
+
+                <!-- Contano tutti i bandi attivi, da intermediare compresi: sono il
+                     nostro lavoro principale. Ogni numero porta a quello che conta. -->
+                <div class="numeri">
+                    <a href="#nuovi"><strong id="statNuovi">–</strong><span>Nuovi</span></a>
+                    <button type="button" data-scorri="cruscotto-scadenze"><strong id="statScadenza">–</strong><span>In scadenza</span></button>
+                    <button type="button" data-scorri="cruscotto-priorita"><strong id="statPrioritaA">–</strong><span>Priorità A</span></button>
+                    <a href="#tutti"><strong id="statAttivi">–</strong><span>Attivi</span></a>
                 </div>
-                <div class="fonti-tabella-wrap">
-                    <table class="fonti-tabella" id="fontiTabella">
+
+                <section class="sezione" id="cruscotto-nuovi">
+                    <div class="sezione-testa">
+                        <h2>Nuovi bandi</h2>
+                        <a class="tasto-testo" href="#nuovi">Vedi tutti</a>
+                    </div>
+                    <ul class="righe" id="cruscottoNuovi"></ul>
+                    <p class="vuoto" id="cruscottoNuoviVuoto" hidden></p>
+                </section>
+
+                <section class="sezione" id="cruscotto-scadenze">
+                    <div class="sezione-testa">
+                        <h2>Prossime scadenze <span class="conto" id="countProssime">0</span></h2>
+                    </div>
+                    <ol class="righe" id="scadenzario"></ol>
+                    <button type="button" class="tasto tasto-largo" id="scadenzarioTutte" hidden></button>
+                    <p class="nota" id="scadenzarioNota" hidden></p>
+                    <p class="vuoto" id="emptyProssime" hidden>Nessun bando attivo ha una scadenza indicata.</p>
+                </section>
+
+                <section class="sezione" id="cruscotto-priorita">
+                    <div class="sezione-testa">
+                        <h2>Priorità A <span class="conto" id="countPrioritaA">0</span></h2>
+                        <p>Quelli su cui puntiamo forte, con il primo passo da fare</p>
+                    </div>
+                    <ul class="righe" id="gridPrioritaA"></ul>
+                    <p class="vuoto" id="emptyPrioritaA" hidden>Nessun bando attivo in priorità A.</p>
+                </section>
+
+                <details class="fonti" id="cruscotto-fonti">
+                    <summary>
+                        <span><strong>Salute delle fonti</strong><span id="fontiSottotitolo">Cosa ha dato ogni fonte all'ultimo controllo</span></span>
+                        <svg class="ico" aria-hidden="true"><use href="#i-giu"/></svg>
+                    </summary>
+                    <table class="fonti-tabella">
                         <thead><tr><th scope="col">Fonte</th><th scope="col" class="num">Voci lette</th><th scope="col" class="num">Bandi attivi</th><th scope="col">Stato</th></tr></thead>
                         <tbody id="fontiCorpo"></tbody>
                     </table>
-                </div>
-            </section>
+                </details>
+            </div>
 
-            </div><!-- /viewCruscotto -->
+            <!-- Tutto quello che è arrivato da poco, per noi e da intermediare -->
+            <div class="vista" id="viewNuovi" hidden>
+                <section class="sezione">
+                    <div class="sezione-testa">
+                        <h2>Nuovi bandi <span class="conto" id="countNuovi">0</span></h2>
+                        <p>Arrivati negli ultimi 7 giorni o dalla tua ultima visita, dal più recente</p>
+                        <div class="prio-filtri" id="prioNuovi" hidden></div>
+                    </div>
+                    <div class="griglia" id="gridNuovi"></div>
+                    <p class="vuoto" id="emptyNuovi" hidden>Nessun bando nuovo negli ultimi 7 giorni. Il controllo gira ogni giorno.</p>
+                </section>
+                <section class="sezione" id="sezione-recenti">
+                    <div class="sezione-testa">
+                        <h2>Arrivati prima</h2>
+                        <p>Gli ultimi cinque segnalati, con il giorno in cui sono arrivati</p>
+                    </div>
+                    <ul class="righe" id="listaRecenti"></ul>
+                </section>
+            </div>
 
-            <div class="view" id="viewPanoramica" hidden>
+            <div class="vista" id="viewPanoramica" hidden>
+                <!-- I bandi che puoi presentare adesso, senza dipendere da nessuno:
+                     sono i più concreti e vanno prima di tutto il resto. -->
+                <section class="sezione">
+                    <div class="sezione-testa">
+                        <h2>Possiamo partecipare da soli <span class="conto" id="countSolo">0</span></h2>
+                        <p>Si presentano come impresa singola: nessun partner obbligatorio, dal più urgente</p>
+                        <div class="prio-filtri" id="prioSolo" hidden></div>
+                    </div>
+                    <div class="griglia" id="gridSolo"></div>
+                    <p class="vuoto" id="emptySolo" hidden>Nessun bando da presentare da soli in questo momento.</p>
+                </section>
 
-            <section class="section" id="sezione-nuovi">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">🆕</span> Nuovi bandi
-                        <span class="section-count" id="countNuovi">0</span>
-                    </h2>
-                    <p class="section-sub">Pubblicati negli ultimi giorni e in linea con quello che facciamo</p>
-                    <div class="prio-filters" id="prioNuovi" hidden></div>
-                </div>
-                <div class="bandi-grid" id="gridNuovi"></div>
-                <div class="section-empty" id="emptyNuovi" hidden>Nessun bando nuovo al momento. Continuo a controllare ogni giorno.</div>
-            </section>
+                <!-- Qui il lavoro comincia dai partner, non dalla domanda: mesi, non settimane -->
+                <section class="sezione">
+                    <div class="sezione-testa">
+                        <h2>Serve un partner o un consorzio <span class="conto" id="countPartner">0</span></h2>
+                        <p>Prima di candidarsi bisogna trovare gli altri: apri il bando per sapere quanti e di quali Paesi</p>
+                        <div class="prio-filtri" id="prioPartner" hidden></div>
+                    </div>
+                    <div class="griglia" id="gridPartner"></div>
+                    <p class="vuoto" id="emptyPartner" hidden>Nessun bando in consorzio aperto in questo momento.</p>
+                </section>
 
-            <!-- I bandi che puoi presentare adesso, senza dipendere da nessuno:
-                 aiuti alle imprese, voucher, Agenda Urbana. Sono i più concreti
-                 e vanno prima di tutto il resto. -->
-            <section class="section" id="sezione-solo">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">👤</span> Possiamo partecipare da soli
-                        <span class="section-count" id="countSolo">0</span>
-                    </h2>
-                    <p class="section-sub">Si presentano come impresa singola: nessun partner obbligatorio, dal più urgente</p>
-                    <div class="prio-filters" id="prioSolo" hidden></div>
-                </div>
-                <div class="bandi-grid" id="gridSolo"></div>
-                <div class="section-empty" id="emptySolo" hidden>Nessun bando da presentare da soli in questo momento.</div>
-            </section>
-
-            <!-- Qui il lavoro comincia dai partner, non dalla domanda: mesi,
-                 non settimane. Tenerli separati evita di confondere le due cose. -->
-            <section class="section" id="sezione-partner">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">🤝</span> Serve un partner o un consorzio
-                        <span class="section-count" id="countPartner">0</span>
-                    </h2>
-                    <p class="section-sub">Prima di candidarsi bisogna trovare gli altri: apri il bando per sapere quanti e di quali Paesi</p>
-                    <div class="prio-filters" id="prioPartner" hidden></div>
-                </div>
-                <div class="bandi-grid" id="gridPartner"></div>
-                <div class="section-empty" id="emptyPartner" hidden>Nessun bando in consorzio aperto in questo momento.</div>
-            </section>
-
-            <!-- Quando la fonte dà solo il titolo non si può sapere: meglio
-                 dirlo che indovinare, una domanda inammissibile costa di più. -->
-            <section class="section" id="sezione-daverificare">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">❓</span> Modalità da verificare
-                        <span class="section-count" id="countDaVerificare">0</span>
-                    </h2>
-                    <p class="section-sub">Dal titolo non si capisce se serva un partner: va letto l'avviso</p>
-                    <div class="prio-filters" id="prioDaVerificare" hidden></div>
-                </div>
-                <div class="bandi-grid" id="gridDaVerificare"></div>
-                <div class="section-empty" id="emptyDaVerificare" hidden>Nessuno: per tutti i bandi aperti sappiamo come si partecipa.</div>
-            </section>
-
-            <section class="section" id="sezione-scadenza">
-                <div class="section-head">
-                    <h2 class="section-title">
-                        <span class="section-emoji">⏳</span> In scadenza
-                        <span class="section-count" id="countScadenza">0</span>
-                    </h2>
-                    <p class="section-sub">Scadono entro <span id="scadenzaGiorni">30</span> giorni: se ti interessano, muoviti</p>
-                    <div class="prio-filters" id="prioScadenza" hidden></div>
-                </div>
-                <div class="bandi-grid" id="gridScadenza"></div>
-                <div class="section-empty" id="emptyScadenza" hidden>Nessuna scadenza imminente.</div>
-            </section>
-
-            </div><!-- /viewPanoramica -->
+                <!-- Quando la fonte dà solo il titolo non si può sapere: meglio dirlo
+                     che indovinare, una domanda inammissibile costa di più. -->
+                <section class="sezione">
+                    <div class="sezione-testa">
+                        <h2>Modalità da verificare <span class="conto" id="countDaVerificare">0</span></h2>
+                        <p>Dal titolo non si capisce se serva un partner: va letto l'avviso</p>
+                        <div class="prio-filtri" id="prioDaVerificare" hidden></div>
+                    </div>
+                    <div class="griglia" id="gridDaVerificare"></div>
+                    <p class="vuoto" id="emptyDaVerificare" hidden>Nessuno: per tutti i bandi aperti sappiamo come si partecipa.</p>
+                </section>
+            </div>
 
             <!-- Bandi per le aziende della rete: noi facciamo da tramite -->
-            <div class="view" id="viewRete" hidden>
-                <section class="section">
-                    <div class="section-head">
-                        <h2 class="section-title">
-                            <span class="section-emoji">🤝</span> Da intermediare
-                            <span class="section-count" id="countRete">0</span>
-                        </h2>
-                        <p class="section-sub">Il nostro lavoro: il bando finanzia un'impresa o un Comune, noi portiamo il fornitore e prendiamo la provvigione sul contratto</p>
-                        <div class="prio-filters" id="prioRete" hidden></div>
+            <div class="vista" id="viewRete" hidden>
+                <section class="sezione">
+                    <div class="sezione-testa">
+                        <h2>Da intermediare <span class="conto" id="countRete">0</span></h2>
+                        <p>Il bando finanzia un'impresa o un Comune, noi portiamo il fornitore e prendiamo la provvigione sul contratto</p>
+                        <div class="prio-filtri" id="prioRete" hidden></div>
                     </div>
-                    <div class="bandi-grid" id="gridRete"></div>
-                    <div class="section-empty" id="emptyRete" hidden>Nessuna opportunità da girare in questo momento.</div>
+                    <div class="griglia" id="gridRete"></div>
+                    <p class="vuoto" id="emptyRete" hidden>Nessuna opportunità da girare in questo momento.</p>
                 </section>
             </div>
 
-            <!-- Tutti i bandi aperti, di tutte le fonti -->
-            <div class="view" id="viewTutti" hidden>
-                <section class="section">
-                    <div class="section-head">
-                        <h2 class="section-title">
-                            <span class="section-emoji">📋</span> Tutti i bandi aperti
-                            <span class="section-count" id="countTutti">0</span>
-                        </h2>
-                        <p class="section-sub">Ogni bando ancora aperto, da tutte le fonti, dal più urgente</p>
-                        <div class="prio-filters" id="prioTutti" hidden></div>
+            <div class="vista" id="viewTutti" hidden>
+                <section class="sezione">
+                    <div class="sezione-testa">
+                        <h2>Tutti i bandi aperti <span class="conto" id="countTutti">0</span></h2>
+                        <a class="tasto-testo solo-stretto" href="#archivio">Archivio</a>
+                        <p>Da tutte le fonti, dal più urgente</p>
+                        <div class="prio-filtri" id="prioTutti" hidden></div>
                     </div>
-                    <div class="bandi-grid" id="gridTutti"></div>
-                    <div class="section-empty" id="emptyTutti" hidden>Nessun bando corrisponde ai filtri.</div>
+                    <div class="griglia" id="gridTutti"></div>
+                    <p class="vuoto" id="emptyTutti" hidden>Nessun bando aperto.</p>
                 </section>
             </div>
 
-            <!-- Archivio: bandi chiusi o scaduti -->
-            <div class="view" id="viewArchivio" hidden>
-                <section class="section">
-                    <div class="section-head">
-                        <h2 class="section-title">
-                            <span class="section-emoji">🗄️</span> Archivio
-                            <span class="section-count" id="countArchivio">0</span>
-                        </h2>
-                        <p class="section-sub">Bandi già scaduti o chiusi: non ci si può più candidare, restano qui come storico</p>
-                        <div class="prio-filters" id="prioArchivio" hidden></div>
+            <div class="vista" id="viewArchivio" hidden>
+                <section class="sezione">
+                    <div class="sezione-testa">
+                        <h2>Archivio <span class="conto" id="countArchivio">0</span></h2>
+                        <a class="tasto-testo solo-stretto" href="#tutti">Bandi aperti</a>
+                        <p>Già scaduti o chiusi: non ci si può più candidare, restano qui come storico</p>
+                        <div class="prio-filtri" id="prioArchivio" hidden></div>
                     </div>
-                    <div class="bandi-grid" id="gridArchivio"></div>
-                    <div class="section-empty" id="emptyArchivio" hidden>L'archivio è ancora vuoto.</div>
+                    <div class="griglia" id="gridArchivio"></div>
+                    <p class="vuoto" id="emptyArchivio" hidden>L'archivio è ancora vuoto.</p>
                 </section>
             </div>
 
         </div>
     </main>
 
-    <!-- Pannello impostazioni -->
-    <div class="modal-overlay" id="settingsModal" hidden>
-        <div class="modal-card">
-            <div class="modal-header">
-                <h2>⚙️ Ogni quanto ti scrivo</h2>
-                <button class="modal-close" id="modalClose" aria-label="Chiudi">&times;</button>
-            </div>
-            <div class="modal-body">
+    <footer class="piede">
+        <p>Controllo automatico ogni giorno<span id="footerScartati" hidden></span></p>
+        <p><a href="installa.html">Installa l'app sul telefono o sul computer</a></p>
+    </footer>
 
-                <!-- Come è configurato l'invio. In sola lettura: si cambia dal
-                     workflow "Impostazioni email" su GitHub, non da qui. -->
-                <div class="settings-summary">
-                    <div class="summary-row"><span>Cadenza attuale</span><strong id="sumCadenza">–</strong></div>
-                    <div class="summary-row"><span>Bandi nuovi</span><strong id="sumNuovi">–</strong></div>
-                    <div class="summary-row"><span>Avviso scadenze</span><strong id="sumScadenze">–</strong></div>
-                    <div class="summary-row"><span>Resoconto mensile</span><strong id="sumMensile">–</strong></div>
-                    <div class="summary-row"><span>Ultimo cambiamento nei dati</span><strong id="sumUltimoCheck">–</strong></div>
-                    <div class="summary-row"><span>Ultima email</span><strong id="sumUltimaEmail">–</strong></div>
-                    <div class="summary-row"><span>Prossima email</span><strong id="sumProssimaEmail">–</strong></div>
-                </div>
-
-                <p class="modal-info">
-                    Il controllo dei bandi gira <strong>tutti i giorni</strong>, così questa pagina è sempre aggiornata.
-                    Queste impostazioni decidono solo <strong>quando ti arriva l'email</strong>.
-                </p>
-
-                <div class="settings-save">
-                    <p class="modal-info">
-                        Per cambiarle: <strong>Actions → Impostazioni email → Run workflow</strong>.
-                        Si fa anche dal telefono. Può farlo chi ha accesso al repository, quindi
-                        non serve nessuna password. Il sito mostra i valori nuovi un minuto dopo.
-                    </p>
-                    <a class="btn-primary" href="https://github.com/luigi-00-tt/bandi-monitor/actions/workflows/impostazioni.yml" target="_blank" rel="noopener">Cambia su GitHub →</a>
-                </div>
-
-            </div>
-        </div>
-    </div>
+    <!-- Le finestre sono <dialog>: fuoco, Esc e tasto Indietro di Android li gestisce il browser -->
 
     <!-- Dettaglio bando: perché possiamo usufruirne e come partecipare -->
-    <div class="modal-overlay" id="bandoModal" hidden>
-        <div class="modal-card bando-modal-card">
-            <div class="modal-header">
-                <h2 id="bandoModalTitolo">Dettaglio bando</h2>
-                <button class="modal-close" id="bandoModalClose" aria-label="Chiudi">&times;</button>
-            </div>
-            <div class="modal-body" id="bandoModalBody"></div>
+    <dialog class="finestra finestra-bando" id="bandoModal" aria-labelledby="bandoModalTitolo">
+        <div class="finestra-testa">
+            <p id="bandoModalTipo"></p>
+            <button type="button" class="tasto-icona" data-chiudi aria-label="Chiudi"><svg class="ico" aria-hidden="true"><use href="#i-chiudi"/></svg></button>
         </div>
-    </div>
+        <div class="finestra-corpo" id="bandoModalBody"></div>
+        <div class="finestra-azioni" id="bandoModalAzioni"></div>
+    </dialog>
 
     <!-- Cosa è cambiato dall'ultima visita: si apre da solo, solo se c'è qualcosa -->
-    <div class="modal-overlay" id="novitaModal" hidden>
-        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="novitaTitolo">
-            <div class="modal-header">
-                <h2 id="novitaTitolo">Dall'ultima visita</h2>
-                <button class="modal-close" id="novitaClose" aria-label="Chiudi">&times;</button>
-            </div>
-            <div class="modal-body" id="novitaBody"></div>
+    <dialog class="finestra" id="novitaModal" aria-labelledby="novitaTitolo">
+        <div class="finestra-testa">
+            <h2 id="novitaTitolo">Dall'ultima visita</h2>
+            <button type="button" class="tasto-icona" data-chiudi aria-label="Chiudi"><svg class="ico" aria-hidden="true"><use href="#i-chiudi"/></svg></button>
         </div>
-    </div>
-
-    <!-- Floating Action Button -->
-    <button class="fab" id="fabSettings" title="Ogni quanto ricevere le email" aria-label="Impostazioni notifiche email">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-            <polyline points="22,6 12,13 2,6"/>
-        </svg>
-    </button>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-inner">
-            <div class="footer-info">
-                <p>♻️ Bandi Monitor – Economia Circolare</p>
-                <p class="footer-sub">Controllo automatico ogni giorno</p>
-                <p class="footer-sub"><a href="installa.html">📲 Installa l'app sul telefono o sul computer</a></p>
-                <p class="footer-sub" id="footerScartati" hidden></p>
-            </div>
-            <div class="footer-sources">
-                <span>Fonti:</span>
-                <a href="https://calabriaeuropa.regione.calabria.it/bandi/" target="_blank" rel="noopener">Calabria Europa</a>
-                <a href="https://www.regione.calabria.it/bandi-e-avvisi-di-gara/" target="_blank" rel="noopener">Regione Calabria</a>
-                <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search" target="_blank" rel="noopener">EU Funding &amp; Tenders</a>
-                <a href="https://www.mimit.gov.it/it/incentivi" target="_blank" rel="noopener">MIMIT</a>
-                <a href="https://www.een-italia.eu/" target="_blank" rel="noopener">EEN Italia</a>
-            </div>
-            <div class="footer-update">
-                Ultimo cambiamento nei bandi: <span id="lastUpdate">–</span>
-            </div>
+        <div class="finestra-corpo" id="novitaBody"></div>
+        <div class="finestra-azioni" id="novitaAzioni">
+            <a class="btn-primary" href="#nuovi" data-chiudi>Vedi i bandi nuovi</a>
         </div>
-    </footer>
+    </dialog>
+
+    <!-- Come è configurato l'invio. In sola lettura: si cambia dal workflow
+         "Impostazioni email" su GitHub, non da qui. -->
+    <dialog class="finestra" id="settingsModal" aria-labelledby="settingsTitolo">
+        <div class="finestra-testa">
+            <h2 id="settingsTitolo">Quando arrivano le email</h2>
+            <button type="button" class="tasto-icona" data-chiudi aria-label="Chiudi"><svg class="ico" aria-hidden="true"><use href="#i-chiudi"/></svg></button>
+        </div>
+        <div class="finestra-corpo">
+            <dl class="coppie">
+                <div><dt>Cadenza attuale</dt><dd id="sumCadenza">–</dd></div>
+                <div><dt>Bandi nuovi</dt><dd id="sumNuovi">–</dd></div>
+                <div><dt>Avviso scadenze</dt><dd id="sumScadenze">–</dd></div>
+                <div><dt>Resoconto mensile</dt><dd id="sumMensile">–</dd></div>
+                <div><dt>Ultimo cambiamento nei dati</dt><dd id="sumUltimoCheck">–</dd></div>
+                <div><dt>Ultima email</dt><dd id="sumUltimaEmail">–</dd></div>
+                <div><dt>Prossima email</dt><dd id="sumProssimaEmail">–</dd></div>
+            </dl>
+            <p>Il controllo dei bandi gira <strong>tutti i giorni</strong>. Queste impostazioni decidono solo <strong>quando ti arriva l'email</strong>.</p>
+            <p>Per cambiarle: <strong>Actions → Impostazioni email → Run workflow</strong>, anche dal telefono. Può farlo chi ha accesso al repository. Il sito mostra i valori nuovi un minuto dopo.</p>
+        </div>
+        <div class="finestra-azioni">
+            <a class="btn-primary" href="https://github.com/luigi-00-tt/bandi-monitor/actions/workflows/impostazioni.yml" target="_blank" rel="noopener">Cambia su GitHub <svg class="ico" aria-hidden="true"><use href="#i-fuori"/></svg></a>
+        </div>
+    </dialog>
 
     <script src="app.js"></script>
     <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
