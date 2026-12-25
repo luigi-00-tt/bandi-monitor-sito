@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:53:03.719Z",
+  "generatedAt": "2026-12-25T14:49:36.926Z",
   "lastEmailSentAt": "2026-12-24T14:53:03.709Z",
   "nextEmailDueAt": "2026-12-31T14:53:03.709Z",
   "settings": {
@@ -9,7 +9,7 @@
     "monthlyReport": true
   },
   "counts": {
-    "nuovi": 17,
+    "nuovi": 10,
     "attivi": 22,
     "inScadenza": 2,
     "scaduti": 54,
@@ -99,7 +99,7 @@
     {
       "nome": "EU Funding & Tenders",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search",
-      "voci": 11,
+      "voci": 0,
       "errore": null
     },
     {
@@ -649,10 +649,7 @@
         "chiuso": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
-      "fasi": [
-        "2027-04-08T00:00:00.000Z",
-        "2027-09-16T00:00:00.000Z"
-      ],
+      "fasi": null,
       "segnalatoIl": "2026-08-01T11:07:11.591Z"
     },
     {
@@ -707,10 +704,7 @@
         "chiuso": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
-      "fasi": [
-        "2027-04-08T00:00:00.000Z",
-        "2027-09-16T00:00:00.000Z"
-      ],
+      "fasi": null,
       "segnalatoIl": "2026-08-01T11:07:11.591Z"
     },
     {
