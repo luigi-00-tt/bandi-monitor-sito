@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:49:36.926Z",
+  "generatedAt": "2026-12-27T14:37:24.683Z",
   "lastEmailSentAt": "2026-12-24T14:53:03.709Z",
   "nextEmailDueAt": "2026-12-31T14:53:03.709Z",
   "settings": {
@@ -16,7 +16,7 @@
     "totale": 76,
     "nostri": 4,
     "rete": 18,
-    "fuoriTema": 204
+    "fuoriTema": 203
   },
   "perFonte": {
     "Fincalabra": {
@@ -99,7 +99,7 @@
     {
       "nome": "EU Funding & Tenders",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search",
-      "voci": 0,
+      "voci": 11,
       "errore": null
     },
     {
@@ -147,7 +147,7 @@
     {
       "nome": "Comune di Cosenza",
       "url": "https://www.comune.cosenza.it/it/novita/avvisi",
-      "voci": 1,
+      "voci": 0,
       "errore": null
     },
     {
@@ -649,7 +649,10 @@
         "chiuso": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
-      "fasi": null,
+      "fasi": [
+        "2027-04-08T00:00:00.000Z",
+        "2027-09-16T00:00:00.000Z"
+      ],
       "segnalatoIl": "2026-08-01T11:07:11.591Z"
     },
     {
@@ -704,7 +707,10 @@
         "chiuso": false,
         "aggiornato": "2026-09-25T00:00:00.000Z"
       },
-      "fasi": null,
+      "fasi": [
+        "2027-04-08T00:00:00.000Z",
+        "2027-09-16T00:00:00.000Z"
+      ],
       "segnalatoIl": "2026-08-01T11:07:11.591Z"
     },
     {
