@@ -988,5 +988,46 @@
       "Non considerarla un'alternativa ai bandi a fondo perduto per imprese costituende: tenerla come misura accessoria e concentrare il lavoro sui bandi che finanziano acquisti di Comuni e PMI."
     ],
     "aggiornato": "2026-12-18T13:56:27.981Z"
+  },
+  "calabria-61483": {
+    "verdetto": "rete",
+    "priorita": "A",
+    "ruolo": "segnalazione a Human Maple e alla rete",
+    "partecipazione": "daVerificare",
+    "partner": "Da leggere nel bando: il riferimento a 'filiere produttive' fa pensare che siano ammessi o incentivati aggregazioni (contratto di rete, ATS, accordi di filiera tra impresa di raccolta, impianto di tra",
+    "nota": "Misura regionale calabrese che finanzia impianti e filiere di riciclo e recupero di materia: è il bando su misura per far atterrare in Calabria Human Maple e il riciclo pannolini, con noi come intermediari sui contratti che ne derivano.",
+    "descrizione": "Incentivi della Regione Calabria a sostegno di investimenti per creare o sviluppare filiere produttive innovative dedicate al riutilizzo, al riciclaggio e al recupero di materia dai rifiuti. Si rivolge a imprese (presumibilmente con unità locale in Calabria) che realizzano impianti, linee di trattamento o nuovi processi di valorizzazione dei rifiuti. Importi, percentuali di contributo e scadenze non risultano dai dati disponibili: vanno letti sul sito della fonte.",
+    "perche": [
+      "Il beneficiario è un'impresa che investe in impianti e processi di riciclo: è esattamente il profilo di Human Maple (recupero acetato di cellulosa dai mozziconi per pannelli isolanti CAM) e dell'azienda di riciclo pannolini che vogliamo portare in Calabria.",
+      "Un contributo a fondo perduto regionale è la leva che rende economicamente sostenibile l'insediamento di una linea produttiva in Calabria: senza incentivo la trattativa resta ferma, con l'incentivo nasce il contratto su cui matura la provvigione.",
+      "La filiera richiede a monte raccolta e logistica: i Comuni della nostra rete e i fornitori di RFID/retrofit/TARIP del catalogo possono entrare come conferitori o partner di filiera, generando ulteriori contratti.",
+      "La società in costituzione non ha bilanci né struttura produttiva e non può essere beneficiaria diretta: il valore sta tutto nell'intermediazione tra la misura e le imprese del catalogo."
+    ],
+    "come": [
+      "Verificare subito sulla scheda Calabria Europa se il bando è ancora aperto (molte schede regionali restano online dopo la chiusura) e scaricare l'avviso con beneficiari ammissibili, sede dell'investimento, spese finanziabili e scadenza.",
+      "Chiarire se sono ammesse imprese non ancora insediate in Calabria (unità locale da attivare) e se è richiesto o premiato un accordo di filiera/contratto di rete: è il punto che decide come impostare la proposta a Human Maple.",
+      "Portare il bando a Human Maple e all'azienda del riciclo pannolini come dossier pronto (sintesi misura, scadenza, spese ammesse, Comuni disponibili a conferire il materiale), chiudendo prima accordo provvigionale ed esclusiva calabrese e patto di non elusione.",
+      "Preparare le lettere di interesse dei Comuni della rete per il conferimento dei flussi (mozziconi, pannolini) da allegare alla domanda, senza promettere affidamenti: il fornitore si propone, il Comune resta libero nelle procedure di gara."
+    ],
+    "aggiornato": "2026-12-28T17:53:19.519Z"
+  },
+  "calabria-53664": {
+    "verdetto": "no",
+    "priorita": "C",
+    "ruolo": null,
+    "partecipazione": "singola",
+    "partner": "Nessuno obbligatorio: il tipico avviso regionale sull'internazionalizzazione si presenta come singola PMI, con possibilità di aggregazioni (ATS/reti) per progetti collettivi; da confermare sul testo.",
+    "nota": "Avviso regionale per l'export delle PMI calabresi: non finanzia acquisti di impianti o servizi di economia circolare e la società, in costituzione e senza bilanci né attività estera, non è ammissibile come beneficiaria.",
+    "descrizione": "Avviso pubblico della Regione Calabria a sostegno di progetti di internazionalizzazione delle PMI e delle loro aggregazioni: tipicamente finanzia partecipazione a fiere e missioni all'estero, consulenze per l'export, promozione e sviluppo di mercati esteri. Si rivolge a piccole e medie imprese già attive sul territorio regionale, singole o in forma aggregata. Importi e scadenze non disponibili dai dati forniti (dal titolo).",
+    "perche": [
+      "Il bando finanzia spese di promozione commerciale all'estero (fiere, consulenze export): nessuna di queste voci genera un contratto di fornitura per i fornitori che rappresentiamo (Human Maple, RFID/TARIP, Junker, efficienza energetica).",
+      "Come beneficiari diretti siamo fuori: la società è ancora in costituzione, senza iscrizione al Registro Imprese, senza bilanci né attività di export, requisiti che questi avvisi richiedono sempre.",
+      "Il nostro mercato è interno (Comuni calabresi e PMI del territorio): l'internazionalizzazione non apre nessun canale di provvigione.",
+      "Le PMI che accedono a questo avviso investono in presidio di mercati esteri, non in raccolta differenziata, tariffazione puntuale o materiali isolanti."
+    ],
+    "come": [
+      "Scartare il bando e concentrare il monitoraggio sugli avvisi regionali calabresi per economia circolare, rifiuti, efficienza energetica delle PMI e Agenda Urbana, dove il beneficiario compra impianti o servizi dai fornitori mappati."
+    ],
+    "aggiornato": "2026-12-28T17:53:37.142Z"
   }
 }
