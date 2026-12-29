@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:53:37.163Z",
+  "generatedAt": "2026-12-29T15:48:54.225Z",
   "lastEmailSentAt": "2026-12-24T14:53:03.709Z",
   "nextEmailDueAt": "2026-12-31T14:53:03.709Z",
   "settings": {
@@ -10,13 +10,13 @@
   },
   "counts": {
     "nuovi": 10,
-    "attivi": 21,
+    "attivi": 22,
     "inScadenza": 2,
-    "scaduti": 56,
-    "totale": 77,
+    "scaduti": 54,
+    "totale": 76,
     "nostri": 4,
-    "rete": 17,
-    "fuoriTema": 160
+    "rete": 18,
+    "fuoriTema": 173
   },
   "perFonte": {
     "Fincalabra": {
@@ -36,15 +36,15 @@
       "attivi": 2
     },
     "Calabria Europa": {
-      "totale": 10,
-      "attivi": 0
+      "totale": 11,
+      "attivi": 1
     },
     "CCIAA Reggio Calabria": {
       "totale": 2,
       "attivi": 0
     },
     "Confcommercio Cosenza": {
-      "totale": 6,
+      "totale": 4,
       "attivi": 0
     },
     "Interreg Grecia-Italia": {
@@ -81,12 +81,12 @@
     }
   },
   "perAmbito": {
-    "regionale": 2,
+    "regionale": 3,
     "nazionale": 7,
     "europeo": 12
   },
   "perPartecipazione": {
-    "singola": 10,
+    "singola": 11,
     "partenariato": 11
   },
   "fonti": [
@@ -135,7 +135,7 @@
     {
       "nome": "Regione Calabria",
       "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
-      "voci": 24,
+      "voci": 23,
       "errore": null
     },
     {
@@ -147,7 +147,7 @@
     {
       "nome": "Comune di Cosenza",
       "url": "https://www.comune.cosenza.it/it/novita/avvisi",
-      "voci": 0,
+      "voci": 1,
       "errore": null
     },
     {
@@ -178,37 +178,37 @@
       "nome": "CCIAA Catanzaro-Crotone-Vibo",
       "url": "https://czkrvv.camcom.it/category/bandi/",
       "voci": 0,
-      "errore": "socket hang up"
+      "errore": "HTTP 403 da czkrvv.camcom.it"
     },
     {
       "nome": "CCIAA Reggio Calabria",
       "url": "https://www.rc.camcom.gov.it/opportunita",
-      "voci": 12,
-      "errore": null
+      "voci": 0,
+      "errore": "nessuna scheda riconosciuta nella pagina: il sito ha cambiato struttura?"
     },
     {
       "nome": "Federterziario Calabria",
       "url": "https://www.federterziariocalabria.it/category/bandi/",
-      "voci": 0,
-      "errore": "tempo scaduto (20s) su www.federterziariocalabria.it"
+      "voci": 15,
+      "errore": null
     },
     {
       "nome": "Confcommercio Cosenza",
       "url": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
-      "voci": 0,
-      "errore": "tempo scaduto (20s) su confcommerciocosenza.it"
+      "voci": 15,
+      "errore": null
     },
     {
       "nome": "Confartigianato Cosenza",
       "url": "https://www.confartigianatocosenza.it/categoria/bandi-e-finanziamenti/",
-      "voci": 0,
-      "errore": "tempo scaduto (20s) su www.confartigianatocosenza.it"
+      "voci": 15,
+      "errore": null
     },
     {
       "nome": "CNA Calabria",
       "url": "https://calabria.cna.it/categorie/bandi-finanziamenti-agevolati-leggi-di-incentivo/",
       "voci": 0,
-      "errore": "tempo scaduto (20s) su calabria.cna.it"
+      "errore": "HTTP 403 da calabria.cna.it"
     },
     {
       "nome": "Unindustria Calabria",
@@ -277,7 +277,9 @@
       "classe": "rete",
       "ruolo": "intermediazione con provvigione",
       "motivi": [
-        "investimenti e innovazione d'impresa"
+        "investimenti e innovazione d'impresa",
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto"
       ],
       "decisoDaTe": true,
       "valutazione": {
@@ -323,6 +325,18 @@
         {
           "fonte": "Unical – Bandi nazionali",
           "link": "http://www.unical.it/ricerca/attivita-di-ricerca/opportunita-di-finanziamento/contents/news/view/26132-mimit-voucher-cybersecurity-e-cloud-per-pmi-e-autonomi/"
+        },
+        {
+          "fonte": "Confartigianato Cosenza",
+          "link": "https://www.confartigianatocosenza.it/2026/10/15/agevolazioni-apertura-bando-voucher-cloud-cybersecurity/"
+        },
+        {
+          "fonte": "Confcommercio Cosenza",
+          "link": "https://confcommerciocosenza.it/voucher-cloud-e-cybersecurity-contributi-fino-a-20-000-euro-per-le-imprese/"
+        },
+        {
+          "fonte": "Federterziario Calabria",
+          "link": "https://www.federterziariocalabria.it/voucher-cloud-e-cybersecurity-2026-requisiti-e-contributi/"
         }
       ],
       "date": "2026-10-20T12:00:00.000Z",
@@ -547,6 +561,10 @@
         {
           "fonte": "MIMIT",
           "link": "https://www.mimit.gov.it/it/incentivi/pmi-operanti-nella-filiera-della-moda"
+        },
+        {
+          "fonte": "Confcommercio Cosenza",
+          "link": "https://confcommerciocosenza.it/pmi-moda-100-milioni-per-programmi-di-sviluppo/"
         }
       ],
       "date": "2026-12-15T00:00:00.000Z",
@@ -1127,6 +1145,10 @@
         {
           "fonte": "MIMIT – misure e decreti",
           "link": "https://www.mimit.gov.it/it/notizie-stampa/imprese-via-libera-ue-a-proroga-incentivo-fiscale-al-30-per-startup-e-pmi-innovative-urso-rafforza-attrattivita-nostro-sistema-produttivo"
+        },
+        {
+          "fonte": "MIMIT",
+          "link": "https://www.mimit.gov.it/it/incentivi/startup-e-pmi-innovative-incentivo-fiscale-ordinario-al-30"
         }
       ],
       "date": "2026-12-17T10:55:26.000Z",
@@ -1175,6 +1197,64 @@
     },
     {
       "attivo": true,
+      "id": "calabria-58265",
+      "title": "FRI Calabria",
+      "link": "https://calabriaeuropa.regione.calabria.it/bando/fri-calabria/",
+      "source": "Calabria Europa",
+      "sourceUrl": "https://calabriaeuropa.regione.calabria.it/bandi/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "regionale",
+      "programma": "Calabria",
+      "partecipazione": "singola",
+      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
+      "ancheSu": [
+        {
+          "fonte": "Fincalabra",
+          "link": "https://calabriaeuropa.regione.calabria.it/bando/fri-calabria/"
+        }
+      ],
+      "date": "2026-08-26T15:48:39.000Z",
+      "deadline": null,
+      "aSportello": true,
+      "statoLabel": "Aperto",
+      "isOpen": true,
+      "relevanceScore": 2,
+      "relevanceKeywords": [
+        "calabria"
+      ],
+      "classe": "rete",
+      "ruolo": "intermediazione con provvigione",
+      "motivi": [
+        "aiuti a PMI e nuove imprese",
+        "aiuti diretti alle imprese del territorio"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "B",
+        "ruolo": "intermediazione con provvigione",
+        "nota": "Fondo regionale per gli investimenti produttivi delle imprese calabresi, aperto a sportello: poco adatto a noi (non abbiamo investimenti produttivi da fare), utile come argomento di vendita per le imprese che devono comprare impianti dai nostri fornitori.",
+        "perche": [
+          "Verificato il 25/09/2026: aperto dal 17/11/2025 fino a chiusura decretata dalla Regione, 35 M€, esame in ordine cronologico con punteggio minimo 60.",
+          "Contributo fino al 30% più finanziamento agevolato: abbassa il costo dell'acquisto per l'impresa, quindi aiuta a chiudere il contratto col fornitore.",
+          "Per noi come beneficiari no: è pensato per investimenti produttivi (impianti, macchinari), e una società di intermediazione senza sede e senza bilanci non ha né il progetto né i numeri per il punteggio."
+        ],
+        "come": [
+          "Usarlo insieme al FEERI come secondo argomento quando si propone un fornitore a un'impresa.",
+          "Verificare con il commercialista se il codice ATECO dell'impresa cliente rientra fra quelli ammessi."
+        ],
+        "partecipazione": "singola",
+        "partner": "nessuno per l'impresa beneficiaria",
+        "aSportello": false,
+        "chiuso": false,
+        "aggiornato": "2026-09-25T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-08-27T17:30:52.516Z"
+    },
+    {
+      "attivo": true,
       "id": "fincalabra-fusese-fund-for-self-employment-and-self-entrepreneurship",
       "title": "FUSESE – Fund for Self Employment and Self Entrepreneurship",
       "link": "https://calabriaeuropa.regione.calabria.it/bando/fusese-fund-for-self-employment-and-self-entrepreneurship/",
@@ -1207,7 +1287,8 @@
       "classe": "nostro",
       "ruolo": "beneficiario diretto",
       "motivi": [
-        "aiuti a PMI e nuove imprese"
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto"
       ],
       "decisoDaTe": true,
       "valutazione": {
@@ -2251,58 +2332,6 @@
     },
     {
       "attivo": false,
-      "id": "confcommcs-229768",
-      "title": "PMI moda: 100 milioni per programmi di sviluppo",
-      "link": "https://confcommerciocosenza.it/pmi-moda-100-milioni-per-programmi-di-sviluppo/",
-      "source": "Confcommercio Cosenza",
-      "sourceUrl": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "regionale",
-      "programma": "Associazioni di categoria",
-      "partecipazione": "singola",
-      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
-      "ancheSu": null,
-      "date": "2026-09-17T10:45:20.000Z",
-      "deadline": null,
-      "aSportello": false,
-      "statoLabel": null,
-      "isOpen": null,
-      "relevanceScore": 6,
-      "relevanceKeywords": [
-        "pmi",
-        "piccole e medie imprese",
-        "imprese"
-      ],
-      "classe": "rete",
-      "ruolo": "segnalazione alla rete",
-      "motivi": [
-        "aiuti a PMI e nuove imprese"
-      ],
-      "decisoDaTe": true,
-      "valutazione": {
-        "verdetto": "rete",
-        "priorita": "C",
-        "ruolo": "segnalazione alla rete",
-        "nota": "Riservato alle PMI della filiera moda: non siamo ammessi e oggi non abbiamo un fornitore del settore tessile da proporre. Utile solo se si allarga la rete al riciclo tessile.",
-        "perche": [
-          "Misura riservata alle imprese moda-tessile-pelletteria-calzature.",
-          "Nel catalogo non abbiamo ancora fornitori per quella filiera: manca il contratto su cui prendere la provvigione."
-        ],
-        "come": [
-          "Se entra nella rete un'azienda di riciclo tessile, proporre la misura alle imprese moda calabresi come occasione per comprare i suoi servizi."
-        ],
-        "partecipazione": "singola",
-        "partner": "nessuno per l'impresa beneficiaria",
-        "aSportello": false,
-        "chiuso": false,
-        "aggiornato": "2026-09-25T00:00:00.000Z"
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-09-17T11:21:25.929Z"
-    },
-    {
-      "attivo": false,
       "id": "federterziario-6835",
       "title": "Brevetti+ 2026: fino all'80% a fondo perduto per le MPMI",
       "link": "https://www.federterziariocalabria.it/brevetti-2026-fino-all80-a-fondo-perduto-per-le-mpmi/",
@@ -2542,7 +2571,8 @@
       "ruolo": "beneficiaria diretta",
       "motivi": [
         "aiuti a PMI e nuove imprese",
-        "aiuti diretti alle imprese del territorio"
+        "aiuti diretti alle imprese del territorio",
+        "economia circolare e riciclo"
       ],
       "decisoDaTe": false,
       "valutazione": {
@@ -2766,7 +2796,9 @@
       "classe": "rete",
       "ruolo": "intermediazione Comuni-fornitori",
       "motivi": [
-        "raccolta differenziata e tariffazione puntuale"
+        "raccolta differenziata e tariffazione puntuale",
+        "economia circolare e riciclo",
+        "enti pubblici e territorio"
       ],
       "decisoDaTe": false,
       "valutazione": {
@@ -2828,126 +2860,6 @@
       "valutazione": null,
       "fasi": null,
       "segnalatoIl": "2026-12-24T14:53:03.123Z"
-    },
-    {
-      "attivo": false,
-      "id": "confcommcs-229647",
-      "title": "Voucher Cloud e Cybersecurity: contributi fino a 20.000 euro per le imprese",
-      "link": "https://confcommerciocosenza.it/voucher-cloud-e-cybersecurity-contributi-fino-a-20-000-euro-per-le-imprese/",
-      "source": "Confcommercio Cosenza",
-      "sourceUrl": "https://confcommerciocosenza.it/category/bandi-e-finanziamenti/",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "regionale",
-      "programma": "Associazioni di categoria",
-      "partecipazione": "singola",
-      "partnerRichiesti": "Nessuno: si presenta la sola società come impresa beneficiaria; eventuali fornitori ICT vanno solo individuati come soggetti attuatori delle spese",
-      "ancheSu": [
-        {
-          "fonte": "Federterziario Calabria",
-          "link": "https://www.federterziariocalabria.it/voucher-cloud-e-cybersecurity-2026-requisiti-e-contributi/"
-        }
-      ],
-      "date": "2026-08-27T11:48:33.000Z",
-      "deadline": null,
-      "aSportello": false,
-      "statoLabel": null,
-      "isOpen": null,
-      "relevanceScore": 10,
-      "relevanceKeywords": [
-        "piccole e medie imprese",
-        "imprese",
-        "digitalizzazione",
-        "digital",
-        "tecnolog"
-      ],
-      "classe": "nostro",
-      "ruolo": "beneficiaria diretta",
-      "motivi": [
-        "contributo a fondo perduto",
-        "aiuti a PMI e nuove imprese",
-        "digitalizzazione e competenze"
-      ],
-      "decisoDaTe": false,
-      "valutazione": {
-        "verdetto": "si",
-        "priorita": "A",
-        "ruolo": "beneficiaria diretta",
-        "partecipazione": "singola",
-        "partner": "Nessuno: si presenta la sola società come impresa beneficiaria; eventuali fornitori ICT vanno solo individuati come soggetti attuatori delle spese",
-        "nota": "Voucher digitale fino a 20.000 euro sul territorio di Cosenza: occasione da prima fila per finanziare la nostra infrastruttura cloud, CRM e sicurezza dati. Nodo unico: l'ammissibilità di una società ancora in costituzione.",
-        "perche": [
-          "Bando su territorio Cosenza, dove apriamo la sede operativa a Rende: siamo esattamente nel perimetro dei beneficiari",
-          "Si presenta da soli, senza consorzi: istruttoria e domanda gestibili in poche settimane, a differenza dei bandi europei",
-          "Il nostro modello di intermediazione vive su strumenti cloud: CRM per Comuni e fornitori, gestione dati TARIP/RFID, dashboard di monitoraggio, integrazioni con Junker e Iotilize; la cybersecurity è un requisito reale trattando dati di enti pubblici",
-          "Un fondo perduto sulle spese digitali abbatte i costi fissi di avvio della SRLS senza intaccare la liquidità necessaria all'attività commerciale"
-        ],
-        "come": [
-          "Verificare come primo passo se una società appena costituita o in costituzione è ammissibile: data limite di iscrizione al Registro Imprese, eventuale anzianità minima, codice ATECO ammesso, iscrizione/regolarità con la Camera di commercio di Cosenza e con il diritto annuale; se serve, accelerare la costituzione presso il notaio prima della scadenza",
-          "Recuperare il testo integrale e l'ente gestore effettivo (Confcommercio è il canale informativo, il bando è probabilmente camerale o regionale): sportello a graduatoria o a sportello, percentuale di contributo, spesa minima ammissibile",
-          "Preparare il pacchetto tecnico: preventivi da fornitori ICT qualificati per CRM/gestionale in cloud, backup, MFA e protezione dati, con descrizione degli output attesi (piattaforma di gestione contratti e provvigioni, portale per i Comuni)",
-          "Predisporre in anticipo documenti societari, DURC, SPID/firma digitale del legale rappresentante e conto dedicato, per non perdere la finestra di presentazione"
-        ],
-        "aggiornato": "2026-09-03T11:00:49.729Z",
-        "automatica": true
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-09-03T11:01:30.164Z"
-    },
-    {
-      "attivo": false,
-      "id": "calabria-58265",
-      "title": "FRI Calabria",
-      "link": "https://calabriaeuropa.regione.calabria.it/bando/fri-calabria/",
-      "source": "Calabria Europa",
-      "sourceUrl": "https://calabriaeuropa.regione.calabria.it/bandi/",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "regionale",
-      "programma": "Calabria",
-      "partecipazione": "singola",
-      "partnerRichiesti": "nessuno per l'impresa beneficiaria",
-      "ancheSu": [
-        {
-          "fonte": "Fincalabra",
-          "link": "https://calabriaeuropa.regione.calabria.it/bando/fri-calabria/"
-        }
-      ],
-      "date": "2026-08-26T15:48:39.000Z",
-      "deadline": null,
-      "aSportello": false,
-      "statoLabel": "Aperto",
-      "isOpen": true,
-      "relevanceScore": 2,
-      "relevanceKeywords": [
-        "calabria"
-      ],
-      "classe": "rete",
-      "ruolo": "intermediazione con provvigione",
-      "motivi": [],
-      "decisoDaTe": true,
-      "valutazione": {
-        "verdetto": "rete",
-        "priorita": "B",
-        "ruolo": "intermediazione con provvigione",
-        "nota": "Fondo regionale per gli investimenti produttivi delle imprese calabresi, aperto a sportello: poco adatto a noi (non abbiamo investimenti produttivi da fare), utile come argomento di vendita per le imprese che devono comprare impianti dai nostri fornitori.",
-        "perche": [
-          "Verificato il 25/09/2026: aperto dal 17/11/2025 fino a chiusura decretata dalla Regione, 35 M€, esame in ordine cronologico con punteggio minimo 60.",
-          "Contributo fino al 30% più finanziamento agevolato: abbassa il costo dell'acquisto per l'impresa, quindi aiuta a chiudere il contratto col fornitore.",
-          "Per noi come beneficiari no: è pensato per investimenti produttivi (impianti, macchinari), e una società di intermediazione senza sede e senza bilanci non ha né il progetto né i numeri per il punteggio."
-        ],
-        "come": [
-          "Usarlo insieme al FEERI come secondo argomento quando si propone un fornitore a un'impresa.",
-          "Verificare con il commercialista se il codice ATECO dell'impresa cliente rientra fra quelli ammessi."
-        ],
-        "partecipazione": "singola",
-        "partner": "nessuno per l'impresa beneficiaria",
-        "aSportello": false,
-        "chiuso": false,
-        "aggiornato": "2026-09-25T00:00:00.000Z"
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-08-27T17:30:52.516Z"
     },
     {
       "attivo": false,
@@ -3105,7 +3017,8 @@
       "ruolo": "segnalazione a Human Maple e alla rete",
       "motivi": [
         "economia circolare e riciclo",
-        "investimenti e innovazione d'impresa"
+        "investimenti e innovazione d'impresa",
+        "edilizia circolare e CAM"
       ],
       "decisoDaTe": false,
       "valutazione": {
@@ -3311,7 +3224,8 @@
       "classe": "nostro",
       "ruolo": "beneficiario diretto",
       "motivi": [
-        "aiuti a PMI e nuove imprese"
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto"
       ],
       "decisoDaTe": false,
       "valutazione": null,
@@ -3601,6 +3515,43 @@
       "valutazione": null,
       "fasi": null,
       "segnalatoIl": "2026-09-03T11:01:30.164Z"
+    },
+    {
+      "attivo": false,
+      "id": "calabria-60381",
+      "title": "Linee Guida Operative per il \"Sostegno ai dottorati in rete tra Università, Istituti AFAM ed Enti di ricerca, anche in partnership con imprese\"",
+      "link": "https://calabriaeuropa.regione.calabria.it/bando/linee-guida-operative-per-il-sostegno-ai-dottorati-in-rete-tra-universita-istituti-afam-ed-enti-di-ricerca-anche-in-partnership-con-imprese/",
+      "source": "Calabria Europa",
+      "sourceUrl": "https://calabriaeuropa.regione.calabria.it/bandi/",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "regionale",
+      "programma": "Calabria",
+      "partecipazione": "daVerificare",
+      "partnerRichiesti": "Dal titolo non si capisce: va letto l'avviso per sapere se serve un partner.",
+      "ancheSu": null,
+      "date": "2026-07-28T15:13:58.000Z",
+      "deadline": "2026-05-18T00:00:00.000Z",
+      "aSportello": false,
+      "statoLabel": "Terminato",
+      "isOpen": false,
+      "relevanceScore": 5,
+      "relevanceKeywords": [
+        "imprese",
+        "partnership",
+        "universit",
+        "ricerca"
+      ],
+      "classe": "nostro",
+      "ruolo": "partner tecnologico",
+      "motivi": [
+        "edilizia circolare e CAM",
+        "economia circolare e riciclo"
+      ],
+      "decisoDaTe": false,
+      "valutazione": null,
+      "fasi": null,
+      "segnalatoIl": "2026-07-26T10:59:50.419Z"
     },
     {
       "attivo": false,
