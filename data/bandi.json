@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:48:54.225Z",
+  "generatedAt": "2026-12-30T15:14:07.720Z",
   "lastEmailSentAt": "2026-12-24T14:53:03.709Z",
   "nextEmailDueAt": "2026-12-31T14:53:03.709Z",
   "settings": {
@@ -16,7 +16,7 @@
     "totale": 76,
     "nostri": 4,
     "rete": 18,
-    "fuoriTema": 173
+    "fuoriTema": 209
   },
   "perFonte": {
     "Fincalabra": {
@@ -111,7 +111,7 @@
     {
       "nome": "MIMIT – misure e decreti",
       "url": "https://www.mimit.gov.it/it/",
-      "voci": 0,
+      "voci": 1,
       "errore": null
     },
     {
@@ -135,7 +135,7 @@
     {
       "nome": "Regione Calabria",
       "url": "https://www.regione.calabria.it/bandi-e-avvisi-di-gara/",
-      "voci": 23,
+      "voci": 25,
       "errore": null
     },
     {
@@ -177,14 +177,14 @@
     {
       "nome": "CCIAA Catanzaro-Crotone-Vibo",
       "url": "https://czkrvv.camcom.it/category/bandi/",
-      "voci": 0,
-      "errore": "HTTP 403 da czkrvv.camcom.it"
+      "voci": 20,
+      "errore": null
     },
     {
       "nome": "CCIAA Reggio Calabria",
       "url": "https://www.rc.camcom.gov.it/opportunita",
-      "voci": 0,
-      "errore": "nessuna scheda riconosciuta nella pagina: il sito ha cambiato struttura?"
+      "voci": 12,
+      "errore": null
     },
     {
       "nome": "Federterziario Calabria",
@@ -207,8 +207,8 @@
     {
       "nome": "CNA Calabria",
       "url": "https://calabria.cna.it/categorie/bandi-finanziamenti-agevolati-leggi-di-incentivo/",
-      "voci": 0,
-      "errore": "HTTP 403 da calabria.cna.it"
+      "voci": 6,
+      "errore": null
     },
     {
       "nome": "Unindustria Calabria",
@@ -565,6 +565,10 @@
         {
           "fonte": "Confcommercio Cosenza",
           "link": "https://confcommerciocosenza.it/pmi-moda-100-milioni-per-programmi-di-sviluppo/"
+        },
+        {
+          "fonte": "Confcommercio Cosenza",
+          "link": "https://confcommerciocosenza.it/filiera-della-moda-stanziati-100-milioni-per-le-pmi/"
         }
       ],
       "date": "2026-12-15T00:00:00.000Z",
