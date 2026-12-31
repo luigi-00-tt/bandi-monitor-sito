@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T15:14:07.720Z",
-  "lastEmailSentAt": "2026-12-24T14:53:03.709Z",
-  "nextEmailDueAt": "2026-12-31T14:53:03.709Z",
+  "generatedAt": "2026-12-31T15:19:45.716Z",
+  "lastEmailSentAt": "2026-12-31T15:19:45.714Z",
+  "nextEmailDueAt": "2027-01-07T15:19:45.714Z",
   "settings": {
     "emailIntervalDays": 7,
     "expiringAlertDays": 30,
@@ -10,19 +10,15 @@
   },
   "counts": {
     "nuovi": 10,
-    "attivi": 22,
-    "inScadenza": 2,
-    "scaduti": 54,
+    "attivi": 21,
+    "inScadenza": 1,
+    "scaduti": 55,
     "totale": 76,
     "nostri": 4,
-    "rete": 18,
-    "fuoriTema": 209
+    "rete": 17,
+    "fuoriTema": 211
   },
   "perFonte": {
-    "Fincalabra": {
-      "totale": 7,
-      "attivi": 2
-    },
     "Invitalia": {
       "totale": 5,
       "attivi": 5
@@ -37,6 +33,10 @@
     },
     "Calabria Europa": {
       "totale": 11,
+      "attivi": 1
+    },
+    "Fincalabra": {
+      "totale": 7,
       "attivi": 1
     },
     "CCIAA Reggio Calabria": {
@@ -81,12 +81,12 @@
     }
   },
   "perAmbito": {
-    "regionale": 3,
     "nazionale": 7,
-    "europeo": 12
+    "europeo": 12,
+    "regionale": 2
   },
   "perPartecipazione": {
-    "singola": 11,
+    "singola": 10,
     "partenariato": 11
   },
   "fonti": [
@@ -242,72 +242,6 @@
     }
   ],
   "bandi": [
-    {
-      "attivo": true,
-      "id": "fincalabra-feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-impre",
-      "title": "“FEERI” – Fondo Efficienza Energetica e Rinnovabili per le Imprese",
-      "link": "https://calabriaeuropa.regione.calabria.it/bando/feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-imprese/",
-      "source": "Fincalabra",
-      "sourceUrl": "https://www.fincalabra.it/web/index.php/bandi",
-      "documenti": null,
-      "linkNotizia": null,
-      "ambito": "regionale",
-      "programma": "Calabria",
-      "partecipazione": "singola",
-      "partnerRichiesti": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore tecnico e prendiamo la provvigione",
-      "ancheSu": [
-        {
-          "fonte": "Calabria Europa",
-          "link": "https://calabriaeuropa.regione.calabria.it/bando/feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-imprese/"
-        }
-      ],
-      "date": "2026-06-16T17:42:25.000Z",
-      "deadline": "2026-12-30T00:00:00.000Z",
-      "aSportello": false,
-      "statoLabel": "Aperto",
-      "isOpen": true,
-      "relevanceScore": 10,
-      "relevanceKeywords": [
-        "ambientale",
-        "sostenibilit",
-        "imprese",
-        "rinnovabil",
-        "efficienza energetica"
-      ],
-      "classe": "rete",
-      "ruolo": "intermediazione con provvigione",
-      "motivi": [
-        "investimenti e innovazione d'impresa",
-        "aiuti a PMI e nuove imprese",
-        "contributo a fondo perduto"
-      ],
-      "decisoDaTe": true,
-      "valutazione": {
-        "verdetto": "rete",
-        "priorita": "A",
-        "ruolo": "intermediazione con provvigione",
-        "nota": "È il caso da manuale del nostro mestiere: le PMI calabresi comprano impianti e lavori di efficienza energetica con il 30-35% a fondo perduto e un prestito all'1%, e noi portiamo loro il fornitore. Aperto fino al 30/12/2026, investimento da 80.000 € a 3 M€.",
-        "perche": [
-          "Verificato il 25/09/2026 sulla pagina Calabria Europa: aperto dal 9/06/2025 al 30/12/2026, dotazione 45 M€ (30 per l'efficienza, 15 per le rinnovabili).",
-          "Le spese ammissibili sono proprio quello che si compra da un fornitore: progettazione, opere murarie, macchinari, impianti rinnovabili e accumuli. Ogni domanda è un contratto fra un'impresa e un fornitore, cioè una provvigione per noi.",
-          "Il contributo (35% per le micro, 30% per le PMI) più il prestito all'1% su 96 mesi rendono l'impresa molto più disposta a firmare: è la leva commerciale di cui parliamo.",
-          "Non serve che la nostra società sia costituita per cominciare a mappare fornitori e imprese interessate; per incassare le provvigioni sì."
-        ],
-        "come": [
-          "Individuare 2-3 fornitori calabresi di efficienza energetica e fotovoltaico/accumulo e firmare con ciascuno accordo provvigionale e patto di non elusione (percentuale di riferimento 3-8%).",
-          "Fare la lista delle PMI energivore della rete (lavorazioni, freddo, piattaforme rifiuti) con investimenti sopra gli 80.000 €.",
-          "Portare all'impresa un pacchetto chiavi in mano: diagnosi del fornitore, preventivo, domanda FEERI preparata con il loro consulente.",
-          "Muoversi entro novembre: la domanda richiede la diagnosi e la progettazione, che hanno bisogno di settimane."
-        ],
-        "partecipazione": "singola",
-        "partner": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore tecnico e prendiamo la provvigione",
-        "aSportello": false,
-        "chiuso": false,
-        "aggiornato": "2026-09-25T00:00:00.000Z"
-      },
-      "fasi": null,
-      "segnalatoIl": "2026-09-05T10:20:34.262Z"
-    },
     {
       "attivo": true,
       "id": "invitalia-voucher-cloud-e-cybersecurity",
@@ -1483,6 +1417,72 @@
     },
     {
       "attivo": false,
+      "id": "fincalabra-feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-impre",
+      "title": "“FEERI” – Fondo Efficienza Energetica e Rinnovabili per le Imprese",
+      "link": "https://calabriaeuropa.regione.calabria.it/bando/feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-imprese/",
+      "source": "Fincalabra",
+      "sourceUrl": "https://www.fincalabra.it/web/index.php/bandi",
+      "documenti": null,
+      "linkNotizia": null,
+      "ambito": "regionale",
+      "programma": "Calabria",
+      "partecipazione": "singola",
+      "partnerRichiesti": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore tecnico e prendiamo la provvigione",
+      "ancheSu": [
+        {
+          "fonte": "Calabria Europa",
+          "link": "https://calabriaeuropa.regione.calabria.it/bando/feeri-fondo-efficienza-energetica-e-rinnovabili-per-le-imprese/"
+        }
+      ],
+      "date": "2026-06-16T17:42:25.000Z",
+      "deadline": "2026-12-30T00:00:00.000Z",
+      "aSportello": false,
+      "statoLabel": "Aperto",
+      "isOpen": true,
+      "relevanceScore": 10,
+      "relevanceKeywords": [
+        "ambientale",
+        "sostenibilit",
+        "imprese",
+        "rinnovabil",
+        "efficienza energetica"
+      ],
+      "classe": "rete",
+      "ruolo": "intermediazione con provvigione",
+      "motivi": [
+        "investimenti e innovazione d'impresa",
+        "aiuti a PMI e nuove imprese",
+        "contributo a fondo perduto"
+      ],
+      "decisoDaTe": true,
+      "valutazione": {
+        "verdetto": "rete",
+        "priorita": "A",
+        "ruolo": "intermediazione con provvigione",
+        "nota": "È il caso da manuale del nostro mestiere: le PMI calabresi comprano impianti e lavori di efficienza energetica con il 30-35% a fondo perduto e un prestito all'1%, e noi portiamo loro il fornitore. Aperto fino al 30/12/2026, investimento da 80.000 € a 3 M€.",
+        "perche": [
+          "Verificato il 25/09/2026 sulla pagina Calabria Europa: aperto dal 9/06/2025 al 30/12/2026, dotazione 45 M€ (30 per l'efficienza, 15 per le rinnovabili).",
+          "Le spese ammissibili sono proprio quello che si compra da un fornitore: progettazione, opere murarie, macchinari, impianti rinnovabili e accumuli. Ogni domanda è un contratto fra un'impresa e un fornitore, cioè una provvigione per noi.",
+          "Il contributo (35% per le micro, 30% per le PMI) più il prestito all'1% su 96 mesi rendono l'impresa molto più disposta a firmare: è la leva commerciale di cui parliamo.",
+          "Non serve che la nostra società sia costituita per cominciare a mappare fornitori e imprese interessate; per incassare le provvigioni sì."
+        ],
+        "come": [
+          "Individuare 2-3 fornitori calabresi di efficienza energetica e fotovoltaico/accumulo e firmare con ciascuno accordo provvigionale e patto di non elusione (percentuale di riferimento 3-8%).",
+          "Fare la lista delle PMI energivore della rete (lavorazioni, freddo, piattaforme rifiuti) con investimenti sopra gli 80.000 €.",
+          "Portare all'impresa un pacchetto chiavi in mano: diagnosi del fornitore, preventivo, domanda FEERI preparata con il loro consulente.",
+          "Muoversi entro novembre: la domanda richiede la diagnosi e la progettazione, che hanno bisogno di settimane."
+        ],
+        "partecipazione": "singola",
+        "partner": "nessuno per l'impresa beneficiaria; noi portiamo il fornitore tecnico e prendiamo la provvigione",
+        "aSportello": false,
+        "chiuso": false,
+        "aggiornato": "2026-09-25T00:00:00.000Z"
+      },
+      "fasi": null,
+      "segnalatoIl": "2026-09-05T10:20:34.262Z"
+    },
+    {
+      "attivo": false,
       "id": "manuale-mera-net-call-2026-calabria",
       "title": "M-ERA.NET Call 2026 – progetti di ricerca sui materiali innovativi, co-finanziamento regionale per beneficiari con sede in Calabria",
       "link": "https://calabriaeuropa.regione.calabria.it/m-era-net-call-2026-pubblicato-in-pre-informazione-lavviso-per-progetti-di-ricerca-sui-materiali-innovativi/",
@@ -2501,10 +2501,6 @@
         {
           "fonte": "Confartigianato Cosenza",
           "link": "https://www.confartigianatocosenza.it/2026/06/16/agenda-urbana-cosenza-rende-2021-2027/"
-        },
-        {
-          "fonte": "Federterziario Calabria",
-          "link": "https://www.federterziariocalabria.it/bando-agenda-urbana-cosenza-rende/"
         }
       ],
       "date": "2026-07-09T00:00:00.000Z",
