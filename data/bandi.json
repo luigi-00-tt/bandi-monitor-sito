@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T15:19:45.716Z",
-  "lastEmailSentAt": "2026-12-31T15:19:45.714Z",
-  "nextEmailDueAt": "2027-01-07T15:19:45.714Z",
+  "generatedAt": "2027-01-01T15:51:29.350Z",
+  "lastEmailSentAt": "2027-01-01T15:51:29.349Z",
+  "nextEmailDueAt": "2027-01-08T15:51:29.349Z",
   "settings": {
     "emailIntervalDays": 7,
     "expiringAlertDays": 30,
@@ -9,7 +9,7 @@
     "monthlyReport": true
   },
   "counts": {
-    "nuovi": 10,
+    "nuovi": 9,
     "attivi": 21,
     "inScadenza": 1,
     "scaduti": 55,
